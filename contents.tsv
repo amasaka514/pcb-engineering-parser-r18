@@ -1,0 +1,126 @@
+bytes	path
+4608	PCB订单解析_R18/01 可执行程序/打开订单核对.exe
+101760	PCB订单解析_R18/01 可执行程序/程序文件/python.exe
+5627	PCB订单解析_R18/02 源码/ad_native.py
+4776	PCB订单解析_R18/02 源码/ad_view.py
+13348	PCB订单解析_R18/02 源码/ai_bridge.py
+3456	PCB订单解析_R18/02 源码/board_check/__init__.py
+7009	PCB订单解析_R18/02 源码/board_check/audit_pcbdocs.py
+19831	PCB订单解析_R18/02 源码/cad_native.py
+3747	PCB订单解析_R18/02 源码/cad_solids.py
+4526	PCB订单解析_R18/02 源码/classification.py
+25993	PCB订单解析_R18/02 源码/cli.py
+3479	PCB订单解析_R18/02 源码/confidence.py
+2219	PCB订单解析_R18/02 源码/contour.py
+29052	PCB订单解析_R18/02 源码/desk.py
+13501	PCB订单解析_R18/02 源码/desk_core.py
+7880	PCB订单解析_R18/02 源码/dual_ocr.py
+5181	PCB订单解析_R18/02 源码/evidence.py
+13282	PCB订单解析_R18/02 源码/grids.py
+721	PCB订单解析_R18/02 源码/launcher.cs
+3068	PCB订单解析_R18/02 源码/native_spans.py
+8175	PCB订单解析_R18/02 源码/order_checks.py
+4904	PCB订单解析_R18/02 源码/paired.py
+7796	PCB订单解析_R18/02 源码/pcb.py
+8897	PCB订单解析_R18/02 源码/pdf_art.py
+7493	PCB订单解析_R18/02 源码/pdf_context.py
+108	PCB订单解析_R18/02 源码/requirements.txt
+6246	PCB订单解析_R18/02 源码/reread.py
+5169	PCB订单解析_R18/02 源码/schematic_reference.py
+9807	PCB订单解析_R18/02 源码/stroke_keys.json
+2386	PCB订单解析_R18/02 源码/symbol_read.py
+10492	PCB订单解析_R18/02 源码/vector_text.py
+9119	PCB订单解析_R18/02 源码/verify_native.py
+200082	PCB订单解析_R18/03 样例与核验/PDF桌面明细.xlsx
+39809	PCB订单解析_R18/03 样例与核验/原始结果/13_5_hinge_l_assy_1.dxf.json
+94499	PCB订单解析_R18/03 样例与核验/原始结果/13_5_hinge_l_assy_2.dxf.json
+41220	PCB订单解析_R18/03 样例与核验/原始结果/13_5_hinge_r_assy_1.dxf.json
+95881	PCB订单解析_R18/03 样例与核验/原始结果/13_5_hinge_r_assy_2.dxf.json
+401701	PCB订单解析_R18/03 样例与核验/原始结果/BW2098POE.PcbDoc.json
+563077	PCB订单解析_R18/03 样例与核验/原始结果/BW2098POE.PDF.json
+312673	PCB订单解析_R18/03 样例与核验/原始结果/BW2098POE_scan.pdf.json
+427945	PCB订单解析_R18/03 样例与核验/原始结果/DM3370.PDF.json
+250021	PCB订单解析_R18/03 样例与核验/原始结果/DM3370_scan.pdf.json
+94859	PCB订单解析_R18/03 样例与核验/原始结果/fw_13_5_inch_display_1.dxf.json
+67454	PCB订单解析_R18/03 样例与核验/原始结果/fw_13_5_inch_display_2.dxf.json
+41592	PCB订单解析_R18/03 样例与核验/原始结果/fw_13_5_inch_display_3.dxf.json
+128242	PCB订单解析_R18/03 样例与核验/原始结果/fw_13_5inch_battery.dxf.json
+39024	PCB订单解析_R18/03 样例与核验/原始结果/fw_main_pcb_generic_2_w_fan_1.dxf.json
+111893	PCB订单解析_R18/03 样例与核验/原始结果/fw_main_pcb_generic_2_w_fan_2.dxf.json
+29320	PCB订单解析_R18/03 样例与核验/原始结果/fw_main_pcb_generic_2_w_fan_3.dxf.json
+58909	PCB订单解析_R18/03 样例与核验/原始结果/fw_main_pcb_generic_2_w_fan_4.dxf.json
+134197	PCB订单解析_R18/03 样例与核验/原始结果/NG6013-模拟扫描.pdf.json
+54399	PCB订单解析_R18/03 样例与核验/原始结果/NG6013.PcbDoc.json
+243482	PCB订单解析_R18/03 样例与核验/原始结果/NG6013.PDF.json
+9959	PCB订单解析_R18/03 样例与核验/成绩报告.html
+187864	PCB订单解析_R18/03 样例与核验/未能解析与检查提示.json
+20460	PCB订单解析_R18/03 样例与核验/标准结果/13_5_hinge_l_assy_1.dxf.json
+42210	PCB订单解析_R18/03 样例与核验/标准结果/13_5_hinge_l_assy_2.dxf.json
+20966	PCB订单解析_R18/03 样例与核验/标准结果/13_5_hinge_r_assy_1.dxf.json
+42972	PCB订单解析_R18/03 样例与核验/标准结果/13_5_hinge_r_assy_2.dxf.json
+151229	PCB订单解析_R18/03 样例与核验/标准结果/BW2098POE.PcbDoc.json
+205907	PCB订单解析_R18/03 样例与核验/标准结果/BW2098POE.PDF.json
+164919	PCB订单解析_R18/03 样例与核验/标准结果/BW2098POE_scan.pdf.json
+157156	PCB订单解析_R18/03 样例与核验/标准结果/DM3370.PDF.json
+144874	PCB订单解析_R18/03 样例与核验/标准结果/DM3370_scan.pdf.json
+48260	PCB订单解析_R18/03 样例与核验/标准结果/fw_13_5_inch_display_1.dxf.json
+36202	PCB订单解析_R18/03 样例与核验/标准结果/fw_13_5_inch_display_2.dxf.json
+26295	PCB订单解析_R18/03 样例与核验/标准结果/fw_13_5_inch_display_3.dxf.json
+61340	PCB订单解析_R18/03 样例与核验/标准结果/fw_13_5inch_battery.dxf.json
+25880	PCB订单解析_R18/03 样例与核验/标准结果/fw_main_pcb_generic_2_w_fan_1.dxf.json
+55308	PCB订单解析_R18/03 样例与核验/标准结果/fw_main_pcb_generic_2_w_fan_2.dxf.json
+18565	PCB订单解析_R18/03 样例与核验/标准结果/fw_main_pcb_generic_2_w_fan_3.dxf.json
+31813	PCB订单解析_R18/03 样例与核验/标准结果/fw_main_pcb_generic_2_w_fan_4.dxf.json
+73689	PCB订单解析_R18/03 样例与核验/标准结果/NG6013-模拟扫描.pdf.json
+30252	PCB订单解析_R18/03 样例与核验/标准结果/NG6013.PcbDoc.json
+88177	PCB订单解析_R18/03 样例与核验/标准结果/NG6013.PDF.json
+8827	PCB订单解析_R18/03 样例与核验/样例来源.json
+1750330	PCB订单解析_R18/03 样例与核验/核对样例/01 主板/fw_main_pcb_generic_2_w_fan_1.dxf
+823928	PCB订单解析_R18/03 样例与核验/核对样例/02 主板/fw_main_pcb_generic_2_w_fan_2.dxf
+1711032	PCB订单解析_R18/03 样例与核验/核对样例/03 主板/fw_main_pcb_generic_2_w_fan_3.dxf
+3068201	PCB订单解析_R18/03 样例与核验/核对样例/04 主板/fw_main_pcb_generic_2_w_fan_4.dxf
+819791	PCB订单解析_R18/03 样例与核验/核对样例/05 铰链/13_5_hinge_l_assy_1.dxf
+1469966	PCB订单解析_R18/03 样例与核验/核对样例/06 铰链/13_5_hinge_l_assy_2.dxf
+835134	PCB订单解析_R18/03 样例与核验/核对样例/07 铰链/13_5_hinge_r_assy_1.dxf
+1511120	PCB订单解析_R18/03 样例与核验/核对样例/08 铰链/13_5_hinge_r_assy_2.dxf
+1482504	PCB订单解析_R18/03 样例与核验/核对样例/09 PDF BW2098POE/BW2098POE.PDF
+10354176	PCB订单解析_R18/03 样例与核验/核对样例/10 PcbDoc BW2098POE/BW2098POE.PcbDoc
+60471	PCB订单解析_R18/03 样例与核验/核对样例/10 PcbDoc BW2098POE/BW2098POE.PrjPcb
+2663919	PCB订单解析_R18/03 样例与核验/核对样例/11 PDF DM3370/DM3370.PDF
+986129	PCB订单解析_R18/03 样例与核验/核对样例/12 pdf NG6013-模拟扫描/NG6013-模拟扫描.pdf
+203123	PCB订单解析_R18/03 样例与核验/核对样例/13 PDF NG6013/NG6013.PDF
+2719744	PCB订单解析_R18/03 样例与核验/核对样例/14 PcbDoc NG6013/NG6013.PcbDoc
+450147	PCB订单解析_R18/03 样例与核验/核对样例/14 PcbDoc NG6013/NG6013.PrjPcb
+3392990	PCB订单解析_R18/03 样例与核验/核对样例/15 显示屏/fw_13_5_inch_display_1.dxf
+822473	PCB订单解析_R18/03 样例与核验/核对样例/16 显示屏/fw_13_5_inch_display_2.dxf
+468940	PCB订单解析_R18/03 样例与核验/核对样例/17 显示屏/fw_13_5_inch_display_3.dxf
+2261251	PCB订单解析_R18/03 样例与核验/核对样例/18 电池/fw_13_5inch_battery.dxf
+2708779	PCB订单解析_R18/03 样例与核验/核对样例/19 模拟扫描 BW2098POE/BW2098POE_scan.pdf
+2104487	PCB订单解析_R18/03 样例与核验/核对样例/20 模拟扫描 DM3370/DM3370_scan.pdf
+169506	PCB订单解析_R18/03 样例与核验/第3页底边.png
+5653	PCB订单解析_R18/03 样例与核验/逐文件统计.json
+335763	PCB订单解析_R18/03 样例与核验/逐条核验.json
+479	PCB订单解析_R18/03 样例与核验/验收摘要.json
+6124	PCB订单解析_R18/04 交付说明/交付说明.html
+1071	PCB订单解析_R18/04 交付说明/开源与署名/ezdxf_LICENSE
+18656	PCB订单解析_R18/04 交付说明/开源与署名/Framework-Laptop-13-LICENSE.txt
+6839955	PCB订单解析_R18/04 交付说明/开源与署名/geos-3.13.1.tar.bz2
+124	PCB订单解析_R18/04 交付说明/开源与署名/GEOS来源.txt
+354	PCB订单解析_R18/04 交付说明/开源与署名/LibreDWG/dist.sha256
+11310736	PCB订单解析_R18/04 交付说明/开源与署名/LibreDWG/libredwg-0.15.tar.xz
+35147	PCB订单解析_R18/04 交付说明/开源与署名/LibreDWG/LibreDWG-COPYING.txt
+1064	PCB订单解析_R18/04 交付说明/开源与署名/oak-hardware-LICENSE.txt
+11376	PCB订单解析_R18/04 交付说明/开源与署名/PaddleOCR-LICENSE.txt
+11422	PCB订单解析_R18/04 交付说明/开源与署名/RapidOCR-LICENSE.txt
+1167	PCB订单解析_R18/04 交付说明/开源与署名/sources.csv
+4078	PCB订单解析_R18/04 交付说明/开源与署名/组件说明.txt
+4978	PCB订单解析_R18/05 使用说明/AI接口.md
+739020	PCB订单解析_R18/05 使用说明/AI离线示例/ECN.pdf
+2428277	PCB订单解析_R18/05 使用说明/AI离线示例/exchange/504b5eb7c7327f0f6e8f2914f0e77f8e486f3bbe7d39618616e4daecdd2c460b.png
+7780	PCB订单解析_R18/05 使用说明/AI离线示例/exchange/base.json
+1849	PCB订单解析_R18/05 使用说明/AI离线示例/exchange/manifest.json
+2653	PCB订单解析_R18/05 使用说明/AI离线示例/exchange/responses/504b5eb7c7327f0f6e8f2914f0e77f8e486f3bbe7d39618616e4daecdd2c460b.json
+14345	PCB订单解析_R18/05 使用说明/AI离线示例/回放参考.json
+3459	PCB订单解析_R18/05 使用说明/开发与接入.html
+2526	PCB订单解析_R18/05 使用说明/操作指南.html
+1958	PCB订单解析_R18/从这里开始.html

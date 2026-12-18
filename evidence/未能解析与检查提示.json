@@ -1,0 +1,9072 @@
+[
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "page": 1,
+   "bbox": [
+    0,
+    0,
+    842.0,
+    595.3333333333334
+   ]
+  },
+  "reason": "verify image coverage and table structure"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 2,
+   "col": 1,
+   "bbox": [
+    42.333333333333336,
+    180.0,
+    79.0,
+    192.66666666666666
+   ],
+   "page": 2
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 5,
+   "col": 1,
+   "bbox": [
+    42.333333333333336,
+    230.33333333333334,
+    79.0,
+    243.0
+   ],
+   "original": "O",
+   "candidate": "o",
+   "page": 2
+  },
+  "reason": "verify isolated graphic mark"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 7,
+   "col": 1,
+   "bbox": [
+    42.333333333333336,
+    268.0,
+    79.0,
+    280.6666666666667
+   ],
+   "page": 2
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 8,
+   "col": 1,
+   "bbox": [
+    42.333333333333336,
+    280.6666666666667,
+    79.0,
+    305.6666666666667
+   ],
+   "page": 2
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "page": 2,
+   "bbox": [
+    0,
+    0,
+    842.0,
+    595.3333333333334
+   ]
+  },
+  "reason": "verify image coverage and table structure"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 1,
+   "col": 1,
+   "bbox": [
+    17.666666666666668,
+    17.666666666666668,
+    209.33333333333334,
+    424.0
+   ],
+   "page": 3
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 1,
+   "col": 2,
+   "bbox": [
+    209.33333333333334,
+    17.666666666666668,
+    221.66666666666666,
+    424.0
+   ],
+   "page": 3
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 1,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    17.666666666666668,
+    629.3333333333334,
+    424.0
+   ],
+   "page": 3
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 1,
+   "col": 5,
+   "bbox": [
+    629.3333333333334,
+    17.666666666666668,
+    823.6666666666666,
+    424.0
+   ],
+   "page": 3
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 2,
+   "col": 1,
+   "bbox": [
+    17.666666666666668,
+    424.0,
+    209.33333333333334,
+    437.6666666666667
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 2,
+   "col": 2,
+   "bbox": [
+    209.33333333333334,
+    424.0,
+    221.66666666666666,
+    437.6666666666667
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 2,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    424.0,
+    629.3333333333334,
+    437.6666666666667
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 3,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    437.6666666666667,
+    629.3333333333334,
+    451.6666666666667
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 3,
+   "col": 5,
+   "bbox": [
+    629.3333333333334,
+    437.6666666666667,
+    823.6666666666666,
+    451.6666666666667
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 4,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    451.6666666666667,
+    629.3333333333334,
+    465.6666666666667
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 5,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    465.6666666666667,
+    629.3333333333334,
+    479.6666666666667
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 6,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    479.6666666666667,
+    629.3333333333334,
+    493.3333333333333
+   ],
+   "page": 3
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 7,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    493.3333333333333,
+    629.3333333333334,
+    507.3333333333333
+   ],
+   "page": 3
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 8,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    507.3333333333333,
+    629.3333333333334,
+    521.3333333333334
+   ],
+   "page": 3
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 9,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    521.3333333333334,
+    629.3333333333334,
+    535.3333333333334
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 10,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    535.3333333333334,
+    629.3333333333334,
+    549.0
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 11,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    549.0,
+    629.3333333333334,
+    563.0
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 12,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    563.0,
+    629.3333333333334,
+    577.0
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 13,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    577.0,
+    629.3333333333334,
+    591.0
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "page": 3,
+   "bbox": [
+    0,
+    0,
+    842.0,
+    595.3333333333334
+   ]
+  },
+  "reason": "verify image coverage and table structure"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 1,
+   "col": 1,
+   "bbox": [
+    17.666666666666668,
+    17.666666666666668,
+    218.33333333333334,
+    430.6666666666667
+   ],
+   "page": 4
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 1,
+   "col": 2,
+   "bbox": [
+    218.33333333333334,
+    17.666666666666668,
+    225.66666666666666,
+    430.6666666666667
+   ],
+   "page": 4
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 1,
+   "col": 4,
+   "bbox": [
+    613.6666666666666,
+    17.666666666666668,
+    626.6666666666666,
+    430.6666666666667
+   ],
+   "page": 4
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 1,
+   "col": 5,
+   "bbox": [
+    626.6666666666666,
+    17.666666666666668,
+    823.6666666666666,
+    430.6666666666667
+   ],
+   "page": 4
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 2,
+   "col": 1,
+   "bbox": [
+    17.666666666666668,
+    430.6666666666667,
+    218.33333333333334,
+    444.3333333333333
+   ],
+   "page": 4
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 2,
+   "col": 2,
+   "bbox": [
+    218.33333333333334,
+    430.6666666666667,
+    225.66666666666666,
+    444.3333333333333
+   ],
+   "page": 4
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 2,
+   "col": 4,
+   "bbox": [
+    613.6666666666666,
+    430.6666666666667,
+    626.6666666666666,
+    444.3333333333333
+   ],
+   "page": 4
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 3,
+   "col": 4,
+   "bbox": [
+    613.6666666666666,
+    444.3333333333333,
+    626.6666666666666,
+    458.3333333333333
+   ],
+   "page": 4
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 3,
+   "col": 5,
+   "bbox": [
+    626.6666666666666,
+    444.3333333333333,
+    823.6666666666666,
+    458.3333333333333
+   ],
+   "page": 4
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 4,
+   "col": 4,
+   "bbox": [
+    613.6666666666666,
+    458.3333333333333,
+    626.6666666666666,
+    472.3333333333333
+   ],
+   "page": 4
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 4,
+   "col": 5,
+   "bbox": [
+    626.6666666666666,
+    458.3333333333333,
+    823.6666666666666,
+    472.3333333333333
+   ],
+   "page": 4
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 1,
+   "col": 1,
+   "bbox": [
+    157.33333333333334,
+    430.6666666666667,
+    234.0,
+    444.3333333333333
+   ],
+   "page": 4
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 1,
+   "col": 3,
+   "bbox": [
+    327.0,
+    430.6666666666667,
+    384.3333333333333,
+    444.3333333333333
+   ],
+   "page": 4
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "page": 4,
+   "bbox": [
+    0,
+    0,
+    842.0,
+    595.3333333333334
+   ]
+  },
+  "reason": "verify image coverage and table structure"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 2,
+   "col": 1,
+   "bbox": [
+    17.666666666666668,
+    432.0,
+    250.66666666666666,
+    445.6666666666667
+   ],
+   "page": 5
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 3,
+   "col": 3,
+   "bbox": [
+    627.6666666666666,
+    445.6666666666667,
+    823.6666666666666,
+    459.6666666666667
+   ],
+   "page": 5
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "row": 4,
+   "col": 3,
+   "bbox": [
+    627.6666666666666,
+    459.6666666666667,
+    823.6666666666666,
+    473.6666666666667
+   ],
+   "page": 5
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "page": 5,
+   "bbox": [
+    0,
+    0,
+    842.0,
+    595.3333333333334
+   ]
+  },
+  "reason": "verify image coverage and table structure"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 1,
+   "bbox": [
+    75.54233805338542,
+    73.57101949055989,
+    95.48891194661458,
+    80.75899251302083
+   ],
+   "unit": "pt",
+   "ocr_score": 0.5147885322570801,
+   "ocr_candidate": "AAAUA"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 1,
+   "bbox": [
+    121.80141194661458,
+    82.87310282389323,
+    133.26008097330728,
+    87.52414957682292
+   ],
+   "unit": "pt",
+   "ocr_score": 0.627079325914383,
+   "ocr_candidate": "Hmimm"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 1,
+   "bbox": [
+    500.3618977864583,
+    136.14867146809897,
+    528.79638671875,
+    141.64535522460938
+   ],
+   "unit": "pt",
+   "ocr_score": 0.5764094193776449,
+   "ocr_candidate": "0.0000"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 1,
+   "bbox": [
+    435.8538411458333,
+    183.50472005208334,
+    469.8054606119792,
+    189.42423502604166
+   ],
+   "unit": "pt",
+   "ocr_score": 0.6931765079498291,
+   "ocr_candidate": "00000"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 1,
+   "bbox": [
+    437.5514322916667,
+    364.8953450520833,
+    444.76611328125,
+    372.928955078125
+   ],
+   "unit": "pt",
+   "ocr_score": 0.6484113335609436,
+   "ocr_candidate": "品"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 3,
+   "unit": "pt",
+   "bbox": [
+    158.72379557291666,
+    424.9360758463542,
+    704.9203287760416,
+    591.3165079752605
+   ],
+   "method": "impedance_rows"
+  },
+  "reason": "表格贴近页面底边，请检查原图是否截断"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 3,
+   "bbox": [
+    283.9203694661458,
+    102.32291666666667,
+    289.8618977864583,
+    108.24242146809895
+   ],
+   "unit": "pt",
+   "ocr_score": 0.5982656478881836,
+   "ocr_candidate": "C"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 3,
+   "bbox": [
+    305.56451416015625,
+    102.32291666666667,
+    316.5987955729167,
+    109.0880635579427
+   ],
+   "unit": "pt",
+   "ocr_score": 0.5140380039811134,
+   "ocr_candidate": "OCm)"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 3,
+   "bbox": [
+    280.94960530598956,
+    232.1292521158854,
+    286.46673583984375,
+    235.5118408203125
+   ],
+   "unit": "pt",
+   "ocr_score": 0.5389402657747269,
+   "ocr_candidate": "08"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 3,
+   "bbox": [
+    345.0332845052083,
+    257.92138671875,
+    354.7943522135417,
+    267.2234700520833
+   ],
+   "unit": "pt",
+   "ocr_score": 0.9057276844978333,
+   "ocr_candidate": "品"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 3,
+   "bbox": [
+    232.9929402669271,
+    287.94175211588544,
+    238.085693359375,
+    294.28407796223956
+   ],
+   "unit": "pt",
+   "ocr_score": 0.796188235282898,
+   "ocr_candidate": "G"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 3,
+   "bbox": [
+    231.71976725260416,
+    298.93511962890625,
+    238.9344685872396,
+    316.6936442057292
+   ],
+   "unit": "pt",
+   "ocr_score": 0.8794726729393005,
+   "ocr_candidate": "00"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 3,
+   "bbox": [
+    232.56854248046875,
+    321.76751708984375,
+    238.51009114583334,
+    338.257568359375
+   ],
+   "unit": "pt",
+   "ocr_score": 0.6332813501358032,
+   "ocr_candidate": "00"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 3,
+   "bbox": [
+    241.4808553059896,
+    342.0629475911458,
+    246.5735880533854,
+    348.4053141276042
+   ],
+   "unit": "pt",
+   "ocr_score": 0.7601395845413208,
+   "ocr_candidate": "C"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 3,
+   "bbox": [
+    311.50604248046875,
+    340.37168375651044,
+    317.023193359375,
+    373.7746175130208
+   ],
+   "unit": "pt",
+   "ocr_score": 0.727981972694397,
+   "ocr_candidate": "00000"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 3,
+   "bbox": [
+    311.93044026692706,
+    371.6604817708333,
+    317.023193359375,
+    378.0028483072917
+   ],
+   "unit": "pt",
+   "ocr_score": 0.6419124603271484,
+   "ocr_candidate": "C"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "page": 3,
+   "bbox": [
+    0.0,
+    0.0,
+    842.0,
+    595.3333333333334
+   ],
+   "candidate_grid": [
+    [
+     "",
+     "",
+     "85OHM(+/-10%)DIFFPAIRS PCle differential pairs C OCm) 08 品 G 00 00 C 00000 C TransmissionLineStructureTable",
+     "",
+     ""
+    ],
+    [
+     "Target Impe",
+     "dar",
+     "Target Impedance|Calculated Impedance|Trace layer Lower TraceWidth|Upper TraceWidth Gap",
+     "Re",
+     "Reference layers"
+    ],
+    [
+     "100",
+     "",
+     "99.96 Top Layer 5.1mil(0.130mm) 5.1mil(0.130mm) 4.0mil(0.102mm)| Layer 2",
+     "Lay",
+     "er2"
+    ],
+    [
+     "90",
+     "",
+     "91.41 Top Layer 7.0mil(0.178mm) 7.0mil(0.178mm) 4.0mil(0.102mm)",
+     "Lay",
+     "Layer 2"
+    ],
+    [
+     "85",
+     "",
+     "85.01 Top Layer 8.8mil(0.223mm) 8.8mil(0.223mm) 4.0mil(0.102mm)",
+     "Lay",
+     "Layer 2"
+    ],
+    [
+     "100",
+     "",
+     "99.99 Layer 2 2.6mil(0.066mm) 2.0mil(0.052mm) 4.0mil(0.102mm)",
+     "",
+     "Top Layer,Layer 3"
+    ],
+    [
+     "90",
+     "",
+     "90.00 Layer 2 3.4mil(0.087mm) 3.4mil(0.087mm) 4.0mil(0.102mm)",
+     "",
+     "Top Layer,Layer 3"
+    ],
+    [
+     "85",
+     "",
+     "85.00 Layer 2 4.3mil(0.110mm) 4.3mil(0.110mm) 4.0mil(0.102mm)",
+     "",
+     "Top Layer,Layer 3"
+    ],
+    [
+     "100",
+     "",
+     "99.99 Layer 3 2.6mil(0.066mm) 2.0mil(0.052mm) 4.0mil(0.102mm)",
+     "Lay",
+     "Layer 2,Bottom Layer"
+    ],
+    [
+     "90",
+     "",
+     "90.00 Layer 3 3.4mil(0.087mm) 3.4mil(0.087mm) 4.0mil(0.102mm)",
+     "Lay",
+     "Layer2,BottomLayer"
+    ],
+    [
+     "85",
+     "",
+     "85.00 Layer 3 4.3mil(0.110mm) 4.3mil(0.110mm) 4.0mil(0.102mm)",
+     "Lay",
+     "ENTIAL Layer 2,Bottom Layer ED IN THIS DRAWING IS THE SOLE PROPERTY"
+    ],
+    [
+     "100",
+     "",
+     "99.96 Bottom Layer|5.1mil(0.130mm) 5.1mil(0.130mm) 4.0mil(0.102mm)",
+     "Lay",
+     "Layer 3 ORATION.ANY REPRODUCTION IN PART OR VRITTENPERMISSIONISPROHIBITED."
+    ],
+    [
+     "A 90",
+     "",
+     "91.41 Bottom Layer|7.0mil(0.178mm) 7.0mil(0.178mm) 4.0mil(0.102mm)",
+     "Lay",
+     "Layer3 E"
+    ]
+   ]
+  },
+  "reason": "整页外框与表格相连，保留候选网格供查漏"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 4,
+   "bbox": [
+    236.38810221354166,
+    275.67991129557294,
+    242.32963053385416,
+    282.02223714192706
+   ],
+   "unit": "pt",
+   "ocr_score": 0.766116738319397,
+   "ocr_candidate": "G"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 4,
+   "bbox": [
+    235.96370442708334,
+    309.0828450520833,
+    243.17842610677084,
+    325.5729166666667
+   ],
+   "unit": "pt",
+   "ocr_score": 0.8324605226516724,
+   "ocr_candidate": "00"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 4,
+   "bbox": [
+    244.87601725260416,
+    330.2239583333333,
+    249.96875,
+    336.14345296223956
+   ],
+   "unit": "pt",
+   "ocr_score": 0.8290814757347107,
+   "ocr_candidate": "C"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "page": 4,
+   "bbox": [
+    0.0,
+    0.0,
+    842.0,
+    595.3333333333334
+   ],
+   "candidate_grid": [
+    [
+     "",
+     "",
+     "90OHM(+/-10%)DIFFPAIRS USB differential pairs G 00 C TransmissionLineStructureTable",
+     "",
+     ""
+    ],
+    [
+     "Target Impeda",
+     "",
+     "Target Impedance|Calculated ImpedanceTrace layer LowerTraceWidthUpperTraceWidth Gap",
+     "Re",
+     "Reference layers"
+    ],
+    [
+     "90",
+     "",
+     "91.41 Top Layer 7.0mil(0.178mm) 7.0mil(0.178mm) 4.0mil(0.102mm)|Layer2",
+     "La",
+     ""
+    ],
+    [
+     "90",
+     "",
+     "91.41 Bottom Layer 7.0mil(0.178mm) 7.0mil(0.178mm) 4.0mil(0.102mm)|Layer 3",
+     "La",
+     ""
+    ],
+    [
+     "",
+     "",
+     "Title: BW2098POE Revision: Number: D2098000 E3 Date:22/05/2024 Sheet:4 of 5 Drawn by:Brian Weinstein",
+     "R4M1",
+     "LUXonjs PROPRIETARYANDCONFIDENTIAL THE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY OFLUXONISHOLDINGCORPORATION.ANYREPRODUCTIONINPARTOR ASA WHOLE WITHOUT THEWRITTEN PERMISSIONIS PROHIBITED."
+    ]
+   ]
+  },
+  "reason": "整页外框与表格相连，保留候选网格供查漏"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 5,
+   "bbox": [
+    344.60888671875,
+    138.26277669270834,
+    366.6774088541667,
+    148.41051228841147
+   ],
+   "unit": "pt",
+   "ocr_score": 0.5482457975546519,
+   "ocr_candidate": "SSU"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 5,
+   "bbox": [
+    370.92138671875,
+    259.61269124348956,
+    380.6824544270833,
+    268.91477457682294
+   ],
+   "unit": "pt",
+   "ocr_score": 0.5446825623512268,
+   "ocr_candidate": "品"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 5,
+   "bbox": [
+    266.09576416015625,
+    287.94175211588544,
+    271.1885172526042,
+    293.86126708984375
+   ],
+   "unit": "pt",
+   "ocr_score": 0.9255601763725281,
+   "ocr_candidate": "G"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 5,
+   "local_check": {
+    "text": "",
+    "score": 0.0
+   },
+   "bbox": [
+    340.36492919921875,
+    337.41192626953125,
+    346.3064371744792,
+    373.351806640625
+   ],
+   "unit": "pt",
+   "ocr_score": 0.9681061605612437,
+   "ocr_candidate": "000000"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "file": "BW2098POE.PDF",
+   "page": 5,
+   "bbox": [
+    368.7993977864583,
+    348.4053141276042,
+    374.3165283203125,
+    367.8551025390625
+   ],
+   "unit": "pt",
+   "ocr_score": 0.5192611614863077,
+   "ocr_candidate": "066"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "page": 5,
+   "bbox": [
+    0.0,
+    0.0,
+    842.0,
+    595.3333333333334
+   ],
+   "candidate_grid": [
+    [
+     "TransmissionLineStructureTable",
+     "ALLOTHERDIFFERENTIALPAIRSARE100OHM+/-10% MIPI,ETHERNETDIFFERENTIALPAIRS GND GND SSU 8 GND 品 G 000000 066 GND GND",
+     ""
+    ],
+    [
+     "Target Impedance| Cal",
+     "Target Impedance|Calculated Impedance|Trace layer LowerTraceWidthUpperTraceWidth Gap",
+     "Reference layers"
+    ],
+    [
+     "100 99.96",
+     "Top Layer 5.1mil(0.130mm) 5.1mil(0.130mm) 4.0mil(0.102mm)|Layer 2",
+     "er2個"
+    ],
+    [
+     "100 99.96",
+     "Bottom Layer 5.1mil(0.130mm) 5.1mil(0.130mm) 4.0mil(0.102mm)|Layer 3",
+     "er3"
+    ],
+    [
+     "",
+     "Title: BW2098POE Revision: R4M1 Number: D2098000 E3 Date:22/05/2024 Sheet:5 of 5 Drawnby:BrianWeinstein",
+     "LUXonjs PROPRIETARY AND CONFIDENTIAL THE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY OFLUXONISHOLDINGCORPORATION.ANYREPRODUCTIONINPARTOR AS A WHOLE WITHOUT THEWRITTEN PERMISSION IS PROHIBITED."
+    ]
+   ]
+  },
+  "reason": "整页外框与表格相连，保留候选网格供查漏"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "page": 2,
+   "bbox": [
+    350.94910788235296,
+    106.23200433333334,
+    449.66716119999995,
+    372.02795433333335
+   ],
+   "candidate": "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+   "kind": "table"
+  },
+  "reason": "无文字的网格候选，保留图形区域"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "page": 3,
+   "bbox": [
+    488.0772,
+    529.0751,
+    602.9765,
+    536.5751000000002
+   ],
+   "candidate": "Number:D2098000 Revision:",
+   "kind": "text"
+  },
+  "reason": "与前景表格重叠的底层文本，请核对可见性"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "page": 3,
+   "bbox": [
+    605.5006000000001,
+    533.4190000000002,
+    614.6656,
+    540.9190000000002
+   ],
+   "candidate": "E3",
+   "kind": "text"
+  },
+  "reason": "与前景表格重叠的底层文本，请核对可见性"
+ },
+ {
+  "file": "BW2098POE.PDF",
+  "location": {
+   "page": 5,
+   "bbox": [
+    342.4868977864583,
+    161.51798502604166,
+    349.2772216796875,
+    170.39724731445312
+   ],
+   "candidate": "8",
+   "kind": "text"
+  },
+  "reason": "低对比孔阵列或彩色图形中的孤立符号"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 0,
+   "stream": "Texts6/Data",
+   "xy": [
+    58288193,
+    32321181
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 275,
+   "stream": "Texts6/Data",
+   "xy": [
+    59527557,
+    28897638
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 550,
+   "stream": "Texts6/Data",
+   "xy": [
+    60528832,
+    24427890
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 825,
+   "stream": "Texts6/Data",
+   "xy": [
+    64999998,
+    13740157
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 1100,
+   "stream": "Texts6/Data",
+   "xy": [
+    53464565,
+    31535433
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 1375,
+   "stream": "Texts6/Data",
+   "xy": [
+    60187006,
+    28653151
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 1650,
+   "stream": "Texts6/Data",
+   "xy": [
+    49615847,
+    13779526
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 1925,
+   "stream": "Texts6/Data",
+   "xy": [
+    53446554,
+    25124721
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 2200,
+   "stream": "Texts6/Data",
+   "xy": [
+    52894677,
+    24612910
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 2475,
+   "stream": "Texts6/Data",
+   "xy": [
+    53563969,
+    24612910
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 2750,
+   "stream": "Texts6/Data",
+   "xy": [
+    53800885,
+    25124721
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 3025,
+   "stream": "Texts6/Data",
+   "xy": [
+    67165352,
+    13740157
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 3300,
+   "stream": "Texts6/Data",
+   "xy": [
+    58976378,
+    13228346
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 3575,
+   "stream": "Texts6/Data",
+   "xy": [
+    52716525,
+    32637800
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 3850,
+   "stream": "Texts6/Data",
+   "xy": [
+    46938681,
+    31338580
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 4125,
+   "stream": "Texts6/Data",
+   "xy": [
+    53464565,
+    31023622
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 4400,
+   "stream": "Texts6/Data",
+   "xy": [
+    55393699,
+    29960630
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 4675,
+   "stream": "Texts6/Data",
+   "xy": [
+    65478712,
+    31496064
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 4950,
+   "stream": "Texts6/Data",
+   "xy": [
+    58871032,
+    18674245
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 5225,
+   "stream": "Texts6/Data",
+   "xy": [
+    60388126,
+    18681166
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 5500,
+   "stream": "Texts6/Data",
+   "xy": [
+    66850392,
+    25629921
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 5775,
+   "stream": "Texts6/Data",
+   "xy": [
+    57776960,
+    26238478
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 6050,
+   "stream": "Texts6/Data",
+   "xy": [
+    55157476,
+    26102362
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 6325,
+   "stream": "Texts6/Data",
+   "xy": [
+    55157476,
+    25433071
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 6600,
+   "stream": "Texts6/Data",
+   "xy": [
+    55274891,
+    25748031
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 6875,
+   "stream": "Texts6/Data",
+   "xy": [
+    55274891,
+    26102362
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 7150,
+   "stream": "Texts6/Data",
+   "xy": [
+    64881888,
+    17559055
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 7425,
+   "stream": "Texts6/Data",
+   "xy": [
+    64921258,
+    16771654
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 7700,
+   "stream": "Texts6/Data",
+   "xy": [
+    67204722,
+    17559055
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 7975,
+   "stream": "Texts6/Data",
+   "xy": [
+    65708657,
+    15472441
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 8250,
+   "stream": "Texts6/Data",
+   "xy": [
+    67677164,
+    17047245
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 8525,
+   "stream": "Texts6/Data",
+   "xy": [
+    62992122,
+    11525592
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 8800,
+   "stream": "Texts6/Data",
+   "xy": [
+    63385826,
+    11525592
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 9075,
+   "stream": "Texts6/Data",
+   "xy": [
+    63779524,
+    11525592
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 9350,
+   "stream": "Texts6/Data",
+   "xy": [
+    63149604,
+    25551181
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 9625,
+   "stream": "Texts6/Data",
+   "xy": [
+    62425194,
+    29940059
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 9900,
+   "stream": "Texts6/Data",
+   "xy": [
+    66093063,
+    19294150
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 10175,
+   "stream": "Texts6/Data",
+   "xy": [
+    42174901,
+    18700785
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 10450,
+   "stream": "Texts6/Data",
+   "xy": [
+    51653543,
+    28307086
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 10725,
+   "stream": "Texts6/Data",
+   "xy": [
+    54537107,
+    10629920
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 11000,
+   "stream": "Texts6/Data",
+   "xy": [
+    38985926,
+    30314959
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 11275,
+   "stream": "Texts6/Data",
+   "xy": [
+    68907185,
+    30314959
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 11550,
+   "stream": "Texts6/Data",
+   "xy": [
+    53800036,
+    20813355
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 11825,
+   "stream": "Texts6/Data",
+   "xy": [
+    40568123,
+    25701078
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 12100,
+   "stream": "Texts6/Data",
+   "xy": [
+    60064318,
+    26515746
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 12375,
+   "stream": "Texts6/Data",
+   "xy": [
+    40196850,
+    19527559
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 12650,
+   "stream": "Texts6/Data",
+   "xy": [
+    50009548,
+    14566927
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 12925,
+   "stream": "Texts6/Data",
+   "xy": [
+    54261516,
+    11417321
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 13200,
+   "stream": "Texts6/Data",
+   "xy": [
+    50403248,
+    13779526
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 13475,
+   "stream": "Texts6/Data",
+   "xy": [
+    49222146,
+    14566927
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 13750,
+   "stream": "Texts6/Data",
+   "xy": [
+    48858267,
+    14015748
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 14025,
+   "stream": "Texts6/Data",
+   "xy": [
+    48858267,
+    14803149
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 14300,
+   "stream": "Texts6/Data",
+   "xy": [
+    40960107,
+    21959010
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 14575,
+   "stream": "Texts6/Data",
+   "xy": [
+    58976379,
+    27647637
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 14850,
+   "stream": "Texts6/Data",
+   "xy": [
+    58976379,
+    28553149
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 15125,
+   "stream": "Texts6/Data",
+   "xy": [
+    58297245,
+    27647637
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 15400,
+   "stream": "Texts6/Data",
+   "xy": [
+    58297245,
+    28553149
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 15675,
+   "stream": "Texts6/Data",
+   "xy": [
+    57056792,
+    27598424
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 15950,
+   "stream": "Texts6/Data",
+   "xy": [
+    56771653,
+    25078740
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 16225,
+   "stream": "Texts6/Data",
+   "xy": [
+    59527559,
+    26889763
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 16500,
+   "stream": "Texts6/Data",
+   "xy": [
+    59527559,
+    25708661
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 16775,
+   "stream": "Texts6/Data",
+   "xy": [
+    57883563,
+    24606298
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 17050,
+   "stream": "Texts6/Data",
+   "xy": [
+    53552855,
+    17814959
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 17325,
+   "stream": "Texts6/Data",
+   "xy": [
+    58307086,
+    19527559
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 17600,
+   "stream": "Texts6/Data",
+   "xy": [
+    57716535,
+    19724409
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 17875,
+   "stream": "Texts6/Data",
+   "xy": [
+    57224409,
+    19724409
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 18150,
+   "stream": "Texts6/Data",
+   "xy": [
+    54812697,
+    20708660
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 18425,
+   "stream": "Texts6/Data",
+   "xy": [
+    54832382,
+    21358266
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 18700,
+   "stream": "Texts6/Data",
+   "xy": [
+    57686713,
+    22244093
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 18975,
+   "stream": "Texts6/Data",
+   "xy": [
+    57686713,
+    21161416
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 19250,
+   "stream": "Texts6/Data",
+   "xy": [
+    57489863,
+    23543305
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 19525,
+   "stream": "Texts6/Data",
+   "xy": [
+    57027559,
+    23267716
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 19800,
+   "stream": "Texts6/Data",
+   "xy": [
+    53779527,
+    18543307
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 20075,
+   "stream": "Texts6/Data",
+   "xy": [
+    55737893,
+    19192911
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 20350,
+   "stream": "Texts6/Data",
+   "xy": [
+    56111909,
+    19685037
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 20625,
+   "stream": "Texts6/Data",
+   "xy": [
+    56584351,
+    19192913
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 20900,
+   "stream": "Texts6/Data",
+   "xy": [
+    56151280,
+    18346455
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 21175,
+   "stream": "Texts6/Data",
+   "xy": [
+    54837671,
+    18740157
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 21450,
+   "stream": "Texts6/Data",
+   "xy": [
+    54468504,
+    20610236
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 21725,
+   "stream": "Texts6/Data",
+   "xy": [
+    48119784,
+    16771651
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 22000,
+   "stream": "Texts6/Data",
+   "xy": [
+    47413407,
+    11940476
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 22275,
+   "stream": "Texts6/Data",
+   "xy": [
+    62086614,
+    22598425
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 22550,
+   "stream": "Texts6/Data",
+   "xy": [
+    62362202,
+    32755905
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 22825,
+   "stream": "Texts6/Data",
+   "xy": [
+    61574801,
+    32755905
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 23100,
+   "stream": "Texts6/Data",
+   "xy": [
+    67121714,
+    21313332
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 23375,
+   "stream": "Texts6/Data",
+   "xy": [
+    64694878,
+    19748663
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 23650,
+   "stream": "Texts6/Data",
+   "xy": [
+    62795274,
+    22578740
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 23925,
+   "stream": "Texts6/Data",
+   "xy": [
+    63277264,
+    22362203
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 24200,
+   "stream": "Texts6/Data",
+   "xy": [
+    63277264,
+    23149605
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 24475,
+   "stream": "Texts6/Data",
+   "xy": [
+    63316632,
+    32637794
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 24750,
+   "stream": "Texts6/Data",
+   "xy": [
+    68316634,
+    11220471
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 25025,
+   "stream": "Texts6/Data",
+   "xy": [
+    40196850,
+    27901574
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 25300,
+   "stream": "Texts6/Data",
+   "xy": [
+    40196850,
+    23464567
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 25575,
+   "stream": "Texts6/Data",
+   "xy": [
+    39576477,
+    32086612
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 25850,
+   "stream": "Texts6/Data",
+   "xy": [
+    39576477,
+    11220471
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 26125,
+   "stream": "Texts6/Data",
+   "xy": [
+    68316634,
+    32086612
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 26400,
+   "stream": "Texts6/Data",
+   "xy": [
+    56259548,
+    21496061
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 26675,
+   "stream": "Texts6/Data",
+   "xy": [
+    47017422,
+    14763778
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 26950,
+   "stream": "Texts6/Data",
+   "xy": [
+    63346455,
+    10511811
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 27225,
+   "stream": "Texts6/Data",
+   "xy": [
+    63503937,
+    15669291
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 27500,
+   "stream": "Texts6/Data",
+   "xy": [
+    68622045,
+    17677165
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 27775,
+   "stream": "Texts6/Data",
+   "xy": [
+    69448819,
+    17677165
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 28050,
+   "stream": "Texts6/Data",
+   "xy": [
+    69225489,
+    19472685
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 28325,
+   "stream": "Texts6/Data",
+   "xy": [
+    69291338,
+    20944882
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 28600,
+   "stream": "Texts6/Data",
+   "xy": [
+    68937008,
+    15669291
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 28875,
+   "stream": "Texts6/Data",
+   "xy": [
+    69055116,
+    16968504
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 29150,
+   "stream": "Texts6/Data",
+   "xy": [
+    51584351,
+    12441059
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 29425,
+   "stream": "Texts6/Data",
+   "xy": [
+    55314967,
+    30433063
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 29700,
+   "stream": "Texts6/Data",
+   "xy": [
+    39802906,
+    14951030
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 29975,
+   "stream": "Texts6/Data",
+   "xy": [
+    39803149,
+    16683070
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 30250,
+   "stream": "Texts6/Data",
+   "xy": [
+    39803149,
+    13218503
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 30525,
+   "stream": "Texts6/Data",
+   "xy": [
+    67800234,
+    19611179
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 30800,
+   "stream": "Texts6/Data",
+   "xy": [
+    62607972,
+    20708660
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 31075,
+   "stream": "Texts6/Data",
+   "xy": [
+    68277264,
+    18622046
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 31350,
+   "stream": "Texts6/Data",
+   "xy": [
+    63237894,
+    18661416
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 31625,
+   "stream": "Texts6/Data",
+   "xy": [
+    63237894,
+    17322833
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 31900,
+   "stream": "Texts6/Data",
+   "xy": [
+    64895008,
+    18381807
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 32175,
+   "stream": "Texts6/Data",
+   "xy": [
+    66456691,
+    16889764
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Overlay",
+   "offset": 39191,
+   "stream": "Texts6/Data",
+   "xy": [
+    40661188,
+    20626076
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Overlay",
+   "offset": 39454,
+   "stream": "Texts6/Data",
+   "xy": [
+    40615684,
+    23209508
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 101420,
+   "stream": "Texts6/Data",
+   "xy": [
+    41368110,
+    28040877
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 101695,
+   "stream": "Texts6/Data",
+   "xy": [
+    60590549,
+    23937008
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 101970,
+   "stream": "Texts6/Data",
+   "xy": [
+    60629919,
+    25314960
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 102243,
+   "stream": "Texts6/Data",
+   "xy": [
+    59606298,
+    23308284
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 102518,
+   "stream": "Texts6/Data",
+   "xy": [
+    59153542,
+    23308284
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 102793,
+   "stream": "Texts6/Data",
+   "xy": [
+    58818896,
+    23818898
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 103068,
+   "stream": "Texts6/Data",
+   "xy": [
+    59606297,
+    24330709
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 103343,
+   "stream": "Texts6/Data",
+   "xy": [
+    59133856,
+    24330709
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 103618,
+   "stream": "Texts6/Data",
+   "xy": [
+    59330707,
+    24881890
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 103893,
+   "stream": "Texts6/Data",
+   "xy": [
+    59330707,
+    25157480
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 104168,
+   "stream": "Texts6/Data",
+   "xy": [
+    59330707,
+    25472441
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 104443,
+   "stream": "Texts6/Data",
+   "xy": [
+    60875521,
+    26348426
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 104718,
+   "stream": "Texts6/Data",
+   "xy": [
+    53685892,
+    25396226
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 104993,
+   "stream": "Texts6/Data",
+   "xy": [
+    48677544,
+    14861833
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 105268,
+   "stream": "Texts6/Data",
+   "xy": [
+    53328446,
+    25400311
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 105543,
+   "stream": "Texts6/Data",
+   "xy": [
+    60787400,
+    29133858
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 105818,
+   "stream": "Texts6/Data",
+   "xy": [
+    59011650,
+    29094488
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 106093,
+   "stream": "Texts6/Data",
+   "xy": [
+    60078739,
+    28149606
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 106368,
+   "stream": "Texts6/Data",
+   "xy": [
+    59015747,
+    28149606
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 106643,
+   "stream": "Texts6/Data",
+   "xy": [
+    60035272,
+    29094488
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 106918,
+   "stream": "Texts6/Data",
+   "xy": [
+    59015746,
+    30039370
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 107193,
+   "stream": "Texts6/Data",
+   "xy": [
+    57874014,
+    28700787
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 107468,
+   "stream": "Texts6/Data",
+   "xy": [
+    49003619,
+    15974876
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 107743,
+   "stream": "Texts6/Data",
+   "xy": [
+    66092517,
+    32670432
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 108018,
+   "stream": "Texts6/Data",
+   "xy": [
+    67007872,
+    31968506
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 108293,
+   "stream": "Texts6/Data",
+   "xy": [
+    66163380,
+    30775591
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 108568,
+   "stream": "Texts6/Data",
+   "xy": [
+    59094520,
+    18316977
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 108843,
+   "stream": "Texts6/Data",
+   "xy": [
+    65196848,
+    21692913
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 109118,
+   "stream": "Texts6/Data",
+   "xy": [
+    59251966,
+    14645669
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 109393,
+   "stream": "Texts6/Data",
+   "xy": [
+    65157478,
+    22362205
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 109668,
+   "stream": "Texts6/Data",
+   "xy": [
+    58188976,
+    18740158
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 109943,
+   "stream": "Texts6/Data",
+   "xy": [
+    60236220,
+    18740158
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 110218,
+   "stream": "Texts6/Data",
+   "xy": [
+    63129921,
+    28228347
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 110493,
+   "stream": "Texts6/Data",
+   "xy": [
+    64173226,
+    32322835
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 110768,
+   "stream": "Texts6/Data",
+   "xy": [
+    57559053,
+    23110236
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 111043,
+   "stream": "Texts6/Data",
+   "xy": [
+    60669293,
+    22972441
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 111318,
+   "stream": "Texts6/Data",
+   "xy": [
+    60196850,
+    22972441
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 111593,
+   "stream": "Texts6/Data",
+   "xy": [
+    58523620,
+    24443918
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 111868,
+   "stream": "Texts6/Data",
+   "xy": [
+    47453072,
+    13237722
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 112143,
+   "stream": "Texts6/Data",
+   "xy": [
+    47453072,
+    13749533
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 112418,
+   "stream": "Texts6/Data",
+   "xy": [
+    48397955,
+    11221974
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 112693,
+   "stream": "Texts6/Data",
+   "xy": [
+    48397955,
+    11725911
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 112968,
+   "stream": "Texts6/Data",
+   "xy": [
+    40177164,
+    13169291
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 113243,
+   "stream": "Texts6/Data",
+   "xy": [
+    40177164,
+    16633858
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 113518,
+   "stream": "Texts6/Data",
+   "xy": [
+    40314960,
+    17874016
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 113793,
+   "stream": "Texts6/Data",
+   "xy": [
+    40176921,
+    14901818
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 114068,
+   "stream": "Texts6/Data",
+   "xy": [
+    47453072,
+    10718037
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 114343,
+   "stream": "Texts6/Data",
+   "xy": [
+    47453072,
+    11221974
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 114618,
+   "stream": "Texts6/Data",
+   "xy": [
+    47453072,
+    11725911
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 114893,
+   "stream": "Texts6/Data",
+   "xy": [
+    47453072,
+    12229848
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 115168,
+   "stream": "Texts6/Data",
+   "xy": [
+    47453072,
+    12733785
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 115443,
+   "stream": "Texts6/Data",
+   "xy": [
+    48397955,
+    10718037
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 115718,
+   "stream": "Texts6/Data",
+   "xy": [
+    48397955,
+    12733785
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 115993,
+   "stream": "Texts6/Data",
+   "xy": [
+    48397955,
+    12229848
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 116268,
+   "stream": "Texts6/Data",
+   "xy": [
+    48397955,
+    13237722
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 116543,
+   "stream": "Texts6/Data",
+   "xy": [
+    47463641,
+    14389937
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 116818,
+   "stream": "Texts6/Data",
+   "xy": [
+    54813864,
+    20040972
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 117093,
+   "stream": "Texts6/Data",
+   "xy": [
+    41761810,
+    11111744
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 117368,
+   "stream": "Texts6/Data",
+   "xy": [
+    69320863,
+    30796783
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 117643,
+   "stream": "Texts6/Data",
+   "xy": [
+    66958661,
+    11111744
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 117918,
+   "stream": "Texts6/Data",
+   "xy": [
+    58897287,
+    26446389
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 118193,
+   "stream": "Texts6/Data",
+   "xy": [
+    40136636,
+    13808349
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 118468,
+   "stream": "Texts6/Data",
+   "xy": [
+    40136393,
+    15540876
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 118743,
+   "stream": "Texts6/Data",
+   "xy": [
+    40136636,
+    17272916
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 119018,
+   "stream": "Texts6/Data",
+   "xy": [
+    42479615,
+    31585698
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 119293,
+   "stream": "Texts6/Data",
+   "xy": [
+    41784167,
+    31570900
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 119568,
+   "stream": "Texts6/Data",
+   "xy": [
+    40187007,
+    22135366
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 119843,
+   "stream": "Texts6/Data",
+   "xy": [
+    58123253,
+    24149916
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 120118,
+   "stream": "Texts6/Data",
+   "xy": [
+    57252771,
+    24464845
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 120393,
+   "stream": "Texts6/Data",
+   "xy": [
+    56390968,
+    24661726
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 120668,
+   "stream": "Texts6/Data",
+   "xy": [
+    57687009,
+    25895208
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 120943,
+   "stream": "Texts6/Data",
+   "xy": [
+    48983970,
+    14301818
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 121218,
+   "stream": "Texts6/Data",
+   "xy": [
+    48983970,
+    13908117
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 121493,
+   "stream": "Texts6/Data",
+   "xy": [
+    68924879,
+    11250466
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 121768,
+   "stream": "Texts6/Data",
+   "xy": [
+    40184722,
+    32116607
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 122043,
+   "stream": "Texts6/Data",
+   "xy": [
+    40184722,
+    11250466
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 122318,
+   "stream": "Texts6/Data",
+   "xy": [
+    68924879,
+    32116607
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 122593,
+   "stream": "Texts6/Data",
+   "xy": [
+    69360236,
+    26072373
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 122868,
+   "stream": "Texts6/Data",
+   "xy": [
+    67155511,
+    28040877
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 123143,
+   "stream": "Texts6/Data",
+   "xy": [
+    62509842,
+    26072373
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 123418,
+   "stream": "Texts6/Data",
+   "xy": [
+    66267399,
+    27589048
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 123693,
+   "stream": "Texts6/Data",
+   "xy": [
+    64003620,
+    26900072
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 123968,
+   "stream": "Texts6/Data",
+   "xy": [
+    64712279,
+    27982749
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 124243,
+   "stream": "Texts6/Data",
+   "xy": [
+    67844488,
+    28040877
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 124518,
+   "stream": "Texts6/Data",
+   "xy": [
+    48979290,
+    15106209
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 124793,
+   "stream": "Texts6/Data",
+   "xy": [
+    49003619,
+    15541805
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 125068,
+   "stream": "Texts6/Data",
+   "xy": [
+    50068897,
+    14103986
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 125343,
+   "stream": "Texts6/Data",
+   "xy": [
+    49438975,
+    14103986
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 125618,
+   "stream": "Texts6/Data",
+   "xy": [
+    50620078,
+    15363712
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 125893,
+   "stream": "Texts6/Data",
+   "xy": [
+    49197556,
+    11139422
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 126168,
+   "stream": "Texts6/Data",
+   "xy": [
+    49718502,
+    11127491
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 126443,
+   "stream": "Texts6/Data",
+   "xy": [
+    52152425,
+    16424816
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 126718,
+   "stream": "Texts6/Data",
+   "xy": [
+    52027594,
+    13533176
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 126993,
+   "stream": "Texts6/Data",
+   "xy": [
+    51791373,
+    13533176
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 127268,
+   "stream": "Texts6/Data",
+   "xy": [
+    52814995,
+    13533176
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 127543,
+   "stream": "Texts6/Data",
+   "xy": [
+    52578775,
+    13533176
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 127818,
+   "stream": "Texts6/Data",
+   "xy": [
+    50671446,
+    15747629
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 128093,
+   "stream": "Texts6/Data",
+   "xy": [
+    49399605,
+    13159104
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 128368,
+   "stream": "Texts6/Data",
+   "xy": [
+    49832678,
+    13159105
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 128643,
+   "stream": "Texts6/Data",
+   "xy": [
+    52283464,
+    14685038
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 128918,
+   "stream": "Texts6/Data",
+   "xy": [
+    50620077,
+    14556625
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 129193,
+   "stream": "Texts6/Data",
+   "xy": [
+    49978063,
+    14695519
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 129468,
+   "stream": "Texts6/Data",
+   "xy": [
+    67231964,
+    22037867
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 129743,
+   "stream": "Texts6/Data",
+   "xy": [
+    55460312,
+    21644167
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 130018,
+   "stream": "Texts6/Data",
+   "xy": [
+    56444564,
+    17301784
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 130293,
+   "stream": "Texts6/Data",
+   "xy": [
+    57204724,
+    21847520
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 130568,
+   "stream": "Texts6/Data",
+   "xy": [
+    56444564,
+    18957159
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 130843,
+   "stream": "Texts6/Data",
+   "xy": [
+    56141733,
+    21845269
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 131118,
+   "stream": "Texts6/Data",
+   "xy": [
+    57336611,
+    20221980
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 131393,
+   "stream": "Texts6/Data",
+   "xy": [
+    54675196,
+    18580385
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 131668,
+   "stream": "Texts6/Data",
+   "xy": [
+    55499682,
+    17341155
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 131943,
+   "stream": "Texts6/Data",
+   "xy": [
+    60659448,
+    21229854
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 132218,
+   "stream": "Texts6/Data",
+   "xy": [
+    60184722,
+    19596922
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 132493,
+   "stream": "Texts6/Data",
+   "xy": [
+    60659448,
+    22095996
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 132768,
+   "stream": "Texts6/Data",
+   "xy": [
+    59931402,
+    21210803
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 133043,
+   "stream": "Texts6/Data",
+   "xy": [
+    59045273,
+    21190484
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 133318,
+   "stream": "Texts6/Data",
+   "xy": [
+    60027239,
+    21959128
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 133593,
+   "stream": "Texts6/Data",
+   "xy": [
+    55972123,
+    18174751
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 133868,
+   "stream": "Texts6/Data",
+   "xy": [
+    55539052,
+    18888261
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Overlay",
+   "offset": 135265,
+   "stream": "Texts6/Data",
+   "xy": [
+    53681104,
+    31525590
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Overlay",
+   "offset": 135529,
+   "stream": "Texts6/Data",
+   "xy": [
+    59665356,
+    31486220
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Overlay",
+   "offset": 138976,
+   "stream": "Texts6/Data",
+   "xy": [
+    48666968,
+    13703498
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Overlay",
+   "offset": 139240,
+   "stream": "Texts6/Data",
+   "xy": [
+    38724244,
+    26680850
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Overlay",
+   "offset": 139503,
+   "stream": "Texts6/Data",
+   "xy": [
+    38765504,
+    29577438
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Overlay",
+   "offset": 139766,
+   "stream": "Texts6/Data",
+   "xy": [
+    38761364,
+    22182574
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Top Overlay",
+   "offset": 140029,
+   "stream": "Texts6/Data",
+   "xy": [
+    38753112,
+    25153434
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Assembly Notes",
+   "offset": 217385,
+   "stream": "Texts6/Data",
+   "xy": [
+    38618897,
+    20726001
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "layer": "Assembly Notes",
+   "offset": 217662,
+   "stream": "Texts6/Data",
+   "xy": [
+    52992110,
+    14722397
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "kind": 1,
+   "stream": "Dimensions6/Data",
+   "offset": 0,
+   "layer": "MECHANICAL11",
+   "anchor": [
+    "3874.0155mil",
+    "3716.5354mil"
+   ],
+   "unit": "Millimeters"
+  },
+  "reason": "verify rendered dimension in Altium",
+  "properties": {
+   "SELECTION": "FALSE",
+   "LAYER": "MECHANICAL11",
+   "LOCKED": "FALSE",
+   "POLYGONOUTLINE": "FALSE",
+   "USERROUTED": "TRUE",
+   "KEEPOUT": "FALSE",
+   "UNIONINDEX": "0",
+   "PRIMITIVELOCK": "TRUE",
+   "DIMENSIONLAYER": "MECHANICAL11",
+   "DIMENSIONLOCKED": "FALSE",
+   "OBJECTID": "13",
+   "DIMENSIONKIND": "1",
+   "DRCERROR": "FALSE",
+   "VINDEXFORSAVE": "0",
+   "LX": "3845.3937mil",
+   "LY": "3251.0945mil",
+   "HX": "5705.772mil",
+   "HY": "3741.5354mil",
+   "X1": "3850.3937mil",
+   "Y1": "3716.5354mil",
+   "X2": "13603.3096mil",
+   "Y2": "9890.0582mil",
+   "TEXTX": "3874.0155mil",
+   "TEXTY": "3716.5354mil",
+   "HEIGHT": "10mil",
+   "LINEWIDTH": "10mil",
+   "TEXTHEIGHT": "60mil",
+   "TEXTWIDTH": "6mil",
+   "FONT": "DEFAULT",
+   "STYLE": "None",
+   "TEXTLINEWIDTH": "6mil",
+   "TEXTPOSITION": "Auto",
+   "TEXTGAP": "10mil",
+   "TEXTFORMAT": "10",
+   "TEXTDIMENSIONUNIT": "Millimeters",
+   "TEXTPRECISION": "2",
+   "TEXTPREFIX": "",
+   "TEXTSUFFIX": "",
+   "TEXTPREFIXUNIV": "",
+   "TEXTSUFFIXUNIV": "",
+   "ARROWSIZE": "60mil",
+   "ARROWLINEWIDTH": "10mil",
+   "ARROWLENGTH": "100mil",
+   "ARROWPOSITION": "Inside",
+   "EXTENSIONOFFSET": "10mil",
+   "EXTENSIONLINEWIDTH": "10mil",
+   "EXTENSIONPICKGAP": "10mil",
+   "REFERENCES_COUNT": "2",
+   "REFERENCE0PRIM": "343",
+   "REFERENCE0OBJECTID": "1",
+   "REFERENCE0OBJECTSTRING": "Arc",
+   "REFERENCE0POINTX": "3850.3937mil",
+   "REFERENCE0POINTY": "3244.0945mil",
+   "REFERENCE0ANCHOR": "3",
+   "REFERENCE1PRIM": "-1",
+   "REFERENCE1OBJECTID": "-1",
+   "REFERENCE1OBJECTSTRING": "NoObject",
+   "REFERENCE1POINTX": "5700.772mil",
+   "REFERENCE1POINTY": "3290.474mil",
+   "REFERENCE1ANCHOR": "-1",
+   "TEXT1X": "4700.0836mil",
+   "TEXT1Y": "3693.4682mil",
+   "TEXT1ANGLE": " 0.00000000000000E+0000",
+   "TEXT1MIRROR": "FALSE",
+   "USETTFONTS": "TRUE",
+   "BOLD": "FALSE",
+   "ITALIC": "FALSE",
+   "FONTNAME": "Arial",
+   "ANGLE": " 1.80000000000000E+0002"
+  },
+  "projection": {
+   "axis": "X",
+   "reference": [
+    "3850.3937mil",
+    "5700.772mil"
+   ],
+   "millimeters": 47.0,
+   "precision": 2,
+   "kind": "geometry_only"
+  }
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "kind": 1,
+   "stream": "Dimensions6/Data",
+   "offset": 1305,
+   "layer": "MECHANICAL12",
+   "anchor": [
+    "3518.2704mil",
+    "2756.4462mil"
+   ],
+   "unit": "Millimeters"
+  },
+  "reason": "verify rendered dimension in Altium",
+  "properties": {
+   "SELECTION": "FALSE",
+   "LAYER": "MECHANICAL12",
+   "LOCKED": "FALSE",
+   "POLYGONOUTLINE": "FALSE",
+   "USERROUTED": "TRUE",
+   "KEEPOUT": "FALSE",
+   "UNIONINDEX": "0",
+   "PRIMITIVELOCK": "TRUE",
+   "DIMENSIONLAYER": "MECHANICAL12",
+   "DIMENSIONLOCKED": "FALSE",
+   "OBJECTID": "13",
+   "DIMENSIONKIND": "1",
+   "DRCERROR": "FALSE",
+   "VINDEXFORSAVE": "1",
+   "LX": "3493.2704mil",
+   "LY": "994.9998mil",
+   "HX": "3997.9538mil",
+   "HY": "2776.654mil",
+   "X1": "3518.2704mil",
+   "Y1": "999.9998mil",
+   "X2": "3687.022mil",
+   "Y2": "999.9998mil",
+   "TEXTX": "3518.2704mil",
+   "TEXTY": "2756.4462mil",
+   "HEIGHT": "10mil",
+   "LINEWIDTH": "10mil",
+   "TEXTHEIGHT": "60mil",
+   "TEXTWIDTH": "6mil",
+   "FONT": "DEFAULT",
+   "STYLE": "None",
+   "TEXTLINEWIDTH": "6mil",
+   "TEXTPOSITION": "Auto",
+   "TEXTGAP": "10mil",
+   "TEXTFORMAT": "10",
+   "TEXTDIMENSIONUNIT": "Millimeters",
+   "TEXTPRECISION": "2",
+   "TEXTPREFIX": "",
+   "TEXTSUFFIX": "",
+   "TEXTPREFIXUNIV": "",
+   "TEXTSUFFIXUNIV": "",
+   "ARROWSIZE": "60mil",
+   "ARROWLINEWIDTH": "10mil",
+   "ARROWLENGTH": "100mil",
+   "ARROWPOSITION": "Inside",
+   "EXTENSIONOFFSET": "10mil",
+   "EXTENSIONLINEWIDTH": "10mil",
+   "EXTENSIONPICKGAP": "10mil",
+   "REFERENCES_COUNT": "2",
+   "REFERENCE0PRIM": "-1",
+   "REFERENCE0OBJECTID": "-1",
+   "REFERENCE0OBJECTSTRING": "NoObject",
+   "REFERENCE0POINTX": "3850.3937mil",
+   "REFERENCE0POINTY": "999.9998mil",
+   "REFERENCE0ANCHOR": "-1",
+   "REFERENCE1PRIM": "2071",
+   "REFERENCE1OBJECTID": "4",
+   "REFERENCE1OBJECTSTRING": "Track",
+   "REFERENCE1POINTX": "4003.938mil",
+   "REFERENCE1POINTY": "2771.654mil",
+   "REFERENCE1ANCHOR": "1",
+   "TEXT1X": "3541.3376mil",
+   "TEXT1Y": "1810.3277mil",
+   "TEXT1ANGLE": " 9.00000000000000E+0001",
+   "TEXT1MIRROR": "FALSE",
+   "USETTFONTS": "TRUE",
+   "BOLD": "FALSE",
+   "ITALIC": "FALSE",
+   "FONTNAME": "Arial",
+   "ANGLE": " 2.70000000000000E+0002"
+  },
+  "projection": {
+   "axis": "Y",
+   "reference": [
+    "999.9998mil",
+    "2771.654mil"
+   ],
+   "millimeters": 45.0,
+   "precision": 2,
+   "kind": "geometry_only"
+  }
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "kind": 1,
+   "stream": "Dimensions6/Data",
+   "offset": 2607,
+   "layer": "MECHANICAL12",
+   "anchor": [
+    "3687.022mil",
+    "1809.4232mil"
+   ],
+   "unit": "Millimeters"
+  },
+  "reason": "verify rendered dimension in Altium",
+  "properties": {
+   "SELECTION": "FALSE",
+   "LAYER": "MECHANICAL12",
+   "LOCKED": "FALSE",
+   "POLYGONOUTLINE": "FALSE",
+   "USERROUTED": "TRUE",
+   "KEEPOUT": "FALSE",
+   "UNIONINDEX": "0",
+   "PRIMITIVELOCK": "TRUE",
+   "DIMENSIONLAYER": "MECHANICAL12",
+   "DIMENSIONLOCKED": "FALSE",
+   "OBJECTID": "13",
+   "DIMENSIONKIND": "1",
+   "DRCERROR": "FALSE",
+   "VINDEXFORSAVE": "2",
+   "LX": "3662.022mil",
+   "LY": "994.9998mil",
+   "HX": "3972.3618mil",
+   "HY": "2186.102mil",
+   "X1": "3687.022mil",
+   "Y1": "999.9998mil",
+   "X2": "5367.9048mil",
+   "Y2": "3773.2036mil",
+   "TEXTX": "3687.022mil",
+   "TEXTY": "1809.4232mil",
+   "HEIGHT": "10mil",
+   "LINEWIDTH": "10mil",
+   "TEXTHEIGHT": "60mil",
+   "TEXTWIDTH": "6mil",
+   "FONT": "DEFAULT",
+   "STYLE": "None",
+   "TEXTLINEWIDTH": "6mil",
+   "TEXTPOSITION": "Auto",
+   "TEXTGAP": "10mil",
+   "TEXTFORMAT": "10",
+   "TEXTDIMENSIONUNIT": "Millimeters",
+   "TEXTPRECISION": "2",
+   "TEXTPREFIX": "",
+   "TEXTSUFFIX": "",
+   "TEXTPREFIXUNIV": "",
+   "TEXTSUFFIXUNIV": "",
+   "ARROWSIZE": "60mil",
+   "ARROWLINEWIDTH": "10mil",
+   "ARROWLENGTH": "100mil",
+   "ARROWPOSITION": "Inside",
+   "EXTENSIONOFFSET": "10mil",
+   "EXTENSIONLINEWIDTH": "10mil",
+   "EXTENSIONPICKGAP": "10mil",
+   "REFERENCES_COUNT": "2",
+   "REFERENCE0PRIM": "-1",
+   "REFERENCE0OBJECTID": "-1",
+   "REFERENCE0OBJECTSTRING": "NoObject",
+   "REFERENCE0POINTX": "3850.3937mil",
+   "REFERENCE0POINTY": "999.9998mil",
+   "REFERENCE0ANCHOR": "-1",
+   "REFERENCE1PRIM": "2467",
+   "REFERENCE1OBJECTID": "4",
+   "REFERENCE1OBJECTSTRING": "Track",
+   "REFERENCE1POINTX": "3978.346mil",
+   "REFERENCE1POINTY": "2181.102mil",
+   "REFERENCE1ANCHOR": "1",
+   "TEXT1X": "3710.0892mil",
+   "TEXT1Y": "1515.8629mil",
+   "TEXT1ANGLE": " 9.00000000000000E+0001",
+   "TEXT1MIRROR": "FALSE",
+   "USETTFONTS": "TRUE",
+   "BOLD": "FALSE",
+   "ITALIC": "FALSE",
+   "FONTNAME": "Arial",
+   "ANGLE": " 2.70000000000000E+0002"
+  },
+  "projection": {
+   "axis": "Y",
+   "reference": [
+    "999.9998mil",
+    "2181.102mil"
+   ],
+   "millimeters": 30.0,
+   "precision": 2,
+   "kind": "geometry_only"
+  }
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "kind": 1,
+   "stream": "Dimensions6/Data",
+   "offset": 3908,
+   "layer": "MECHANICAL11",
+   "anchor": [
+    "3910.8848mil",
+    "3817.5724mil"
+   ],
+   "unit": "Millimeters"
+  },
+  "reason": "verify rendered dimension in Altium",
+  "properties": {
+   "SELECTION": "FALSE",
+   "LAYER": "MECHANICAL11",
+   "LOCKED": "FALSE",
+   "POLYGONOUTLINE": "FALSE",
+   "USERROUTED": "TRUE",
+   "KEEPOUT": "FALSE",
+   "UNIONINDEX": "0",
+   "PRIMITIVELOCK": "TRUE",
+   "DIMENSIONLAYER": "MECHANICAL11",
+   "DIMENSIONLOCKED": "FALSE",
+   "OBJECTID": "13",
+   "DIMENSIONKIND": "1",
+   "DRCERROR": "FALSE",
+   "VINDEXFORSAVE": "3",
+   "LX": "3845.3937mil",
+   "LY": "3251.0945mil",
+   "HX": "6867.204mil",
+   "HY": "3842.5724mil",
+   "X1": "6862.204mil",
+   "Y1": "3817.5724mil",
+   "X2": "5200.7874mil",
+   "Y2": "3530.7536mil",
+   "TEXTX": "3910.8848mil",
+   "TEXTY": "3817.5724mil",
+   "HEIGHT": "10mil",
+   "LINEWIDTH": "10mil",
+   "TEXTHEIGHT": "60mil",
+   "TEXTWIDTH": "6mil",
+   "FONT": "DEFAULT",
+   "STYLE": "None",
+   "TEXTLINEWIDTH": "6mil",
+   "TEXTPOSITION": "Auto",
+   "TEXTGAP": "10mil",
+   "TEXTFORMAT": "10",
+   "TEXTDIMENSIONUNIT": "Millimeters",
+   "TEXTPRECISION": "2",
+   "TEXTPREFIX": "",
+   "TEXTSUFFIX": "",
+   "TEXTPREFIXUNIV": "",
+   "TEXTSUFFIXUNIV": "",
+   "ARROWSIZE": "60mil",
+   "ARROWLINEWIDTH": "10mil",
+   "ARROWLENGTH": "100mil",
+   "ARROWPOSITION": "Inside",
+   "EXTENSIONOFFSET": "10mil",
+   "EXTENSIONLINEWIDTH": "10mil",
+   "EXTENSIONPICKGAP": "10mil",
+   "REFERENCES_COUNT": "2",
+   "REFERENCE0PRIM": "596",
+   "REFERENCE0OBJECTID": "2",
+   "REFERENCE0OBJECTSTRING": "Pad",
+   "REFERENCE0POINTX": "6862.204mil",
+   "REFERENCE0POINTY": "3224.41mil",
+   "REFERENCE0ANCHOR": "1",
+   "REFERENCE1PRIM": "343",
+   "REFERENCE1OBJECTID": "1",
+   "REFERENCE1OBJECTSTRING": "Arc",
+   "REFERENCE1POINTX": "3850.3937mil",
+   "REFERENCE1POINTY": "3244.0945mil",
+   "REFERENCE1ANCHOR": "3",
+   "TEXT1X": "5281.7564mil",
+   "TEXT1Y": "3794.5052mil",
+   "TEXT1ANGLE": " 0.00000000000000E+0000",
+   "TEXT1MIRROR": "FALSE",
+   "USETTFONTS": "TRUE",
+   "BOLD": "FALSE",
+   "ITALIC": "FALSE",
+   "FONTNAME": "Arial",
+   "ANGLE": " 1.80000000000000E+0002"
+  },
+  "projection": {
+   "axis": "X",
+   "reference": [
+    "6862.204mil",
+    "3850.3937mil"
+   ],
+   "millimeters": 76.5,
+   "precision": 2,
+   "kind": "geometry_only"
+  }
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "kind": 1,
+   "stream": "Dimensions6/Data",
+   "offset": 5204,
+   "layer": "MECHANICAL11",
+   "anchor": [
+    "3879.848mil",
+    "3615.3636mil"
+   ],
+   "unit": "Millimeters"
+  },
+  "reason": "verify rendered dimension in Altium",
+  "properties": {
+   "SELECTION": "FALSE",
+   "LAYER": "MECHANICAL11",
+   "LOCKED": "FALSE",
+   "POLYGONOUTLINE": "FALSE",
+   "USERROUTED": "TRUE",
+   "KEEPOUT": "FALSE",
+   "UNIONINDEX": "0",
+   "PRIMITIVELOCK": "TRUE",
+   "DIMENSIONLAYER": "MECHANICAL11",
+   "DIMENSIONLOCKED": "FALSE",
+   "OBJECTID": "13",
+   "DIMENSIONKIND": "1",
+   "DRCERROR": "FALSE",
+   "VINDEXFORSAVE": "4",
+   "LX": "3845.3937mil",
+   "LY": "2949.8812mil",
+   "HX": "5205.788mil",
+   "HY": "3640.3636mil",
+   "X1": "5200.788mil",
+   "Y1": "3615.3636mil",
+   "X2": "3988.189mil",
+   "Y2": "3415.8308mil",
+   "TEXTX": "3879.848mil",
+   "TEXTY": "3615.3636mil",
+   "HEIGHT": "10mil",
+   "LINEWIDTH": "10mil",
+   "TEXTHEIGHT": "60mil",
+   "TEXTWIDTH": "6mil",
+   "FONT": "DEFAULT",
+   "STYLE": "None",
+   "TEXTLINEWIDTH": "6mil",
+   "TEXTPOSITION": "Auto",
+   "TEXTGAP": "10mil",
+   "TEXTFORMAT": "10",
+   "TEXTDIMENSIONUNIT": "Millimeters",
+   "TEXTPRECISION": "2",
+   "TEXTPREFIX": "",
+   "TEXTSUFFIX": "",
+   "TEXTPREFIXUNIV": "",
+   "TEXTSUFFIXUNIV": "",
+   "ARROWSIZE": "60mil",
+   "ARROWLINEWIDTH": "10mil",
+   "ARROWLENGTH": "100mil",
+   "ARROWPOSITION": "Inside",
+   "EXTENSIONOFFSET": "10mil",
+   "EXTENSIONLINEWIDTH": "10mil",
+   "EXTENSIONPICKGAP": "10mil",
+   "REFERENCES_COUNT": "2",
+   "REFERENCE0PRIM": "592",
+   "REFERENCE0OBJECTID": "2",
+   "REFERENCE0OBJECTSTRING": "Pad",
+   "REFERENCE0POINTX": "5200.788mil",
+   "REFERENCE0POINTY": "2838.582mil",
+   "REFERENCE0ANCHOR": "1",
+   "REFERENCE1PRIM": "343",
+   "REFERENCE1OBJECTID": "1",
+   "REFERENCE1OBJECTSTRING": "Arc",
+   "REFERENCE1POINTX": "3850.3937mil",
+   "REFERENCE1POINTY": "3244.0945mil",
+   "REFERENCE1ANCHOR": "3",
+   "TEXT1X": "4450.9028mil",
+   "TEXT1Y": "3592.2964mil",
+   "TEXT1ANGLE": " 0.00000000000000E+0000",
+   "TEXT1MIRROR": "FALSE",
+   "USETTFONTS": "TRUE",
+   "BOLD": "FALSE",
+   "ITALIC": "FALSE",
+   "FONTNAME": "Arial",
+   "ANGLE": " 1.80000000000000E+0002"
+  },
+  "projection": {
+   "axis": "X",
+   "reference": [
+    "5200.788mil",
+    "3850.3937mil"
+   ],
+   "millimeters": 34.3,
+   "precision": 2,
+   "kind": "geometry_only"
+  }
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "kind": 1,
+   "stream": "Dimensions6/Data",
+   "offset": 6499,
+   "layer": "MECHANICAL11",
+   "anchor": [
+    "3965.1056mil",
+    "3415.8308mil"
+   ],
+   "unit": "Millimeters"
+  },
+  "reason": "verify rendered dimension in Altium",
+  "properties": {
+   "SELECTION": "FALSE",
+   "LAYER": "MECHANICAL11",
+   "LOCKED": "FALSE",
+   "POLYGONOUTLINE": "FALSE",
+   "USERROUTED": "TRUE",
+   "KEEPOUT": "FALSE",
+   "UNIONINDEX": "0",
+   "PRIMITIVELOCK": "TRUE",
+   "DIMENSIONLAYER": "MECHANICAL11",
+   "DIMENSIONLOCKED": "FALSE",
+   "OBJECTID": "13",
+   "DIMENSIONKIND": "1",
+   "DRCERROR": "FALSE",
+   "VINDEXFORSAVE": "5",
+   "LX": "3845.3937mil",
+   "LY": "3251.0945mil",
+   "HX": "4122.3536mil",
+   "HY": "3440.8308mil",
+   "X1": "3988.19mil",
+   "Y1": "3415.8308mil",
+   "X2": "4248.0314mil",
+   "Y2": "881.6122mil",
+   "TEXTX": "3965.1056mil",
+   "TEXTY": "3415.8308mil",
+   "HEIGHT": "10mil",
+   "LINEWIDTH": "10mil",
+   "TEXTHEIGHT": "60mil",
+   "TEXTWIDTH": "6mil",
+   "FONT": "DEFAULT",
+   "STYLE": "None",
+   "TEXTLINEWIDTH": "6mil",
+   "TEXTPOSITION": "Manual",
+   "TEXTGAP": "10mil",
+   "TEXTFORMAT": "10",
+   "TEXTDIMENSIONUNIT": "Millimeters",
+   "TEXTPRECISION": "2",
+   "TEXTPREFIX": "",
+   "TEXTSUFFIX": "",
+   "TEXTPREFIXUNIV": "",
+   "TEXTSUFFIXUNIV": "",
+   "ARROWSIZE": "60mil",
+   "ARROWLINEWIDTH": "10mil",
+   "ARROWLENGTH": "100mil",
+   "ARROWPOSITION": "Inside",
+   "EXTENSIONOFFSET": "10mil",
+   "EXTENSIONLINEWIDTH": "10mil",
+   "EXTENSIONPICKGAP": "10mil",
+   "REFERENCES_COUNT": "2",
+   "REFERENCE0PRIM": "594",
+   "REFERENCE0OBJECTID": "2",
+   "REFERENCE0OBJECTSTRING": "Pad",
+   "REFERENCE0POINTX": "3988.19mil",
+   "REFERENCE0POINTY": "3224.41mil",
+   "REFERENCE0ANCHOR": "1",
+   "REFERENCE1PRIM": "343",
+   "REFERENCE1OBJECTID": "1",
+   "REFERENCE1OBJECTSTRING": "Arc",
+   "REFERENCE1POINTX": "3850.3937mil",
+   "REFERENCE1POINTY": "3244.0945mil",
+   "REFERENCE1ANCHOR": "3",
+   "TEXT1X": "4022.8048mil",
+   "TEXT1Y": "3394.0969mil",
+   "TEXT1ANGLE": " 0.00000000000000E+0000",
+   "TEXT1MIRROR": "FALSE",
+   "USETTFONTS": "TRUE",
+   "BOLD": "FALSE",
+   "ITALIC": "FALSE",
+   "FONTNAME": "Arial",
+   "ANGLE": " 1.80000000000000E+0002"
+  },
+  "projection": {
+   "axis": "X",
+   "reference": [
+    "3988.19mil",
+    "3850.3937mil"
+   ],
+   "millimeters": 3.5,
+   "precision": 2,
+   "kind": "geometry_only"
+  }
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "kind": 1,
+   "stream": "Dimensions6/Data",
+   "offset": 7795,
+   "layer": "MECHANICAL11",
+   "anchor": [
+    "3918.7096mil",
+    "845.173mil"
+   ],
+   "unit": "Millimeters"
+  },
+  "reason": "verify rendered dimension in Altium",
+  "properties": {
+   "SELECTION": "FALSE",
+   "LAYER": "MECHANICAL11",
+   "LOCKED": "FALSE",
+   "POLYGONOUTLINE": "FALSE",
+   "USERROUTED": "TRUE",
+   "KEEPOUT": "FALSE",
+   "UNIONINDEX": "0",
+   "PRIMITIVELOCK": "TRUE",
+   "DIMENSIONLAYER": "MECHANICAL11",
+   "DIMENSIONLOCKED": "FALSE",
+   "OBJECTID": "13",
+   "DIMENSIONKIND": "1",
+   "DRCERROR": "FALSE",
+   "VINDEXFORSAVE": "6",
+   "LX": "3845.3937mil",
+   "LY": "814.493mil",
+   "HX": "4253.032mil",
+   "HY": "1774.5268mil",
+   "X1": "4248.032mil",
+   "Y1": "845.173mil",
+   "X2": "3354.4342mil",
+   "Y2": "3411.4592mil",
+   "TEXTX": "3918.7096mil",
+   "TEXTY": "845.173mil",
+   "HEIGHT": "10mil",
+   "LINEWIDTH": "10mil",
+   "TEXTHEIGHT": "60mil",
+   "TEXTWIDTH": "6mil",
+   "FONT": "DEFAULT",
+   "STYLE": "None",
+   "TEXTLINEWIDTH": "6mil",
+   "TEXTPOSITION": "Auto",
+   "TEXTGAP": "10mil",
+   "TEXTFORMAT": "10",
+   "TEXTDIMENSIONUNIT": "Millimeters",
+   "TEXTPRECISION": "2",
+   "TEXTPREFIX": "",
+   "TEXTSUFFIX": "",
+   "TEXTPREFIXUNIV": "",
+   "TEXTSUFFIXUNIV": "",
+   "ARROWSIZE": "60mil",
+   "ARROWLINEWIDTH": "10mil",
+   "ARROWLENGTH": "100mil",
+   "ARROWPOSITION": "Inside",
+   "EXTENSIONOFFSET": "10mil",
+   "EXTENSIONLINEWIDTH": "10mil",
+   "EXTENSIONPICKGAP": "10mil",
+   "REFERENCES_COUNT": "2",
+   "REFERENCE0PRIM": "591",
+   "REFERENCE0OBJECTID": "2",
+   "REFERENCE0OBJECTSTRING": "Pad",
+   "REFERENCE0POINTX": "4248.032mil",
+   "REFERENCE0POINTY": "1885.826mil",
+   "REFERENCE0ANCHOR": "1",
+   "REFERENCE1PRIM": "-1",
+   "REFERENCE1OBJECTID": "-1",
+   "REFERENCE1OBJECTSTRING": "NoObject",
+   "REFERENCE1POINTX": "3850.3937mil",
+   "REFERENCE1POINTY": "999.9998mil",
+   "REFERENCE1ANCHOR": "-1",
+   "TEXT1X": "3976.3136mil",
+   "TEXT1Y": "822.1058mil",
+   "TEXT1ANGLE": " 0.00000000000000E+0000",
+   "TEXT1MIRROR": "FALSE",
+   "USETTFONTS": "TRUE",
+   "BOLD": "FALSE",
+   "ITALIC": "FALSE",
+   "FONTNAME": "Arial",
+   "ANGLE": " 3.60000000000000E+0002"
+  },
+  "projection": {
+   "axis": "X",
+   "reference": [
+    "4248.032mil",
+    "3850.3937mil"
+   ],
+   "millimeters": 10.1,
+   "precision": 2,
+   "kind": "geometry_only"
+  }
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "kind": 1,
+   "stream": "Dimensions6/Data",
+   "offset": 9090,
+   "layer": "MECHANICAL11",
+   "anchor": [
+    "3148.2902mil",
+    "1029.1025mil"
+   ],
+   "unit": "Millimeters"
+  },
+  "reason": "verify rendered dimension in Altium",
+  "properties": {
+   "SELECTION": "FALSE",
+   "LAYER": "MECHANICAL11",
+   "LOCKED": "FALSE",
+   "POLYGONOUTLINE": "FALSE",
+   "USERROUTED": "TRUE",
+   "KEEPOUT": "FALSE",
+   "UNIONINDEX": "0",
+   "PRIMITIVELOCK": "TRUE",
+   "DIMENSIONLAYER": "MECHANICAL11",
+   "DIMENSIONLOCKED": "FALSE",
+   "OBJECTID": "13",
+   "DIMENSIONKIND": "1",
+   "DRCERROR": "FALSE",
+   "VINDEXFORSAVE": "7",
+   "LX": "3123.2902mil",
+   "LY": "994.9998mil",
+   "HX": "3961.3175mil",
+   "HY": "3367.204mil",
+   "X1": "3148.2902mil",
+   "Y1": "999.9998mil",
+   "X2": "2684.7668mil",
+   "Y2": "999.9998mil",
+   "TEXTX": "3148.2902mil",
+   "TEXTY": "1029.1025mil",
+   "HEIGHT": "10mil",
+   "LINEWIDTH": "10mil",
+   "TEXTHEIGHT": "60mil",
+   "TEXTWIDTH": "6mil",
+   "FONT": "DEFAULT",
+   "STYLE": "None",
+   "TEXTLINEWIDTH": "6mil",
+   "TEXTPOSITION": "Auto",
+   "TEXTGAP": "10mil",
+   "TEXTFORMAT": "10",
+   "TEXTDIMENSIONUNIT": "Millimeters",
+   "TEXTPRECISION": "2",
+   "TEXTPREFIX": "",
+   "TEXTSUFFIX": "",
+   "TEXTPREFIXUNIV": "",
+   "TEXTSUFFIXUNIV": "",
+   "ARROWSIZE": "60mil",
+   "ARROWLINEWIDTH": "10mil",
+   "ARROWLENGTH": "100mil",
+   "ARROWPOSITION": "Inside",
+   "EXTENSIONOFFSET": "10mil",
+   "EXTENSIONLINEWIDTH": "10mil",
+   "EXTENSIONPICKGAP": "10mil",
+   "REFERENCES_COUNT": "2",
+   "REFERENCE0PRIM": "-1",
+   "REFERENCE0OBJECTID": "-1",
+   "REFERENCE0OBJECTSTRING": "NoObject",
+   "REFERENCE0POINTX": "3850.3937mil",
+   "REFERENCE0POINTY": "999.9998mil",
+   "REFERENCE0ANCHOR": "-1",
+   "REFERENCE1PRIM": "1",
+   "REFERENCE1OBJECTID": "4",
+   "REFERENCE1OBJECTSTRING": "Track",
+   "REFERENCE1POINTX": "3968.286mil",
+   "REFERENCE1POINTY": "3362.204mil",
+   "REFERENCE1ANCHOR": "1",
+   "TEXT1X": "3171.3574mil",
+   "TEXT1Y": "2106.2891mil",
+   "TEXT1ANGLE": " 9.00000000000000E+0001",
+   "TEXT1MIRROR": "FALSE",
+   "USETTFONTS": "TRUE",
+   "BOLD": "FALSE",
+   "ITALIC": "FALSE",
+   "FONTNAME": "Arial",
+   "ANGLE": " 2.70000000000000E+0002"
+  },
+  "projection": {
+   "axis": "Y",
+   "reference": [
+    "999.9998mil",
+    "3362.204mil"
+   ],
+   "millimeters": 60.0,
+   "precision": 2,
+   "kind": "geometry_only"
+  }
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "kind": 1,
+   "stream": "Dimensions6/Data",
+   "offset": 10390,
+   "layer": "MECHANICAL11",
+   "anchor": [
+    "3256.7004mil",
+    "1025.4151mil"
+   ],
+   "unit": "Millimeters"
+  },
+  "reason": "verify rendered dimension in Altium",
+  "properties": {
+   "SELECTION": "FALSE",
+   "LAYER": "MECHANICAL11",
+   "LOCKED": "FALSE",
+   "POLYGONOUTLINE": "FALSE",
+   "USERROUTED": "TRUE",
+   "KEEPOUT": "FALSE",
+   "UNIONINDEX": "0",
+   "PRIMITIVELOCK": "TRUE",
+   "DIMENSIONLAYER": "MECHANICAL11",
+   "DIMENSIONLOCKED": "FALSE",
+   "OBJECTID": "13",
+   "DIMENSIONKIND": "1",
+   "DRCERROR": "FALSE",
+   "VINDEXFORSAVE": "8",
+   "LX": "3231.7004mil",
+   "LY": "994.9998mil",
+   "HX": "3872.9223mil",
+   "HY": "3229.41mil",
+   "X1": "3256.7004mil",
+   "Y1": "999.9998mil",
+   "X2": "2885.687mil",
+   "Y2": "999.9998mil",
+   "TEXTX": "3256.7004mil",
+   "TEXTY": "1025.4151mil",
+   "HEIGHT": "10mil",
+   "LINEWIDTH": "10mil",
+   "TEXTHEIGHT": "60mil",
+   "TEXTWIDTH": "6mil",
+   "FONT": "DEFAULT",
+   "STYLE": "None",
+   "TEXTLINEWIDTH": "6mil",
+   "TEXTPOSITION": "Auto",
+   "TEXTGAP": "10mil",
+   "TEXTFORMAT": "10",
+   "TEXTDIMENSIONUNIT": "Millimeters",
+   "TEXTPRECISION": "2",
+   "TEXTPREFIX": "",
+   "TEXTSUFFIX": "",
+   "TEXTPREFIXUNIV": "",
+   "TEXTSUFFIXUNIV": "",
+   "ARROWSIZE": "60mil",
+   "ARROWLINEWIDTH": "10mil",
+   "ARROWLENGTH": "100mil",
+   "ARROWPOSITION": "Inside",
+   "EXTENSIONOFFSET": "10mil",
+   "EXTENSIONLINEWIDTH": "10mil",
+   "EXTENSIONPICKGAP": "10mil",
+   "REFERENCES_COUNT": "2",
+   "REFERENCE0PRIM": "-1",
+   "REFERENCE0OBJECTID": "-1",
+   "REFERENCE0OBJECTSTRING": "NoObject",
+   "REFERENCE0POINTX": "3850.3937mil",
+   "REFERENCE0POINTY": "999.9998mil",
+   "REFERENCE0ANCHOR": "-1",
+   "REFERENCE1PRIM": "594",
+   "REFERENCE1OBJECTID": "2",
+   "REFERENCE1OBJECTSTRING": "Pad",
+   "REFERENCE1POINTX": "3988.19mil",
+   "REFERENCE1POINTY": "3224.41mil",
+   "REFERENCE1ANCHOR": "1",
+   "TEXT1X": "3279.7676mil",
+   "TEXT1Y": "2037.5169mil",
+   "TEXT1ANGLE": " 9.00000000000000E+0001",
+   "TEXT1MIRROR": "FALSE",
+   "USETTFONTS": "TRUE",
+   "BOLD": "FALSE",
+   "ITALIC": "FALSE",
+   "FONTNAME": "Arial",
+   "ANGLE": " 2.70000000000000E+0002"
+  },
+  "projection": {
+   "axis": "Y",
+   "reference": [
+    "999.9998mil",
+    "3224.41mil"
+   ],
+   "millimeters": 56.5,
+   "precision": 2,
+   "kind": "geometry_only"
+  }
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "kind": 1,
+   "stream": "Dimensions6/Data",
+   "offset": 11686,
+   "layer": "MECHANICAL11",
+   "anchor": [
+    "3361.4236mil",
+    "1027.6275mil"
+   ],
+   "unit": "Millimeters"
+  },
+  "reason": "verify rendered dimension in Altium",
+  "properties": {
+   "SELECTION": "FALSE",
+   "LAYER": "MECHANICAL11",
+   "LOCKED": "FALSE",
+   "POLYGONOUTLINE": "FALSE",
+   "USERROUTED": "TRUE",
+   "KEEPOUT": "FALSE",
+   "UNIONINDEX": "0",
+   "PRIMITIVELOCK": "TRUE",
+   "DIMENSIONLAYER": "MECHANICAL11",
+   "DIMENSIONLOCKED": "FALSE",
+   "OBJECTID": "13",
+   "DIMENSIONKIND": "1",
+   "DRCERROR": "FALSE",
+   "VINDEXFORSAVE": "9",
+   "LX": "3336.4236mil",
+   "LY": "994.9998mil",
+   "HX": "4738.1098mil",
+   "HY": "3154.606mil",
+   "X1": "3361.4236mil",
+   "Y1": "999.9998mil",
+   "X2": "3075.49mil",
+   "Y2": "999.9998mil",
+   "TEXTX": "3361.4236mil",
+   "TEXTY": "1027.6275mil",
+   "HEIGHT": "10mil",
+   "LINEWIDTH": "10mil",
+   "TEXTHEIGHT": "60mil",
+   "TEXTWIDTH": "6mil",
+   "FONT": "DEFAULT",
+   "STYLE": "None",
+   "TEXTLINEWIDTH": "6mil",
+   "TEXTPOSITION": "Auto",
+   "TEXTGAP": "10mil",
+   "TEXTFORMAT": "10",
+   "TEXTDIMENSIONUNIT": "Millimeters",
+   "TEXTPRECISION": "2",
+   "TEXTPREFIX": "",
+   "TEXTSUFFIX": "",
+   "TEXTPREFIXUNIV": "",
+   "TEXTSUFFIXUNIV": "",
+   "ARROWSIZE": "60mil",
+   "ARROWLINEWIDTH": "10mil",
+   "ARROWLENGTH": "100mil",
+   "ARROWPOSITION": "Inside",
+   "EXTENSIONOFFSET": "10mil",
+   "EXTENSIONLINEWIDTH": "10mil",
+   "EXTENSIONPICKGAP": "10mil",
+   "REFERENCES_COUNT": "2",
+   "REFERENCE0PRIM": "-1",
+   "REFERENCE0OBJECTID": "-1",
+   "REFERENCE0OBJECTSTRING": "NoObject",
+   "REFERENCE0POINTX": "3850.3937mil",
+   "REFERENCE0POINTY": "999.9998mil",
+   "REFERENCE0ANCHOR": "-1",
+   "REFERENCE1PRIM": "241",
+   "REFERENCE1OBJECTID": "4",
+   "REFERENCE1OBJECTSTRING": "Track",
+   "REFERENCE1POINTX": "4744.094mil",
+   "REFERENCE1POINTY": "3149.606mil",
+   "REFERENCE1ANCHOR": "2",
+   "TEXT1X": "3384.4908mil",
+   "TEXT1Y": "2000.1149mil",
+   "TEXT1ANGLE": " 9.00000000000000E+0001",
+   "TEXT1MIRROR": "FALSE",
+   "USETTFONTS": "TRUE",
+   "BOLD": "FALSE",
+   "ITALIC": "FALSE",
+   "FONTNAME": "Arial",
+   "ANGLE": " 2.70000000000000E+0002"
+  },
+  "projection": {
+   "axis": "Y",
+   "reference": [
+    "999.9998mil",
+    "3149.606mil"
+   ],
+   "millimeters": 54.6,
+   "precision": 2,
+   "kind": "geometry_only"
+  }
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "kind": 1,
+   "stream": "Dimensions6/Data",
+   "offset": 12986,
+   "layer": "MECHANICAL11",
+   "anchor": [
+    "3463.1964mil",
+    "1040.9022mil"
+   ],
+   "unit": "Millimeters"
+  },
+  "reason": "verify rendered dimension in Altium",
+  "properties": {
+   "SELECTION": "FALSE",
+   "LAYER": "MECHANICAL11",
+   "LOCKED": "FALSE",
+   "POLYGONOUTLINE": "FALSE",
+   "USERROUTED": "TRUE",
+   "KEEPOUT": "FALSE",
+   "UNIONINDEX": "0",
+   "PRIMITIVELOCK": "TRUE",
+   "DIMENSIONLAYER": "MECHANICAL11",
+   "DIMENSIONLOCKED": "FALSE",
+   "OBJECTID": "13",
+   "DIMENSIONKIND": "1",
+   "DRCERROR": "FALSE",
+   "VINDEXFORSAVE": "10",
+   "LX": "3438.1964mil",
+   "LY": "994.9998mil",
+   "HX": "5089.4888mil",
+   "HY": "2843.582mil",
+   "X1": "3463.1964mil",
+   "Y1": "999.9998mil",
+   "X2": "3258.6564mil",
+   "Y2": "999.9998mil",
+   "TEXTX": "3463.1964mil",
+   "TEXTY": "1040.9022mil",
+   "HEIGHT": "10mil",
+   "LINEWIDTH": "10mil",
+   "TEXTHEIGHT": "60mil",
+   "TEXTWIDTH": "6mil",
+   "FONT": "DEFAULT",
+   "STYLE": "None",
+   "TEXTLINEWIDTH": "6mil",
+   "TEXTPOSITION": "Auto",
+   "TEXTGAP": "10mil",
+   "TEXTFORMAT": "10",
+   "TEXTDIMENSIONUNIT": "Millimeters",
+   "TEXTPRECISION": "2",
+   "TEXTPREFIX": "",
+   "TEXTSUFFIX": "",
+   "TEXTPREFIXUNIV": "",
+   "TEXTSUFFIXUNIV": "",
+   "ARROWSIZE": "60mil",
+   "ARROWLINEWIDTH": "10mil",
+   "ARROWLENGTH": "100mil",
+   "ARROWPOSITION": "Inside",
+   "EXTENSIONOFFSET": "10mil",
+   "EXTENSIONLINEWIDTH": "10mil",
+   "EXTENSIONPICKGAP": "10mil",
+   "REFERENCES_COUNT": "2",
+   "REFERENCE0PRIM": "-1",
+   "REFERENCE0OBJECTID": "-1",
+   "REFERENCE0OBJECTSTRING": "NoObject",
+   "REFERENCE0POINTX": "3850.3937mil",
+   "REFERENCE0POINTY": "999.9998mil",
+   "REFERENCE0ANCHOR": "-1",
+   "REFERENCE1PRIM": "592",
+   "REFERENCE1OBJECTID": "2",
+   "REFERENCE1OBJECTSTRING": "Pad",
+   "REFERENCE1POINTX": "5200.788mil",
+   "REFERENCE1POINTY": "2838.582mil",
+   "REFERENCE1ANCHOR": "1",
+   "TEXT1X": "3486.2636mil",
+   "TEXT1Y": "1843.7917mil",
+   "TEXT1ANGLE": " 9.00000000000000E+0001",
+   "TEXT1MIRROR": "FALSE",
+   "USETTFONTS": "TRUE",
+   "BOLD": "FALSE",
+   "ITALIC": "FALSE",
+   "FONTNAME": "Arial",
+   "ANGLE": " 2.70000000000000E+0002"
+  },
+  "projection": {
+   "axis": "Y",
+   "reference": [
+    "999.9998mil",
+    "2838.582mil"
+   ],
+   "millimeters": 46.7,
+   "precision": 2,
+   "kind": "geometry_only"
+  }
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "kind": 1,
+   "stream": "Dimensions6/Data",
+   "offset": 14287,
+   "layer": "MECHANICAL11",
+   "anchor": [
+    "3564.9692mil",
+    "1036.4773mil"
+   ],
+   "unit": "Millimeters"
+  },
+  "reason": "verify rendered dimension in Altium",
+  "properties": {
+   "SELECTION": "FALSE",
+   "LAYER": "MECHANICAL11",
+   "LOCKED": "FALSE",
+   "POLYGONOUTLINE": "FALSE",
+   "USERROUTED": "TRUE",
+   "KEEPOUT": "FALSE",
+   "UNIONINDEX": "0",
+   "PRIMITIVELOCK": "TRUE",
+   "DIMENSIONLAYER": "MECHANICAL11",
+   "DIMENSIONLOCKED": "FALSE",
+   "OBJECTID": "13",
+   "DIMENSIONKIND": "1",
+   "DRCERROR": "FALSE",
+   "VINDEXFORSAVE": "11",
+   "LX": "3539.9692mil",
+   "LY": "994.9998mil",
+   "HX": "4136.7328mil",
+   "HY": "1890.826mil",
+   "X1": "3564.9692mil",
+   "Y1": "999.9998mil",
+   "X2": "3404.7284mil",
+   "Y2": "999.9998mil",
+   "TEXTX": "3564.9692mil",
+   "TEXTY": "1036.4773mil",
+   "HEIGHT": "10mil",
+   "LINEWIDTH": "10mil",
+   "TEXTHEIGHT": "60mil",
+   "TEXTWIDTH": "6mil",
+   "FONT": "DEFAULT",
+   "STYLE": "None",
+   "TEXTLINEWIDTH": "6mil",
+   "TEXTPOSITION": "Auto",
+   "TEXTGAP": "10mil",
+   "TEXTFORMAT": "10",
+   "TEXTDIMENSIONUNIT": "Millimeters",
+   "TEXTPRECISION": "2",
+   "TEXTPREFIX": "",
+   "TEXTSUFFIX": "",
+   "TEXTPREFIXUNIV": "",
+   "TEXTSUFFIXUNIV": "",
+   "ARROWSIZE": "60mil",
+   "ARROWLINEWIDTH": "10mil",
+   "ARROWLENGTH": "100mil",
+   "ARROWPOSITION": "Inside",
+   "EXTENSIONOFFSET": "10mil",
+   "EXTENSIONLINEWIDTH": "10mil",
+   "EXTENSIONPICKGAP": "10mil",
+   "REFERENCES_COUNT": "2",
+   "REFERENCE0PRIM": "-1",
+   "REFERENCE0OBJECTID": "-1",
+   "REFERENCE0OBJECTSTRING": "NoObject",
+   "REFERENCE0POINTX": "3850.3937mil",
+   "REFERENCE0POINTY": "999.9998mil",
+   "REFERENCE0ANCHOR": "-1",
+   "REFERENCE1PRIM": "591",
+   "REFERENCE1OBJECTID": "2",
+   "REFERENCE1OBJECTSTRING": "Pad",
+   "REFERENCE1POINTX": "4248.032mil",
+   "REFERENCE1POINTY": "1885.826mil",
+   "REFERENCE1ANCHOR": "1",
+   "TEXT1X": "3588.0364mil",
+   "TEXT1Y": "1367.8921mil",
+   "TEXT1ANGLE": " 9.00000000000000E+0001",
+   "TEXT1MIRROR": "FALSE",
+   "USETTFONTS": "TRUE",
+   "BOLD": "FALSE",
+   "ITALIC": "FALSE",
+   "FONTNAME": "Arial",
+   "ANGLE": " 9.00000000000000E+0001"
+  },
+  "projection": {
+   "axis": "Y",
+   "reference": [
+    "999.9998mil",
+    "1885.826mil"
+   ],
+   "millimeters": 22.5,
+   "precision": 2,
+   "kind": "geometry_only"
+  }
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "kind": 1,
+   "stream": "Dimensions6/Data",
+   "offset": 15588,
+   "layer": "MECHANICAL11",
+   "anchor": [
+    "3660.8424mil",
+    "1042.3772mil"
+   ],
+   "unit": "Millimeters"
+  },
+  "reason": "verify rendered dimension in Altium",
+  "properties": {
+   "SELECTION": "FALSE",
+   "LAYER": "MECHANICAL11",
+   "LOCKED": "FALSE",
+   "POLYGONOUTLINE": "FALSE",
+   "USERROUTED": "TRUE",
+   "KEEPOUT": "FALSE",
+   "UNIONINDEX": "0",
+   "PRIMITIVELOCK": "TRUE",
+   "DIMENSIONLAYER": "MECHANICAL11",
+   "DIMENSIONLOCKED": "FALSE",
+   "OBJECTID": "13",
+   "DIMENSIONKIND": "1",
+   "DRCERROR": "FALSE",
+   "VINDEXFORSAVE": "12",
+   "LX": "3635.8424mil",
+   "LY": "994.9998mil",
+   "HX": "4856.2198mil",
+   "HY": "1697.914mil",
+   "X1": "3660.8424mil",
+   "Y1": "999.9998mil",
+   "X2": "4867.6476mil",
+   "Y2": "1677.095mil",
+   "TEXTX": "3660.8424mil",
+   "TEXTY": "1042.3772mil",
+   "HEIGHT": "10mil",
+   "LINEWIDTH": "10mil",
+   "TEXTHEIGHT": "60mil",
+   "TEXTWIDTH": "6mil",
+   "FONT": "DEFAULT",
+   "STYLE": "None",
+   "TEXTLINEWIDTH": "6mil",
+   "TEXTPOSITION": "Auto",
+   "TEXTGAP": "10mil",
+   "TEXTFORMAT": "10",
+   "TEXTDIMENSIONUNIT": "Millimeters",
+   "TEXTPRECISION": "2",
+   "TEXTPREFIX": "",
+   "TEXTSUFFIX": "",
+   "TEXTPREFIXUNIV": "",
+   "TEXTSUFFIXUNIV": "",
+   "ARROWSIZE": "60mil",
+   "ARROWLINEWIDTH": "10mil",
+   "ARROWLENGTH": "100mil",
+   "ARROWPOSITION": "Inside",
+   "EXTENSIONOFFSET": "10mil",
+   "EXTENSIONLINEWIDTH": "10mil",
+   "EXTENSIONPICKGAP": "10mil",
+   "REFERENCES_COUNT": "2",
+   "REFERENCE0PRIM": "-1",
+   "REFERENCE0OBJECTID": "-1",
+   "REFERENCE0OBJECTSTRING": "NoObject",
+   "REFERENCE0POINTX": "3850.3937mil",
+   "REFERENCE0POINTY": "999.9998mil",
+   "REFERENCE0ANCHOR": "-1",
+   "REFERENCE1PRIM": "601",
+   "REFERENCE1OBJECTID": "4",
+   "REFERENCE1OBJECTSTRING": "Track",
+   "REFERENCE1POINTX": "4862.204mil",
+   "REFERENCE1POINTY": "1692.914mil",
+   "REFERENCE1ANCHOR": "2",
+   "TEXT1X": "3683.9096mil",
+   "TEXT1Y": "1273.5577mil",
+   "TEXT1ANGLE": " 9.00000000000000E+0001",
+   "TEXT1MIRROR": "FALSE",
+   "USETTFONTS": "TRUE",
+   "BOLD": "FALSE",
+   "ITALIC": "FALSE",
+   "FONTNAME": "Arial",
+   "ANGLE": " 9.00000000000000E+0001"
+  },
+  "projection": {
+   "axis": "Y",
+   "reference": [
+    "999.9998mil",
+    "1692.914mil"
+   ],
+   "millimeters": 17.6,
+   "precision": 2,
+   "kind": "geometry_only"
+  }
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "kind": 1,
+   "stream": "Dimensions6/Data",
+   "offset": 16891,
+   "layer": "MECHANICAL11",
+   "anchor": [
+    "3758.7584mil",
+    "1105.486mil"
+   ],
+   "unit": "Millimeters"
+  },
+  "reason": "verify rendered dimension in Altium",
+  "properties": {
+   "SELECTION": "FALSE",
+   "LAYER": "MECHANICAL11",
+   "LOCKED": "FALSE",
+   "POLYGONOUTLINE": "FALSE",
+   "USERROUTED": "TRUE",
+   "KEEPOUT": "FALSE",
+   "UNIONINDEX": "0",
+   "PRIMITIVELOCK": "TRUE",
+   "DIMENSIONLAYER": "MECHANICAL11",
+   "DIMENSIONLOCKED": "FALSE",
+   "OBJECTID": "13",
+   "DIMENSIONKIND": "1",
+   "DRCERROR": "FALSE",
+   "VINDEXFORSAVE": "13",
+   "LX": "3733.7584mil",
+   "LY": "994.9998mil",
+   "HX": "3872.9223mil",
+   "HY": "1256.1467mil",
+   "X1": "3758.7584mil",
+   "Y1": "999.9998mil",
+   "X2": "4870.9344mil",
+   "Y2": "721.7859mil",
+   "TEXTX": "3758.7584mil",
+   "TEXTY": "1105.486mil",
+   "HEIGHT": "10mil",
+   "LINEWIDTH": "10mil",
+   "TEXTHEIGHT": "60mil",
+   "TEXTWIDTH": "6mil",
+   "FONT": "DEFAULT",
+   "STYLE": "None",
+   "TEXTLINEWIDTH": "6mil",
+   "TEXTPOSITION": "Manual",
+   "TEXTGAP": "10mil",
+   "TEXTFORMAT": "10",
+   "TEXTDIMENSIONUNIT": "Millimeters",
+   "TEXTPRECISION": "2",
+   "TEXTPREFIX": "",
+   "TEXTSUFFIX": "",
+   "TEXTPREFIXUNIV": "",
+   "TEXTSUFFIXUNIV": "",
+   "ARROWSIZE": "60mil",
+   "ARROWLINEWIDTH": "10mil",
+   "ARROWLENGTH": "100mil",
+   "ARROWPOSITION": "Inside",
+   "EXTENSIONOFFSET": "10mil",
+   "EXTENSIONLINEWIDTH": "10mil",
+   "EXTENSIONPICKGAP": "10mil",
+   "REFERENCES_COUNT": "2",
+   "REFERENCE0PRIM": "-1",
+   "REFERENCE0OBJECTID": "-1",
+   "REFERENCE0OBJECTSTRING": "NoObject",
+   "REFERENCE0POINTX": "3850.3937mil",
+   "REFERENCE0POINTY": "999.9998mil",
+   "REFERENCE0ANCHOR": "-1",
+   "REFERENCE1PRIM": "595",
+   "REFERENCE1OBJECTID": "2",
+   "REFERENCE1OBJECTSTRING": "Pad",
+   "REFERENCE1POINTX": "3988.19mil",
+   "REFERENCE1POINTY": "1137.796mil",
+   "REFERENCE1ANCHOR": "1",
+   "TEXT1X": "3779.3993mil",
+   "TEXT1Y": "1156.598mil",
+   "TEXT1ANGLE": " 9.00000000000000E+0001",
+   "TEXT1MIRROR": "FALSE",
+   "USETTFONTS": "TRUE",
+   "BOLD": "FALSE",
+   "ITALIC": "FALSE",
+   "FONTNAME": "Arial",
+   "ANGLE": " 2.70000000000000E+0002"
+  },
+  "projection": {
+   "axis": "Y",
+   "reference": [
+    "999.9998mil",
+    "1137.796mil"
+   ],
+   "millimeters": 3.5,
+   "precision": 2,
+   "kind": "geometry_only"
+  }
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "kind": 1,
+   "stream": "Dimensions6/Data",
+   "offset": 18192,
+   "layer": "MECHANICAL11",
+   "anchor": [
+    "3892.6544mil",
+    "700.6859mil"
+   ],
+   "unit": "Millimeters"
+  },
+  "reason": "verify rendered dimension in Altium",
+  "properties": {
+   "SELECTION": "FALSE",
+   "LAYER": "MECHANICAL11",
+   "LOCKED": "FALSE",
+   "POLYGONOUTLINE": "FALSE",
+   "USERROUTED": "TRUE",
+   "KEEPOUT": "FALSE",
+   "UNIONINDEX": "0",
+   "PRIMITIVELOCK": "TRUE",
+   "DIMENSIONLAYER": "MECHANICAL11",
+   "DIMENSIONLOCKED": "FALSE",
+   "OBJECTID": "13",
+   "DIMENSIONKIND": "1",
+   "DRCERROR": "FALSE",
+   "VINDEXFORSAVE": "14",
+   "LX": "3845.3937mil",
+   "LY": "670.0059mil",
+   "HX": "4847.52mil",
+   "HY": "1667.2438mil",
+   "X1": "3850.3937mil",
+   "Y1": "700.6859mil",
+   "X2": "3850.3937mil",
+   "Y2": "3256.0945mil",
+   "TEXTX": "3892.6544mil",
+   "TEXTY": "700.6859mil",
+   "HEIGHT": "10mil",
+   "LINEWIDTH": "10mil",
+   "TEXTHEIGHT": "60mil",
+   "TEXTWIDTH": "6mil",
+   "FONT": "DEFAULT",
+   "STYLE": "None",
+   "TEXTLINEWIDTH": "6mil",
+   "TEXTPOSITION": "Auto",
+   "TEXTGAP": "10mil",
+   "TEXTFORMAT": "10",
+   "TEXTDIMENSIONUNIT": "Millimeters",
+   "TEXTPRECISION": "2",
+   "TEXTPREFIX": "",
+   "TEXTSUFFIX": "",
+   "TEXTPREFIXUNIV": "",
+   "TEXTSUFFIXUNIV": "",
+   "ARROWSIZE": "60mil",
+   "ARROWLINEWIDTH": "10mil",
+   "ARROWLENGTH": "100mil",
+   "ARROWPOSITION": "Inside",
+   "EXTENSIONOFFSET": "10mil",
+   "EXTENSIONLINEWIDTH": "10mil",
+   "EXTENSIONPICKGAP": "10mil",
+   "REFERENCES_COUNT": "2",
+   "REFERENCE0PRIM": "-1",
+   "REFERENCE0OBJECTID": "-1",
+   "REFERENCE0OBJECTSTRING": "NoObject",
+   "REFERENCE0POINTX": "3850.3937mil",
+   "REFERENCE0POINTY": "999.9998mil",
+   "REFERENCE0ANCHOR": "-1",
+   "REFERENCE1PRIM": "600",
+   "REFERENCE1OBJECTID": "4",
+   "REFERENCE1OBJECTSTRING": "Track",
+   "REFERENCE1POINTX": "4842.52mil",
+   "REFERENCE1POINTY": "1673.228mil",
+   "REFERENCE1ANCHOR": "1",
+   "TEXT1X": "4271.436mil",
+   "TEXT1Y": "677.6187mil",
+   "TEXT1ANGLE": " 0.00000000000000E+0000",
+   "TEXT1MIRROR": "FALSE",
+   "USETTFONTS": "TRUE",
+   "BOLD": "FALSE",
+   "ITALIC": "FALSE",
+   "FONTNAME": "Arial",
+   "ANGLE": " 1.80000000000000E+0002"
+  },
+  "projection": {
+   "axis": "X",
+   "reference": [
+    "3850.3937mil",
+    "4842.52mil"
+   ],
+   "millimeters": 25.2,
+   "precision": 2,
+   "kind": "geometry_only"
+  }
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "kind": 1,
+   "stream": "Dimensions6/Data",
+   "offset": 19491,
+   "layer": "MECHANICAL11",
+   "anchor": [
+    "4707.4932mil",
+    "3520.3728mil"
+   ],
+   "unit": "Millimeters"
+  },
+  "reason": "verify rendered dimension in Altium",
+  "properties": {
+   "SELECTION": "FALSE",
+   "LAYER": "MECHANICAL11",
+   "LOCKED": "FALSE",
+   "POLYGONOUTLINE": "FALSE",
+   "USERROUTED": "TRUE",
+   "KEEPOUT": "FALSE",
+   "UNIONINDEX": "0",
+   "PRIMITIVELOCK": "TRUE",
+   "DIMENSIONLAYER": "MECHANICAL11",
+   "DIMENSIONLOCKED": "FALSE",
+   "OBJECTID": "13",
+   "DIMENSIONKIND": "1",
+   "DRCERROR": "FALSE",
+   "VINDEXFORSAVE": "15",
+   "LX": "3845.3937mil",
+   "LY": "3135.9062mil",
+   "HX": "4729.41mil",
+   "HY": "3545.3728mil",
+   "X1": "3850.3937mil",
+   "Y1": "3520.3728mil",
+   "X2": "3762.0532mil",
+   "Y2": "870.9888mil",
+   "TEXTX": "4707.4932mil",
+   "TEXTY": "3520.3728mil",
+   "HEIGHT": "10mil",
+   "LINEWIDTH": "10mil",
+   "TEXTHEIGHT": "60mil",
+   "TEXTWIDTH": "6mil",
+   "FONT": "DEFAULT",
+   "STYLE": "None",
+   "TEXTLINEWIDTH": "6mil",
+   "TEXTPOSITION": "Auto",
+   "TEXTGAP": "10mil",
+   "TEXTFORMAT": "10",
+   "TEXTDIMENSIONUNIT": "Millimeters",
+   "TEXTPRECISION": "2",
+   "TEXTPREFIX": "",
+   "TEXTSUFFIX": "",
+   "TEXTPREFIXUNIV": "",
+   "TEXTSUFFIXUNIV": "",
+   "ARROWSIZE": "60mil",
+   "ARROWLINEWIDTH": "10mil",
+   "ARROWLENGTH": "100mil",
+   "ARROWPOSITION": "Inside",
+   "EXTENSIONOFFSET": "10mil",
+   "EXTENSIONLINEWIDTH": "10mil",
+   "EXTENSIONPICKGAP": "10mil",
+   "REFERENCES_COUNT": "2",
+   "REFERENCE0PRIM": "343",
+   "REFERENCE0OBJECTID": "1",
+   "REFERENCE0OBJECTSTRING": "Arc",
+   "REFERENCE0POINTX": "3850.3937mil",
+   "REFERENCE0POINTY": "3244.0945mil",
+   "REFERENCE0ANCHOR": "3",
+   "REFERENCE1PRIM": "242",
+   "REFERENCE1OBJECTID": "4",
+   "REFERENCE1OBJECTSTRING": "Track",
+   "REFERENCE1POINTX": "4724.41mil",
+   "REFERENCE1POINTY": "3129.922mil",
+   "REFERENCE1ANCHOR": "1",
+   "TEXT1X": "4212.381mil",
+   "TEXT1Y": "3497.3056mil",
+   "TEXT1ANGLE": " 0.00000000000000E+0000",
+   "TEXT1MIRROR": "FALSE",
+   "USETTFONTS": "TRUE",
+   "BOLD": "FALSE",
+   "ITALIC": "FALSE",
+   "FONTNAME": "Arial",
+   "ANGLE": " 3.60000000000000E+0002"
+  },
+  "projection": {
+   "axis": "X",
+   "reference": [
+    "3850.3937mil",
+    "4724.41mil"
+   ],
+   "millimeters": 22.2,
+   "precision": 2,
+   "kind": "geometry_only"
+  }
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "kind": 1,
+   "stream": "Dimensions6/Data",
+   "offset": 20788,
+   "layer": "MECHANICAL11",
+   "anchor": [
+    "3850.3937mil",
+    "917.2488mil"
+   ],
+   "unit": "Millimeters"
+  },
+  "reason": "verify rendered dimension in Altium",
+  "properties": {
+   "SELECTION": "FALSE",
+   "LAYER": "MECHANICAL11",
+   "LOCKED": "FALSE",
+   "POLYGONOUTLINE": "FALSE",
+   "USERROUTED": "TRUE",
+   "KEEPOUT": "FALSE",
+   "UNIONINDEX": "0",
+   "PRIMITIVELOCK": "TRUE",
+   "DIMENSIONLAYER": "MECHANICAL11",
+   "DIMENSIONLOCKED": "FALSE",
+   "OBJECTID": "13",
+   "DIMENSIONKIND": "1",
+   "DRCERROR": "FALSE",
+   "VINDEXFORSAVE": "16",
+   "LX": "3845.3937mil",
+   "LY": "892.2488mil",
+   "HX": "4108.9784mil",
+   "HY": "1022.5283mil",
+   "X1": "3850.3937mil",
+   "Y1": "917.2488mil",
+   "X2": "6328.1396mil",
+   "Y2": "0mil",
+   "TEXTX": "3850.3937mil",
+   "TEXTY": "917.2488mil",
+   "HEIGHT": "10mil",
+   "LINEWIDTH": "10mil",
+   "TEXTHEIGHT": "60mil",
+   "TEXTWIDTH": "6mil",
+   "FONT": "DEFAULT",
+   "STYLE": "None",
+   "TEXTLINEWIDTH": "6mil",
+   "TEXTPOSITION": "Manual",
+   "TEXTGAP": "10mil",
+   "TEXTFORMAT": "10",
+   "TEXTDIMENSIONUNIT": "Millimeters",
+   "TEXTPRECISION": "2",
+   "TEXTPREFIX": "",
+   "TEXTSUFFIX": "",
+   "TEXTPREFIXUNIV": "",
+   "TEXTSUFFIXUNIV": "",
+   "ARROWSIZE": "60mil",
+   "ARROWLINEWIDTH": "10mil",
+   "ARROWLENGTH": "100mil",
+   "ARROWPOSITION": "Inside",
+   "EXTENSIONOFFSET": "10mil",
+   "EXTENSIONLINEWIDTH": "10mil",
+   "EXTENSIONPICKGAP": "10mil",
+   "REFERENCES_COUNT": "2",
+   "REFERENCE0PRIM": "-1",
+   "REFERENCE0OBJECTID": "-1",
+   "REFERENCE0OBJECTSTRING": "NoObject",
+   "REFERENCE0POINTX": "3850.3937mil",
+   "REFERENCE0POINTY": "999.9998mil",
+   "REFERENCE0ANCHOR": "-1",
+   "REFERENCE1PRIM": "595",
+   "REFERENCE1OBJECTID": "2",
+   "REFERENCE1OBJECTSTRING": "Pad",
+   "REFERENCE1POINTX": "3988.19mil",
+   "REFERENCE1POINTY": "1137.796mil",
+   "REFERENCE1ANCHOR": "1",
+   "TEXT1X": "4009.4296mil",
+   "TEXT1Y": "903.9528mil",
+   "TEXT1ANGLE": " 0.00000000000000E+0000",
+   "TEXT1MIRROR": "FALSE",
+   "USETTFONTS": "TRUE",
+   "BOLD": "FALSE",
+   "ITALIC": "FALSE",
+   "FONTNAME": "Arial",
+   "ANGLE": " 3.60000000000000E+0002"
+  },
+  "projection": {
+   "axis": "X",
+   "reference": [
+    "3850.3937mil",
+    "3988.19mil"
+   ],
+   "millimeters": 3.5,
+   "precision": 2,
+   "kind": "geometry_only"
+  }
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "kind": 1,
+   "stream": "Dimensions6/Data",
+   "offset": 22082,
+   "layer": "MECHANICAL11",
+   "anchor": [
+    "3883.18mil",
+    "387.2358mil"
+   ],
+   "unit": "Millimeters"
+  },
+  "reason": "verify rendered dimension in Altium",
+  "properties": {
+   "SELECTION": "FALSE",
+   "LAYER": "MECHANICAL11",
+   "LOCKED": "FALSE",
+   "POLYGONOUTLINE": "FALSE",
+   "USERROUTED": "TRUE",
+   "KEEPOUT": "FALSE",
+   "UNIONINDEX": "0",
+   "PRIMITIVELOCK": "TRUE",
+   "DIMENSIONLAYER": "MECHANICAL11",
+   "DIMENSIONLOCKED": "FALSE",
+   "OBJECTID": "13",
+   "DIMENSIONKIND": "1",
+   "DRCERROR": "FALSE",
+   "VINDEXFORSAVE": "17",
+   "LX": "3845.3937mil",
+   "LY": "356.5558mil",
+   "HX": "7005mil",
+   "HY": "1111.1102mil",
+   "X1": "3850.3937mil",
+   "Y1": "387.2358mil",
+   "X2": "3704.066mil",
+   "Y2": "1681.632mil",
+   "TEXTX": "3883.18mil",
+   "TEXTY": "387.2358mil",
+   "HEIGHT": "10mil",
+   "LINEWIDTH": "10mil",
+   "TEXTHEIGHT": "60mil",
+   "TEXTWIDTH": "6mil",
+   "FONT": "DEFAULT",
+   "STYLE": "None",
+   "TEXTLINEWIDTH": "6mil",
+   "TEXTPOSITION": "Auto",
+   "TEXTGAP": "10mil",
+   "TEXTFORMAT": "10",
+   "TEXTDIMENSIONUNIT": "Millimeters",
+   "TEXTPRECISION": "2",
+   "TEXTPREFIX": "",
+   "TEXTSUFFIX": "",
+   "TEXTPREFIXUNIV": "",
+   "TEXTSUFFIXUNIV": "",
+   "ARROWSIZE": "60mil",
+   "ARROWLINEWIDTH": "10mil",
+   "ARROWLENGTH": "100mil",
+   "ARROWPOSITION": "Inside",
+   "EXTENSIONOFFSET": "10mil",
+   "EXTENSIONLINEWIDTH": "10mil",
+   "EXTENSIONPICKGAP": "10mil",
+   "REFERENCES_COUNT": "2",
+   "REFERENCE0PRIM": "-1",
+   "REFERENCE0OBJECTID": "-1",
+   "REFERENCE0OBJECTSTRING": "NoObject",
+   "REFERENCE0POINTX": "3850.3937mil",
+   "REFERENCE0POINTY": "999.9998mil",
+   "REFERENCE0ANCHOR": "-1",
+   "REFERENCE1PRIM": "341",
+   "REFERENCE1OBJECTID": "1",
+   "REFERENCE1OBJECTSTRING": "Arc",
+   "REFERENCE1POINTX": "7000mil",
+   "REFERENCE1POINTY": "1118.1102mil",
+   "REFERENCE1ANCHOR": "3",
+   "TEXT1X": "5350.4672mil",
+   "TEXT1Y": "364.1686mil",
+   "TEXT1ANGLE": " 0.00000000000000E+0000",
+   "TEXT1MIRROR": "FALSE",
+   "USETTFONTS": "TRUE",
+   "BOLD": "FALSE",
+   "ITALIC": "FALSE",
+   "FONTNAME": "Arial",
+   "ANGLE": " 3.60000000000000E+0002"
+  },
+  "projection": {
+   "axis": "X",
+   "reference": [
+    "3850.3937mil",
+    "7000mil"
+   ],
+   "millimeters": 80.0,
+   "precision": 2,
+   "kind": "geometry_only"
+  }
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "kind": 1,
+   "stream": "Dimensions6/Data",
+   "offset": 23371,
+   "layer": "MECHANICAL11",
+   "anchor": [
+    "3897.3916mil",
+    "471.7173mil"
+   ],
+   "unit": "Millimeters"
+  },
+  "reason": "verify rendered dimension in Altium",
+  "properties": {
+   "SELECTION": "FALSE",
+   "LAYER": "MECHANICAL11",
+   "LOCKED": "FALSE",
+   "POLYGONOUTLINE": "FALSE",
+   "USERROUTED": "TRUE",
+   "KEEPOUT": "FALSE",
+   "UNIONINDEX": "0",
+   "PRIMITIVELOCK": "TRUE",
+   "DIMENSIONLAYER": "MECHANICAL11",
+   "DIMENSIONLOCKED": "FALSE",
+   "OBJECTID": "13",
+   "DIMENSIONKIND": "1",
+   "DRCERROR": "FALSE",
+   "VINDEXFORSAVE": "18",
+   "LX": "3845.3937mil",
+   "LY": "441.0373mil",
+   "HX": "6867.204mil",
+   "HY": "1022.5283mil",
+   "X1": "3850.3937mil",
+   "Y1": "471.7173mil",
+   "X2": "3850.3937mil",
+   "Y2": "421.2513mil",
+   "TEXTX": "3897.3916mil",
+   "TEXTY": "471.7173mil",
+   "HEIGHT": "10mil",
+   "LINEWIDTH": "10mil",
+   "TEXTHEIGHT": "60mil",
+   "TEXTWIDTH": "6mil",
+   "FONT": "DEFAULT",
+   "STYLE": "None",
+   "TEXTLINEWIDTH": "6mil",
+   "TEXTPOSITION": "Auto",
+   "TEXTGAP": "10mil",
+   "TEXTFORMAT": "10",
+   "TEXTDIMENSIONUNIT": "Millimeters",
+   "TEXTPRECISION": "2",
+   "TEXTPREFIX": "",
+   "TEXTSUFFIX": "",
+   "TEXTPREFIXUNIV": "",
+   "TEXTSUFFIXUNIV": "",
+   "ARROWSIZE": "60mil",
+   "ARROWLINEWIDTH": "10mil",
+   "ARROWLENGTH": "100mil",
+   "ARROWPOSITION": "Inside",
+   "EXTENSIONOFFSET": "10mil",
+   "EXTENSIONLINEWIDTH": "10mil",
+   "EXTENSIONPICKGAP": "10mil",
+   "REFERENCES_COUNT": "2",
+   "REFERENCE0PRIM": "-1",
+   "REFERENCE0OBJECTID": "-1",
+   "REFERENCE0OBJECTSTRING": "NoObject",
+   "REFERENCE0POINTX": "3850.3937mil",
+   "REFERENCE0POINTY": "999.9998mil",
+   "REFERENCE0ANCHOR": "-1",
+   "REFERENCE1PRIM": "593",
+   "REFERENCE1OBJECTID": "2",
+   "REFERENCE1OBJECTSTRING": "Pad",
+   "REFERENCE1POINTX": "6862.204mil",
+   "REFERENCE1POINTY": "1137.796mil",
+   "REFERENCE1ANCHOR": "1",
+   "TEXT1X": "5281.7564mil",
+   "TEXT1Y": "448.6501mil",
+   "TEXT1ANGLE": " 0.00000000000000E+0000",
+   "TEXT1MIRROR": "FALSE",
+   "USETTFONTS": "TRUE",
+   "BOLD": "FALSE",
+   "ITALIC": "FALSE",
+   "FONTNAME": "Arial",
+   "ANGLE": " 3.60000000000000E+0002"
+  },
+  "projection": {
+   "axis": "X",
+   "reference": [
+    "3850.3937mil",
+    "6862.204mil"
+   ],
+   "millimeters": 76.5,
+   "precision": 2,
+   "kind": "geometry_only"
+  }
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "kind": 1,
+   "stream": "Dimensions6/Data",
+   "offset": 24670,
+   "layer": "MECHANICAL11",
+   "anchor": [
+    "3890.2856mil",
+    "551.4615mil"
+   ],
+   "unit": "Millimeters"
+  },
+  "reason": "verify rendered dimension in Altium",
+  "properties": {
+   "SELECTION": "FALSE",
+   "LAYER": "MECHANICAL11",
+   "LOCKED": "FALSE",
+   "POLYGONOUTLINE": "FALSE",
+   "USERROUTED": "TRUE",
+   "KEEPOUT": "FALSE",
+   "UNIONINDEX": "0",
+   "PRIMITIVELOCK": "TRUE",
+   "DIMENSIONLAYER": "MECHANICAL11",
+   "DIMENSIONLOCKED": "FALSE",
+   "OBJECTID": "13",
+   "DIMENSIONKIND": "1",
+   "DRCERROR": "FALSE",
+   "VINDEXFORSAVE": "19",
+   "LX": "3845.3937mil",
+   "LY": "520.7815mil",
+   "HX": "5902.638mil",
+   "HY": "1316.8498mil",
+   "X1": "3850.3937mil",
+   "Y1": "551.4615mil",
+   "X2": "3850.3937mil",
+   "Y2": "619.7655mil",
+   "TEXTX": "3890.2856mil",
+   "TEXTY": "551.4615mil",
+   "HEIGHT": "10mil",
+   "LINEWIDTH": "10mil",
+   "TEXTHEIGHT": "60mil",
+   "TEXTWIDTH": "6mil",
+   "FONT": "DEFAULT",
+   "STYLE": "None",
+   "TEXTLINEWIDTH": "6mil",
+   "TEXTPOSITION": "Auto",
+   "TEXTGAP": "10mil",
+   "TEXTFORMAT": "10",
+   "TEXTDIMENSIONUNIT": "Millimeters",
+   "TEXTPRECISION": "2",
+   "TEXTPREFIX": "",
+   "TEXTSUFFIX": "",
+   "TEXTPREFIXUNIV": "",
+   "TEXTSUFFIXUNIV": "",
+   "ARROWSIZE": "60mil",
+   "ARROWLINEWIDTH": "10mil",
+   "ARROWLENGTH": "100mil",
+   "ARROWPOSITION": "Inside",
+   "EXTENSIONOFFSET": "10mil",
+   "EXTENSIONLINEWIDTH": "10mil",
+   "EXTENSIONPICKGAP": "10mil",
+   "REFERENCES_COUNT": "2",
+   "REFERENCE0PRIM": "-1",
+   "REFERENCE0OBJECTID": "-1",
+   "REFERENCE0OBJECTSTRING": "NoObject",
+   "REFERENCE0POINTX": "3850.3937mil",
+   "REFERENCE0POINTY": "999.9998mil",
+   "REFERENCE0ANCHOR": "-1",
+   "REFERENCE1PRIM": "236",
+   "REFERENCE1OBJECTID": "4",
+   "REFERENCE1OBJECTSTRING": "Track",
+   "REFERENCE1POINTX": "5897.638mil",
+   "REFERENCE1POINTY": "1322.834mil",
+   "REFERENCE1ANCHOR": "2",
+   "TEXT1X": "4799.3278mil",
+   "TEXT1Y": "528.3943mil",
+   "TEXT1ANGLE": " 0.00000000000000E+0000",
+   "TEXT1MIRROR": "FALSE",
+   "USETTFONTS": "TRUE",
+   "BOLD": "FALSE",
+   "ITALIC": "FALSE",
+   "FONTNAME": "Arial",
+   "ANGLE": " 1.80000000000000E+0002"
+  },
+  "projection": {
+   "axis": "X",
+   "reference": [
+    "3850.3937mil",
+    "5897.638mil"
+   ],
+   "millimeters": 52.0,
+   "precision": 2,
+   "kind": "geometry_only"
+  }
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "kind": 1,
+   "stream": "Dimensions6/Data",
+   "offset": 25971,
+   "layer": "MECHANICAL11",
+   "anchor": [
+    "3895.0232mil",
+    "627.258mil"
+   ],
+   "unit": "Millimeters"
+  },
+  "reason": "verify rendered dimension in Altium",
+  "properties": {
+   "SELECTION": "FALSE",
+   "LAYER": "MECHANICAL11",
+   "LOCKED": "FALSE",
+   "POLYGONOUTLINE": "FALSE",
+   "USERROUTED": "TRUE",
+   "KEEPOUT": "FALSE",
+   "UNIONINDEX": "0",
+   "PRIMITIVELOCK": "TRUE",
+   "DIMENSIONLAYER": "MECHANICAL11",
+   "DIMENSIONLOCKED": "FALSE",
+   "OBJECTID": "13",
+   "DIMENSIONKIND": "1",
+   "DRCERROR": "FALSE",
+   "VINDEXFORSAVE": "20",
+   "LX": "3845.3937mil",
+   "LY": "596.578mil",
+   "HX": "5193.976mil",
+   "HY": "1253.8698mil",
+   "X1": "3850.3937mil",
+   "Y1": "627.258mil",
+   "X2": "3850.3937mil",
+   "Y2": "744.1147mil",
+   "TEXTX": "3895.0232mil",
+   "TEXTY": "627.258mil",
+   "HEIGHT": "10mil",
+   "LINEWIDTH": "10mil",
+   "TEXTHEIGHT": "60mil",
+   "TEXTWIDTH": "6mil",
+   "FONT": "DEFAULT",
+   "STYLE": "None",
+   "TEXTLINEWIDTH": "6mil",
+   "TEXTPOSITION": "Auto",
+   "TEXTGAP": "10mil",
+   "TEXTFORMAT": "10",
+   "TEXTDIMENSIONUNIT": "Millimeters",
+   "TEXTPRECISION": "2",
+   "TEXTPREFIX": "",
+   "TEXTSUFFIX": "",
+   "TEXTPREFIXUNIV": "",
+   "TEXTSUFFIXUNIV": "",
+   "ARROWSIZE": "60mil",
+   "ARROWLINEWIDTH": "10mil",
+   "ARROWLENGTH": "100mil",
+   "ARROWPOSITION": "Inside",
+   "EXTENSIONOFFSET": "10mil",
+   "EXTENSIONLINEWIDTH": "10mil",
+   "EXTENSIONPICKGAP": "10mil",
+   "REFERENCES_COUNT": "2",
+   "REFERENCE0PRIM": "-1",
+   "REFERENCE0OBJECTID": "-1",
+   "REFERENCE0OBJECTSTRING": "NoObject",
+   "REFERENCE0POINTX": "3850.3937mil",
+   "REFERENCE0POINTY": "999.9998mil",
+   "REFERENCE0ANCHOR": "-1",
+   "REFERENCE1PRIM": "706",
+   "REFERENCE1OBJECTID": "4",
+   "REFERENCE1OBJECTSTRING": "Track",
+   "REFERENCE1POINTX": "5188.976mil",
+   "REFERENCE1POINTY": "1259.854mil",
+   "REFERENCE1ANCHOR": "1",
+   "TEXT1X": "4444.9968mil",
+   "TEXT1Y": "604.1908mil",
+   "TEXT1ANGLE": " 0.00000000000000E+0000",
+   "TEXT1MIRROR": "FALSE",
+   "USETTFONTS": "TRUE",
+   "BOLD": "FALSE",
+   "ITALIC": "FALSE",
+   "FONTNAME": "Arial",
+   "ANGLE": " 1.80000000000000E+0002"
+  },
+  "projection": {
+   "axis": "X",
+   "reference": [
+    "3850.3937mil",
+    "5188.976mil"
+   ],
+   "millimeters": 34.0,
+   "precision": 2,
+   "kind": "geometry_only"
+  }
+ },
+ {
+  "file": "BW2098POE.PcbDoc",
+  "location": {
+   "kind": 1,
+   "stream": "Dimensions6/Data",
+   "offset": 27269,
+   "layer": "MECHANICAL11",
+   "anchor": [
+    "3895.0232mil",
+    "771.7452mil"
+   ],
+   "unit": "Millimeters"
+  },
+  "reason": "verify rendered dimension in Altium",
+  "properties": {
+   "SELECTION": "FALSE",
+   "LAYER": "MECHANICAL11",
+   "LOCKED": "FALSE",
+   "POLYGONOUTLINE": "FALSE",
+   "USERROUTED": "TRUE",
+   "KEEPOUT": "FALSE",
+   "UNIONINDEX": "0",
+   "PRIMITIVELOCK": "TRUE",
+   "DIMENSIONLAYER": "MECHANICAL11",
+   "DIMENSIONLOCKED": "FALSE",
+   "OBJECTID": "13",
+   "DIMENSIONKIND": "1",
+   "DRCERROR": "FALSE",
+   "VINDEXFORSAVE": "21",
+   "LX": "3845.3937mil",
+   "LY": "741.0652mil",
+   "HX": "4327.834mil",
+   "HY": "1077.834mil",
+   "X1": "3850.3937mil",
+   "Y1": "771.7452mil",
+   "X2": "4389.7638mil",
+   "Y2": "1665.7073mil",
+   "TEXTX": "3895.0232mil",
+   "TEXTY": "771.7452mil",
+   "HEIGHT": "10mil",
+   "LINEWIDTH": "10mil",
+   "TEXTHEIGHT": "60mil",
+   "TEXTWIDTH": "6mil",
+   "FONT": "DEFAULT",
+   "STYLE": "None",
+   "TEXTLINEWIDTH": "6mil",
+   "TEXTPOSITION": "Auto",
+   "TEXTGAP": "10mil",
+   "TEXTFORMAT": "10",
+   "TEXTDIMENSIONUNIT": "Millimeters",
+   "TEXTPRECISION": "2",
+   "TEXTPREFIX": "",
+   "TEXTSUFFIX": "",
+   "TEXTPREFIXUNIV": "",
+   "TEXTSUFFIXUNIV": "",
+   "ARROWSIZE": "60mil",
+   "ARROWLINEWIDTH": "10mil",
+   "ARROWLENGTH": "100mil",
+   "ARROWPOSITION": "Inside",
+   "EXTENSIONOFFSET": "10mil",
+   "EXTENSIONLINEWIDTH": "10mil",
+   "EXTENSIONPICKGAP": "10mil",
+   "REFERENCES_COUNT": "2",
+   "REFERENCE0PRIM": "-1",
+   "REFERENCE0OBJECTID": "-1",
+   "REFERENCE0OBJECTSTRING": "NoObject",
+   "REFERENCE0POINTX": "3850.3937mil",
+   "REFERENCE0POINTY": "999.9998mil",
+   "REFERENCE0ANCHOR": "-1",
+   "REFERENCE1PRIM": "-1",
+   "REFERENCE1OBJECTID": "-1",
+   "REFERENCE1OBJECTSTRING": "NoObject",
+   "REFERENCE1POINTX": "4322.834mil",
+   "REFERENCE1POINTY": "1072.834mil",
+   "REFERENCE1ANCHOR": "-1",
+   "TEXT1X": "4013.7146mil",
+   "TEXT1Y": "748.678mil",
+   "TEXT1ANGLE": " 0.00000000000000E+0000",
+   "TEXT1MIRROR": "FALSE",
+   "USETTFONTS": "TRUE",
+   "BOLD": "FALSE",
+   "ITALIC": "FALSE",
+   "FONTNAME": "Arial",
+   "ANGLE": " 1.80000000000000E+0002"
+  },
+  "projection": {
+   "axis": "X",
+   "reference": [
+    "3850.3937mil",
+    "4322.834mil"
+   ],
+   "millimeters": 12.0,
+   "precision": 2,
+   "kind": "geometry_only"
+  }
+ },
+ {
+  "file": "DM3370.PDF",
+  "location": {
+   "page": 1,
+   "bbox": [
+    0,
+    0,
+    842.0,
+    595.3333333333334
+   ]
+  },
+  "reason": "verify image coverage and table structure"
+ },
+ {
+  "file": "DM3370.PDF",
+  "location": {
+   "row": 2,
+   "col": 1,
+   "bbox": [
+    58.0,
+    346.6666666666667,
+    95.0,
+    359.3333333333333
+   ],
+   "page": 2
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "DM3370.PDF",
+  "location": {
+   "row": 4,
+   "col": 1,
+   "bbox": [
+    58.0,
+    384.3333333333333,
+    95.0,
+    398.0
+   ],
+   "original": "A",
+   "candidate": "△",
+   "page": 2
+  },
+  "reason": "verify isolated graphic mark"
+ },
+ {
+  "file": "DM3370.PDF",
+  "location": {
+   "row": 6,
+   "col": 1,
+   "bbox": [
+    58.0,
+    423.0,
+    95.0,
+    435.6666666666667
+   ],
+   "page": 2
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "DM3370.PDF",
+  "location": {
+   "row": 8,
+   "col": 1,
+   "bbox": [
+    58.0,
+    460.6666666666667,
+    95.0,
+    473.3333333333333
+   ],
+   "original": "",
+   "candidate": "o",
+   "page": 2
+  },
+  "reason": "verify isolated graphic mark"
+ },
+ {
+  "file": "DM3370.PDF",
+  "location": {
+   "row": 9,
+   "col": 1,
+   "bbox": [
+    58.0,
+    473.3333333333333,
+    95.0,
+    486.0
+   ],
+   "original": "",
+   "candidate": "◇",
+   "page": 2
+  },
+  "reason": "verify isolated graphic mark"
+ },
+ {
+  "file": "DM3370.PDF",
+  "location": {
+   "row": 10,
+   "col": 1,
+   "bbox": [
+    58.0,
+    486.0,
+    95.0,
+    499.3333333333333
+   ],
+   "original": "D",
+   "candidate": "o",
+   "page": 2
+  },
+  "reason": "verify isolated graphic mark"
+ },
+ {
+  "file": "DM3370.PDF",
+  "location": {
+   "row": 11,
+   "col": 1,
+   "bbox": [
+    58.0,
+    499.3333333333333,
+    95.0,
+    512.0
+   ],
+   "original": "",
+   "candidate": "x",
+   "page": 2
+  },
+  "reason": "verify isolated graphic mark"
+ },
+ {
+  "file": "DM3370.PDF",
+  "location": {
+   "page": 2,
+   "bbox": [
+    0,
+    0,
+    842.0,
+    595.3333333333334
+   ]
+  },
+  "reason": "verify image coverage and table structure"
+ },
+ {
+  "file": "DM3370.PDF",
+  "location": {
+   "page": 3,
+   "bbox": [
+    0,
+    0,
+    842.0,
+    595.3333333333334
+   ]
+  },
+  "reason": "verify image coverage and table structure"
+ },
+ {
+  "file": "DM3370.PDF",
+  "location": {
+   "page": 2,
+   "bbox": [
+    58.57037224999994,
+    105.95958633333335,
+    157.31602749999993,
+    286.85196966666666
+   ],
+   "candidate": "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+   "kind": "table"
+  },
+  "reason": "无文字的网格候选，保留图形区域"
+ },
+ {
+  "file": "NG6013-模拟扫描.pdf",
+  "location": {
+   "page": 1,
+   "bbox": [
+    0,
+    0,
+    842.0,
+    595.3333333333334
+   ]
+  },
+  "reason": "verify image coverage and table structure"
+ },
+ {
+  "file": "NG6013-模拟扫描.pdf",
+  "location": {
+   "row": 3,
+   "col": 1,
+   "bbox": [
+    166.0,
+    525.3333333333334,
+    203.0,
+    538.0
+   ],
+   "original": "口",
+   "candidate": "□",
+   "page": 2
+  },
+  "reason": "verify isolated graphic mark"
+ },
+ {
+  "file": "NG6013-模拟扫描.pdf",
+  "location": {
+   "page": 2,
+   "bbox": [
+    0,
+    0,
+    842.0,
+    595.3333333333334
+   ]
+  },
+  "reason": "verify image coverage and table structure"
+ },
+ {
+  "file": "NG6013-模拟扫描.pdf",
+  "location": {
+   "row": 1,
+   "col": 1,
+   "bbox": [
+    195.33333333333334,
+    405.3333333333333,
+    272.0,
+    419.3333333333333
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "NG6013-模拟扫描.pdf",
+  "location": {
+   "row": 1,
+   "col": 2,
+   "bbox": [
+    272.0,
+    405.3333333333333,
+    320.6666666666667,
+    419.3333333333333
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "NG6013-模拟扫描.pdf",
+  "location": {
+   "row": 1,
+   "col": 4,
+   "bbox": [
+    399.6666666666667,
+    405.3333333333333,
+    478.6666666666667,
+    419.3333333333333
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "NG6013-模拟扫描.pdf",
+  "location": {
+   "page": 3,
+   "bbox": [
+    0,
+    0,
+    842.0,
+    595.3333333333334
+   ]
+  },
+  "reason": "verify image coverage and table structure"
+ },
+ {
+  "file": "NG6013-模拟扫描.pdf",
+  "location": {
+   "page": 1,
+   "bbox": [
+    341.2137044270833,
+    146.7192179361979,
+    360.7358805338542,
+    168.28314208984375
+   ],
+   "candidate": "0",
+   "kind": "text"
+  },
+  "reason": "低对比孔阵列或彩色图形中的孤立符号"
+ },
+ {
+  "file": "NG6013.PDF",
+  "location": {
+   "page": 1,
+   "bbox": [
+    0,
+    0,
+    842.0,
+    595.3333333333334
+   ]
+  },
+  "reason": "verify image coverage and table structure"
+ },
+ {
+  "file": "NG6013.PDF",
+  "location": {
+   "row": 3,
+   "col": 1,
+   "bbox": [
+    166.0,
+    525.3333333333334,
+    203.0,
+    538.0
+   ],
+   "original": "口",
+   "candidate": "□",
+   "page": 2
+  },
+  "reason": "verify isolated graphic mark"
+ },
+ {
+  "file": "NG6013.PDF",
+  "location": {
+   "page": 2,
+   "bbox": [
+    0,
+    0,
+    842.0,
+    595.3333333333334
+   ]
+  },
+  "reason": "verify image coverage and table structure"
+ },
+ {
+  "file": "NG6013.PDF",
+  "location": {
+   "row": 1,
+   "col": 1,
+   "bbox": [
+    195.33333333333334,
+    405.3333333333333,
+    272.0,
+    419.3333333333333
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "NG6013.PDF",
+  "location": {
+   "row": 1,
+   "col": 2,
+   "bbox": [
+    272.0,
+    405.3333333333333,
+    320.6666666666667,
+    419.3333333333333
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "NG6013.PDF",
+  "location": {
+   "row": 1,
+   "col": 4,
+   "bbox": [
+    399.6666666666667,
+    405.3333333333333,
+    478.6666666666667,
+    419.3333333333333
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "NG6013.PDF",
+  "location": {
+   "page": 3,
+   "bbox": [
+    0,
+    0,
+    842.0,
+    595.3333333333334
+   ]
+  },
+  "reason": "verify image coverage and table structure"
+ },
+ {
+  "file": "NG6013.PDF",
+  "location": {
+   "page": 2,
+   "bbox": [
+    167.09044199999994,
+    257.9286436666667,
+    381.67221114285707,
+    362.716877
+   ],
+   "candidate": "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+   "kind": "table"
+  },
+  "reason": "无文字的网格候选，保留图形区域"
+ },
+ {
+  "file": "NG6013.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 0,
+   "stream": "Texts6/Data",
+   "xy": [
+    127455907,
+    107705382
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "NG6013.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 275,
+   "stream": "Texts6/Data",
+   "xy": [
+    123577954,
+    102282153
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "NG6013.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 550,
+   "stream": "Texts6/Data",
+   "xy": [
+    123282679,
+    104545933
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "NG6013.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 825,
+   "stream": "Texts6/Data",
+   "xy": [
+    125743309,
+    102675854
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "NG6013.PcbDoc",
+  "location": {
+   "layer": "Top Assembly",
+   "offset": 1100,
+   "stream": "Texts6/Data",
+   "xy": [
+    128696065,
+    104644358
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "NG6013.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 7268,
+   "stream": "Texts6/Data",
+   "xy": [
+    125742581,
+    107503057
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "NG6013.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 7543,
+   "stream": "Texts6/Data",
+   "xy": [
+    123676379,
+    102872705
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "NG6013.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 7818,
+   "stream": "Texts6/Data",
+   "xy": [
+    123381104,
+    103561681
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "NG6013.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 8093,
+   "stream": "Texts6/Data",
+   "xy": [
+    126137009,
+    103561681
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "NG6013.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 8368,
+   "stream": "Texts6/Data",
+   "xy": [
+    124857482,
+    103561681
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "NG6013.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 8643,
+   "stream": "Texts6/Data",
+   "xy": [
+    125546458,
+    103266405
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "NG6013.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 8918,
+   "stream": "Texts6/Data",
+   "xy": [
+    127121261,
+    102479004
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "NG6013.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 9193,
+   "stream": "Texts6/Data",
+   "xy": [
+    125152757,
+    102479004
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "NG6013.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 9468,
+   "stream": "Texts6/Data",
+   "xy": [
+    126235435,
+    102203384
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "NG6013.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 9741,
+   "stream": "Texts6/Data",
+   "xy": [
+    124857482,
+    104152232
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "NG6013.PcbDoc",
+  "location": {
+   "layer": "Bottom Assembly",
+   "offset": 10016,
+   "stream": "Texts6/Data",
+   "xy": [
+    126924411,
+    103364831
+   ],
+   "unit": "0.0001 mil"
+  },
+  "reason": "AD object visibility unknown"
+ },
+ {
+  "file": "fw_13_5_inch_display_1.dxf",
+  "location": {
+   "layer": "0",
+   "layout": "Model",
+   "handle": "65C",
+   "blocks": [],
+   "entity": "DIMENSION",
+   "xyz": [
+    444.3897224429,
+    496.9743010031,
+    0.0
+   ],
+   "display": "1.85 typical/2.0 Max",
+   "geometry": 2.0
+  },
+  "reason": "check dimension display versus geometry, units and overrides"
+ },
+ {
+  "file": "fw_13_5inch_battery.dxf",
+  "location": {
+   "layer": "0",
+   "layout": "Model",
+   "handle": "983",
+   "blocks": [],
+   "entity": "DIMENSION",
+   "xyz": [
+    373.7917378096,
+    292.7294598621,
+    0.0
+   ],
+   "display": "6.25 MAX\n(AFTER 1K CYCLE)",
+   "geometry": 6.100000000000023
+  },
+  "reason": "check dimension display versus geometry, units and overrides"
+ },
+ {
+  "file": "fw_13_5inch_battery.dxf",
+  "location": {
+   "layer": "0",
+   "layout": "Model",
+   "handle": "9D3",
+   "blocks": [],
+   "entity": "DIMENSION",
+   "xyz": [
+    312.1347755375,
+    185.3783685965,
+    0.0
+   ],
+   "display": "6.25 MAX",
+   "geometry": 6.099999999999994
+  },
+  "reason": "check dimension display versus geometry, units and overrides"
+ },
+ {
+  "file": "fw_13_5inch_battery.dxf",
+  "location": {
+   "layer": "0",
+   "layout": "Model",
+   "handle": "9F1",
+   "blocks": [],
+   "entity": "DIMENSION",
+   "xyz": [
+    136.482880659,
+    56.758282898,
+    0.0
+   ],
+   "display": "7MAX",
+   "geometry": 6.200000000000003
+  },
+  "reason": "check dimension display versus geometry, units and overrides"
+ },
+ {
+  "file": "fw_13_5inch_battery.dxf",
+  "location": {
+   "layer": "0",
+   "layout": "Model",
+   "handle": "A65",
+   "blocks": [],
+   "entity": "DIMENSION",
+   "xyz": [
+    328.2027598698,
+    129.6570501106,
+    0.0
+   ],
+   "display": "1.66~1.7",
+   "geometry": 8.5
+  },
+  "reason": "check dimension display versus geometry, units and overrides"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "page": 1,
+   "bbox": [
+    0,
+    0,
+    842.0,
+    595.3333333333334
+   ]
+  },
+  "reason": "verify image coverage and table structure"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 2,
+   "col": 1,
+   "bbox": [
+    42.333333333333336,
+    180.0,
+    79.0,
+    192.66666666666666
+   ],
+   "page": 2
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 5,
+   "col": 1,
+   "bbox": [
+    42.333333333333336,
+    230.33333333333334,
+    79.0,
+    243.0
+   ],
+   "original": "",
+   "candidate": "o",
+   "page": 2
+  },
+  "reason": "verify isolated graphic mark"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 7,
+   "col": 1,
+   "bbox": [
+    42.333333333333336,
+    268.0,
+    79.0,
+    280.6666666666667
+   ],
+   "page": 2
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 8,
+   "col": 1,
+   "bbox": [
+    42.333333333333336,
+    280.6666666666667,
+    79.0,
+    305.6666666666667
+   ],
+   "page": 2
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "page": 2,
+   "bbox": [
+    0,
+    0,
+    842.0,
+    595.3333333333334
+   ]
+  },
+  "reason": "verify image coverage and table structure"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 1,
+   "col": 1,
+   "bbox": [
+    17.666666666666668,
+    17.666666666666668,
+    209.33333333333334,
+    424.0
+   ],
+   "page": 3
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 1,
+   "col": 2,
+   "bbox": [
+    209.33333333333334,
+    17.666666666666668,
+    221.66666666666666,
+    424.0
+   ],
+   "page": 3
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 1,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    17.666666666666668,
+    629.3333333333334,
+    424.0
+   ],
+   "page": 3
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 1,
+   "col": 5,
+   "bbox": [
+    629.3333333333334,
+    17.666666666666668,
+    823.6666666666666,
+    424.0
+   ],
+   "page": 3
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 2,
+   "col": 1,
+   "bbox": [
+    17.666666666666668,
+    424.0,
+    209.33333333333334,
+    437.6666666666667
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 2,
+   "col": 2,
+   "bbox": [
+    209.33333333333334,
+    424.0,
+    221.66666666666666,
+    437.6666666666667
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 2,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    424.0,
+    629.3333333333334,
+    437.6666666666667
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 3,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    437.6666666666667,
+    629.3333333333334,
+    451.6666666666667
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 3,
+   "col": 5,
+   "bbox": [
+    629.3333333333334,
+    437.6666666666667,
+    823.6666666666666,
+    451.6666666666667
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 4,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    451.6666666666667,
+    629.3333333333334,
+    465.6666666666667
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 5,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    465.6666666666667,
+    629.3333333333334,
+    479.6666666666667
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 6,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    479.6666666666667,
+    629.3333333333334,
+    493.3333333333333
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 7,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    493.3333333333333,
+    629.3333333333334,
+    507.3333333333333
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 8,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    507.3333333333333,
+    629.3333333333334,
+    521.3333333333334
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 9,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    521.3333333333334,
+    629.3333333333334,
+    535.3333333333334
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 10,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    535.3333333333334,
+    629.3333333333334,
+    549.0
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 11,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    549.0,
+    629.3333333333334,
+    563.0
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 12,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    563.0,
+    629.3333333333334,
+    577.0
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 13,
+   "col": 4,
+   "bbox": [
+    609.6666666666666,
+    577.0,
+    629.3333333333334,
+    591.0
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "page": 3,
+   "bbox": [
+    0,
+    0,
+    842.0,
+    595.3333333333334
+   ]
+  },
+  "reason": "verify image coverage and table structure"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 1,
+   "col": 1,
+   "bbox": [
+    17.666666666666668,
+    17.666666666666668,
+    218.33333333333334,
+    430.6666666666667
+   ],
+   "page": 4
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 1,
+   "col": 2,
+   "bbox": [
+    218.33333333333334,
+    17.666666666666668,
+    225.66666666666666,
+    430.6666666666667
+   ],
+   "page": 4
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 1,
+   "col": 4,
+   "bbox": [
+    613.6666666666666,
+    17.666666666666668,
+    626.6666666666666,
+    430.6666666666667
+   ],
+   "page": 4
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 1,
+   "col": 5,
+   "bbox": [
+    626.6666666666666,
+    17.666666666666668,
+    823.6666666666666,
+    430.6666666666667
+   ],
+   "page": 4
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 2,
+   "col": 1,
+   "bbox": [
+    17.666666666666668,
+    430.6666666666667,
+    218.33333333333334,
+    444.3333333333333
+   ],
+   "page": 4
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 2,
+   "col": 2,
+   "bbox": [
+    218.33333333333334,
+    430.6666666666667,
+    225.66666666666666,
+    444.3333333333333
+   ],
+   "page": 4
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 2,
+   "col": 4,
+   "bbox": [
+    613.6666666666666,
+    430.6666666666667,
+    626.6666666666666,
+    444.3333333333333
+   ],
+   "page": 4
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 3,
+   "col": 4,
+   "bbox": [
+    613.6666666666666,
+    444.3333333333333,
+    626.6666666666666,
+    458.3333333333333
+   ],
+   "page": 4
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 3,
+   "col": 5,
+   "bbox": [
+    626.6666666666666,
+    444.3333333333333,
+    823.6666666666666,
+    458.3333333333333
+   ],
+   "page": 4
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 4,
+   "col": 4,
+   "bbox": [
+    613.6666666666666,
+    458.3333333333333,
+    626.6666666666666,
+    472.3333333333333
+   ],
+   "page": 4
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 4,
+   "col": 5,
+   "bbox": [
+    626.6666666666666,
+    458.3333333333333,
+    823.6666666666666,
+    472.3333333333333
+   ],
+   "page": 4
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "page": 4,
+   "bbox": [
+    0,
+    0,
+    842.0,
+    595.3333333333334
+   ]
+  },
+  "reason": "verify image coverage and table structure"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 2,
+   "col": 1,
+   "bbox": [
+    17.666666666666668,
+    432.0,
+    250.66666666666666,
+    445.6666666666667
+   ],
+   "page": 5
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 3,
+   "col": 3,
+   "bbox": [
+    627.6666666666666,
+    445.6666666666667,
+    823.6666666666666,
+    459.6666666666667
+   ],
+   "page": 5
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 4,
+   "col": 3,
+   "bbox": [
+    627.6666666666666,
+    459.6666666666667,
+    823.6666666666666,
+    473.6666666666667
+   ],
+   "page": 5
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 1,
+   "col": 1,
+   "bbox": [
+    156.33333333333334,
+    432.0,
+    233.0,
+    446.0
+   ],
+   "page": 5
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "row": 1,
+   "col": 3,
+   "bbox": [
+    326.0,
+    432.0,
+    383.0,
+    446.0
+   ],
+   "page": 5
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "page": 5,
+   "bbox": [
+    0,
+    0,
+    842.0,
+    595.3333333333334
+   ]
+  },
+  "reason": "verify image coverage and table structure"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "file": "BW2098POE_scan.pdf",
+   "page": 1,
+   "bbox": [
+    78.08870951334636,
+    74.41666666666667,
+    93.36693318684895,
+    80.33617146809895
+   ],
+   "unit": "pt",
+   "ocr_score": 0.593464583158493,
+   "ocr_candidate": "RYYTT"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "file": "BW2098POE_scan.pdf",
+   "page": 1,
+   "bbox": [
+    435.8538411458333,
+    183.50472005208334,
+    469.8054606119792,
+    189.42423502604166
+   ],
+   "unit": "pt",
+   "ocr_score": 0.5862367033958436,
+   "ocr_candidate": "00000"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "file": "BW2098POE_scan.pdf",
+   "page": 3,
+   "unit": "pt",
+   "bbox": [
+    158.72379557291666,
+    424.9360758463542,
+    704.9203287760416,
+    591.3165079752605
+   ],
+   "method": "impedance_rows"
+  },
+  "reason": "表格贴近页面底边，请检查原图是否截断"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "file": "BW2098POE_scan.pdf",
+   "page": 3,
+   "bbox": [
+    305.56451416015625,
+    102.32291666666667,
+    316.5987955729167,
+    109.0880635579427
+   ],
+   "unit": "pt",
+   "ocr_score": 0.6805233955383301,
+   "ocr_candidate": "om"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "file": "BW2098POE_scan.pdf",
+   "page": 3,
+   "bbox": [
+    280.94960530598956,
+    232.1292521158854,
+    286.46673583984375,
+    235.5118408203125
+   ],
+   "unit": "pt",
+   "ocr_score": 0.6361875136693319,
+   "ocr_candidate": "0,9"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "file": "BW2098POE_scan.pdf",
+   "page": 3,
+   "bbox": [
+    344.60888671875,
+    257.92138671875,
+    355.21875,
+    267.2234700520833
+   ],
+   "unit": "pt",
+   "ocr_score": 0.923869252204895,
+   "ocr_candidate": "品"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "file": "BW2098POE_scan.pdf",
+   "page": 3,
+   "bbox": [
+    232.9929402669271,
+    287.94175211588544,
+    238.085693359375,
+    294.28407796223956
+   ],
+   "unit": "pt",
+   "ocr_score": 0.8028024435043335,
+   "ocr_candidate": "G"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "file": "BW2098POE_scan.pdf",
+   "page": 3,
+   "bbox": [
+    231.71976725260416,
+    298.93511962890625,
+    238.9344685872396,
+    316.6936442057292
+   ],
+   "unit": "pt",
+   "ocr_score": 0.8973557651042938,
+   "ocr_candidate": "00"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "file": "BW2098POE_scan.pdf",
+   "page": 3,
+   "bbox": [
+    232.56854248046875,
+    321.76751708984375,
+    238.51009114583334,
+    338.257568359375
+   ],
+   "unit": "pt",
+   "ocr_score": 0.7348313629627228,
+   "ocr_candidate": "00"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "file": "BW2098POE_scan.pdf",
+   "page": 3,
+   "bbox": [
+    241.4808553059896,
+    342.0629475911458,
+    246.5735880533854,
+    348.4053141276042
+   ],
+   "unit": "pt",
+   "ocr_score": 0.7655414938926697,
+   "ocr_candidate": "C"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "file": "BW2098POE_scan.pdf",
+   "page": 3,
+   "bbox": [
+    311.50604248046875,
+    340.37168375651044,
+    317.023193359375,
+    373.7746175130208
+   ],
+   "unit": "pt",
+   "ocr_score": 0.6689370155334473,
+   "ocr_candidate": "00000"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "page": 3,
+   "bbox": [
+    0.0,
+    0.0,
+    842.0,
+    595.3333333333334
+   ],
+   "candidate_grid": [
+    [
+     "",
+     "",
+     "85OHM(+/-10%)DIFFPAIRS PCle differential pairs om 210 0,9 品 G 00 00 C 00000 TransmissionLineStructureTable",
+     "",
+     ""
+    ],
+    [
+     "Target Impe",
+     "dar",
+     "Target Impedance Calculated Impedance|Trace layer LowerTraceWidthUpperTraceWidth Gap",
+     "Re",
+     "Reference layers"
+    ],
+    [
+     "100",
+     "",
+     "99.96 Top Layer 5.1mil(0.130mm) 5.1mil(0.130mm) 4.0mil(0.102mm)|Layer 2",
+     "Lay",
+     "er2"
+    ],
+    [
+     "90",
+     "",
+     "91.41 Top Layer 7.0mil(0.178mm) 7.0mil(0.178mm) 4.0mil(0.102mm)",
+     "Lay",
+     "Layer 2"
+    ],
+    [
+     "85",
+     "",
+     "85.01 Top Layer 8.8mil(0.223mm) 8.8mil(0.223mm) 4.0mil(0.102mm)",
+     "Lay",
+     "Layer 2"
+    ],
+    [
+     "100",
+     "",
+     "99.99 Layer2 2.6mil(0.066mm) 2.0mil(0.052mm) 4.0mil(0.102mm）",
+     "To",
+     "Top Layer,Layer 3"
+    ],
+    [
+     "90",
+     "",
+     "90.00 Layer 2 3.4mil(0.087mm) 3.4mil(0.087mm) 4.0mil(0.102mm)",
+     "To",
+     "Top Layer,Layer 3"
+    ],
+    [
+     "85",
+     "",
+     "85.00 Layer 2 4.3mil(0.110mm) 4.3mil(0.110mm) 4.0mil(0.102mm）",
+     "To",
+     "Top Layer,Layer3"
+    ],
+    [
+     "100",
+     "",
+     "99.99 Layer 3 2.6mil(0.066mm) 2.0mil(0.052mm) 4.0mil(0.102mm)",
+     "Lay",
+     "Layer2,BottomLayer"
+    ],
+    [
+     "90",
+     "",
+     "90.00 Layer3 3.4mil(0.087mm) 3.4mil(0.087mm) 4.0mil(0.102mm)",
+     "Lay",
+     "Layer2,BottomLayer"
+    ],
+    [
+     "85",
+     "",
+     "85.00 Layer 3 4.3mil(0.110mm) 4.3mil(0.110mm) 4.0mil(0.102mm)",
+     "Lay",
+     "ENTIAL Layer2,BottomLayer EDINTHISDRAWINGISTHESOLEPROPERTY"
+    ],
+    [
+     "100",
+     "",
+     "99.96 Bottom Layer|5.1mil(0.130mm) 5.1mil(0.130mm) 4.0mil(0.102mm)",
+     "Lay",
+     "Layer3 ORATION.ANYREPRODUCTIONINPARTOR VRITTENPERMISSIONISPROHIBITED."
+    ],
+    [
+     "A 90",
+     "",
+     "91.41 Bottom Layer|7.0mil(0.178mm) 7.0mil(0.178mm) 4.0mil(0.102mm)",
+     "Lay",
+     "Layer3 E"
+    ]
+   ]
+  },
+  "reason": "整页外框与表格相连，保留候选网格供查漏"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "file": "BW2098POE_scan.pdf",
+   "page": 4,
+   "bbox": [
+    440.5221761067708,
+    113.73910522460938,
+    460.46875,
+    127.2694091796875
+   ],
+   "unit": "pt",
+   "ocr_score": 0.5413466393947601,
+   "ocr_candidate": "68"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "file": "BW2098POE_scan.pdf",
+   "page": 4,
+   "bbox": [
+    406.570556640625,
+    183.92755126953125,
+    415.4828694661458,
+    190.69270833333334
+   ],
+   "unit": "pt",
+   "ocr_score": 0.5361159443855286,
+   "ocr_candidate": "CX)"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "file": "BW2098POE_scan.pdf",
+   "page": 4,
+   "bbox": [
+    236.38810221354166,
+    275.67991129557294,
+    242.32963053385416,
+    282.02223714192706
+   ],
+   "unit": "pt",
+   "ocr_score": 0.8413872122764587,
+   "ocr_candidate": "G"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "file": "BW2098POE_scan.pdf",
+   "page": 4,
+   "bbox": [
+    235.539306640625,
+    287.94175211588544,
+    243.17842610677084,
+    304.85463460286456
+   ],
+   "unit": "pt",
+   "ocr_score": 0.6983824670314789,
+   "ocr_candidate": "00"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "file": "BW2098POE_scan.pdf",
+   "page": 4,
+   "bbox": [
+    235.96370442708334,
+    309.0828450520833,
+    243.17842610677084,
+    325.9957275390625
+   ],
+   "unit": "pt",
+   "ocr_score": 0.8964682221412659,
+   "ocr_candidate": "00"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "file": "BW2098POE_scan.pdf",
+   "page": 4,
+   "bbox": [
+    244.87601725260416,
+    330.2239583333333,
+    249.96875,
+    336.14345296223956
+   ],
+   "unit": "pt",
+   "ocr_score": 0.7045785188674927,
+   "ocr_candidate": "C"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "page": 4,
+   "bbox": [
+    0.0,
+    0.0,
+    842.0,
+    595.3333333333334
+   ],
+   "candidate_grid": [
+    [
+     "",
+     "",
+     "90OHM(+/-10%)DIFFPAIRS USBdifferentialpairs 68 CX) G 00 00 C TransmissionLineStructureTable",
+     "",
+     ""
+    ],
+    [
+     "Target Impeda",
+     "",
+     "TargetImpedanceCalculatedImpedanceTracelayer LowerTraceWidthUpperTraceWidth Gap",
+     "Re",
+     "Referencelayers"
+    ],
+    [
+     "90",
+     "",
+     "91.41 Top Layer 7.0mil(0.178mm) 7.0mil(0.178mm) 4.0mil(0.102mm)|Layer2",
+     "La",
+     "er2"
+    ],
+    [
+     "90",
+     "",
+     "91.41 Bottom Layer 7.0mil(0.178mm) 7.0mil(0.178mm) 4.0mil(0.102mm)|Layer 3",
+     "La",
+     "er3"
+    ],
+    [
+     "",
+     "",
+     "Title: BW2098POE Revision: Number: D2098000 E3 Date:22/05/2024 Sheet:4of5 Drawnby:BrianWeinstein",
+     "R4M1",
+     "LUXonjs PROPRIETARYANDCONFIDENTIAL THE INFORMATION CONTAINED IN THIS DRAWINGISTHE SOLE PROPERTY OFLUXONISHOLDINGCORPORATION.ANYREPRODUCTIONINPARTOR ASAWHOLEWITHOUTTHEWRITTENPERMISSIONISPROHIBITED."
+    ]
+   ]
+  },
+  "reason": "整页外框与表格相连，保留候选网格供查漏"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "file": "BW2098POE_scan.pdf",
+   "page": 5,
+   "bbox": [
+    370.92138671875,
+    259.61269124348956,
+    380.6824544270833,
+    268.91477457682294
+   ],
+   "unit": "pt",
+   "ocr_score": 0.7581994533538818,
+   "ocr_candidate": "品"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "file": "BW2098POE_scan.pdf",
+   "page": 5,
+   "bbox": [
+    266.09576416015625,
+    340.79449462890625,
+    271.1885172526042,
+    347.9824625651042
+   ],
+   "unit": "pt",
+   "ocr_score": 0.5297015309333801,
+   "ocr_candidate": "金"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "file": "BW2098POE_scan.pdf",
+   "page": 5,
+   "local_check": {
+    "text": "",
+    "score": 0.0
+   },
+   "bbox": [
+    340.36492919921875,
+    337.41192626953125,
+    346.3064371744792,
+    372.928955078125
+   ],
+   "unit": "pt",
+   "ocr_score": 0.9555369714895884,
+   "ocr_candidate": "000000"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "page": 5,
+   "bbox": [
+    0.0,
+    0.0,
+    842.0,
+    595.3333333333334
+   ],
+   "candidate_grid": [
+    [
+     "TransmissionLineStructureTable",
+     "ALLOTHERDIFFERENTIALPAIRSARE100OHM+/-10% MIPI,ETHERNETDIFFERENTIALPAIRS GND GND 8 GND 品 金 000000 GND GND",
+     ""
+    ],
+    [
+     "Target Impedance Cal",
+     "Target Impedance Calculated Impedance|Trace layer LowerTraceWidthUpperTraceWidth Gap",
+     "Referencelayers"
+    ],
+    [
+     "100 99.96",
+     "Top Layer 5.1mil(0.130mm) 5.1mil(0.130mm) 4.0mil(0.102mm)|Layer2",
+     "er2個"
+    ],
+    [
+     "100 99.96",
+     "Bottom Layer 5.1mil(0.130mm) 5.1mil(0.130mm) 4.0mil(0.102mm)|Layer3",
+     "er3"
+    ],
+    [
+     "",
+     "Title: BW2098POE Revision: R4M1 Number: D2098000 E3 Date:22/05/2024 Sheet:5of5 Drawnby:BrianWeinstein",
+     "LUXonjs PROPRIETARYANDCONFIDENTIAL THEINFORMATION CONTAINEDINTHISDRAWINGISTHESOLEPROPERTY OFLUXONISHOLDINGCORPORATION.ANYREPRODUCTIONINPARTOR ASAWHOLEWITHOUTTHEWRITTENPERMISSIONISPROHIBITED."
+    ]
+   ]
+  },
+  "reason": "整页外框与表格相连，保留候选网格供查漏"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "page": 1,
+   "bbox": [
+    488.054443359375,
+    84.56439208984375,
+    491.8739827473958,
+    88.36979166666667
+   ],
+   "candidate": "+",
+   "kind": "text"
+  },
+  "reason": "低对比孔阵列或彩色图形中的孤立符号"
+ },
+ {
+  "file": "BW2098POE_scan.pdf",
+  "location": {
+   "page": 5,
+   "bbox": [
+    342.9112955729167,
+    161.51798502604166,
+    349.2772216796875,
+    169.97442626953125
+   ],
+   "candidate": "8",
+   "kind": "text"
+  },
+  "reason": "低对比孔阵列或彩色图形中的孤立符号"
+ },
+ {
+  "file": "DM3370_scan.pdf",
+  "location": {
+   "page": 1,
+   "bbox": [
+    0,
+    0,
+    842.0,
+    595.3333333333334
+   ]
+  },
+  "reason": "verify image coverage and table structure"
+ },
+ {
+  "file": "DM3370_scan.pdf",
+  "location": {
+   "row": 2,
+   "col": 1,
+   "bbox": [
+    58.0,
+    346.6666666666667,
+    95.0,
+    359.3333333333333
+   ],
+   "page": 2
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "DM3370_scan.pdf",
+  "location": {
+   "row": 4,
+   "col": 1,
+   "bbox": [
+    58.0,
+    384.3333333333333,
+    95.0,
+    398.0
+   ],
+   "original": "A",
+   "candidate": "△",
+   "page": 2
+  },
+  "reason": "verify isolated graphic mark"
+ },
+ {
+  "file": "DM3370_scan.pdf",
+  "location": {
+   "row": 6,
+   "col": 1,
+   "bbox": [
+    58.0,
+    423.0,
+    95.0,
+    435.6666666666667
+   ],
+   "page": 2
+  },
+  "reason": "ink in unrecognized cell"
+ },
+ {
+  "file": "DM3370_scan.pdf",
+  "location": {
+   "row": 8,
+   "col": 1,
+   "bbox": [
+    58.0,
+    460.6666666666667,
+    95.0,
+    473.3333333333333
+   ],
+   "original": "",
+   "candidate": "o",
+   "page": 2
+  },
+  "reason": "verify isolated graphic mark"
+ },
+ {
+  "file": "DM3370_scan.pdf",
+  "location": {
+   "row": 9,
+   "col": 1,
+   "bbox": [
+    58.0,
+    473.3333333333333,
+    95.0,
+    486.0
+   ],
+   "original": "",
+   "candidate": "◇",
+   "page": 2
+  },
+  "reason": "verify isolated graphic mark"
+ },
+ {
+  "file": "DM3370_scan.pdf",
+  "location": {
+   "row": 10,
+   "col": 1,
+   "bbox": [
+    58.0,
+    486.0,
+    95.0,
+    499.3333333333333
+   ],
+   "original": "D",
+   "candidate": "o",
+   "page": 2
+  },
+  "reason": "verify isolated graphic mark"
+ },
+ {
+  "file": "DM3370_scan.pdf",
+  "location": {
+   "row": 11,
+   "col": 1,
+   "bbox": [
+    58.0,
+    499.3333333333333,
+    95.0,
+    512.0
+   ],
+   "original": "",
+   "candidate": "x",
+   "page": 2
+  },
+  "reason": "verify isolated graphic mark"
+ },
+ {
+  "file": "DM3370_scan.pdf",
+  "location": {
+   "page": 2,
+   "bbox": [
+    0,
+    0,
+    842.0,
+    595.3333333333334
+   ]
+  },
+  "reason": "verify image coverage and table structure"
+ },
+ {
+  "file": "DM3370_scan.pdf",
+  "location": {
+   "row": 2,
+   "col": 4,
+   "bbox": [
+    244.33333333333334,
+    482.6666666666667,
+    320.3333333333333,
+    496.3333333333333
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "DM3370_scan.pdf",
+  "location": {
+   "row": 2,
+   "col": 6,
+   "bbox": [
+    396.3333333333333,
+    482.6666666666667,
+    472.6666666666667,
+    496.3333333333333
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "DM3370_scan.pdf",
+  "location": {
+   "row": 5,
+   "col": 3,
+   "bbox": [
+    153.0,
+    524.3333333333334,
+    244.33333333333334,
+    538.3333333333334
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "DM3370_scan.pdf",
+  "location": {
+   "row": 5,
+   "col": 5,
+   "bbox": [
+    320.3333333333333,
+    524.3333333333334,
+    396.3333333333333,
+    538.3333333333334
+   ],
+   "page": 3
+  },
+  "reason": "check second-pass cell"
+ },
+ {
+  "file": "DM3370_scan.pdf",
+  "location": {
+   "page": 3,
+   "bbox": [
+    0,
+    0,
+    842.0,
+    595.3333333333334
+   ]
+  },
+  "reason": "verify image coverage and table structure"
+ },
+ {
+  "file": "DM3370_scan.pdf",
+  "location": {
+   "file": "DM3370_scan.pdf",
+   "page": 3,
+   "bbox": [
+    290.2862955729167,
+    334.0293375651042,
+    298.77419026692706,
+    370.3920491536458
+   ],
+   "unit": "pt",
+   "ocr_score": 0.5889678120613098,
+   "ocr_candidate": "Sssss"
+  },
+  "reason": "图形区域短字符，保留原图位置与候选，未确认是文字"
+ }
+]

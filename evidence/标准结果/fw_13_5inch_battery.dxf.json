@@ -1,0 +1,3236 @@
+{
+ "file": "fw_13_5inch_battery.dxf",
+ "items": [
+  {
+   "id": "fw_13_5inch_battery.dxf#1",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     53.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6C1",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#2",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     20.9215246637,
+     59.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6C2",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "7",
+   "content": "7",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#3",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     20.9215246637,
+     112.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6C3",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "6",
+   "content": "6",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#4",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     20.9215246637,
+     165.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6C4",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "5",
+   "content": "5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#5",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     161.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6C5",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#6",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     107.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6C6",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#7",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     215.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6C7",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#8",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     20.9215246637,
+     377.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6C8",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#9",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     20.9215246637,
+     218.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6C9",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#10",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     20.9215246637,
+     271.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6CA",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#11",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     20.9215246637,
+     324.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6CB",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#12",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     53.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6CC",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#13",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     161.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6CD",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#14",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     107.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6CE",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#15",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     215.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6CF",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#16",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     269.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6D0",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#17",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     323.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6D1",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "F",
+   "content": "F",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#18",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     377.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6D2",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "G",
+   "content": "G",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#19",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     431.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6D3",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "H",
+   "content": "H",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#20",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     485.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6D4",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "I",
+   "content": "I",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#21",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     269.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6D5",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#22",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     323.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6D6",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "F",
+   "content": "F",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#23",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     377.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6D7",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "G",
+   "content": "G",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#24",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     431.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6D8",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "H",
+   "content": "H",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#25",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     485.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6D9",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "I",
+   "content": "I",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#26",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     539.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6DA",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "J",
+   "content": "J",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#27",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     566.9215246637,
+     59.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6DB",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "7",
+   "content": "7",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#28",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     566.9215246637,
+     112.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6DC",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "6",
+   "content": "6",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#29",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     566.9215246637,
+     165.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6DD",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "5",
+   "content": "5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#30",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     566.9215246637,
+     377.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6DE",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#31",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     566.9215246637,
+     218.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6DF",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#32",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     566.9215246637,
+     271.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6E0",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#33",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     566.9215246637,
+     324.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6E1",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#34",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     539.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6E2",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "J",
+   "content": "J",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#35",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     165.4701609147,
+     215.4277162333,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6E9",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "X1",
+   "content": "X1",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#36",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     165.4701609147,
+     368.0828043807,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6EB",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "X1",
+   "content": "X1",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#37",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     327.5984591748,
+     341.5842210848,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6ED",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "Y1",
+   "content": "Y1",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#38",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     32.5043468265,
+     341.5842210848,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6EF",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "Y1",
+   "content": "Y1",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#39",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     167.951658971,
+     361.2237235429,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "38",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "240 MAX.",
+   "content": "240 MAX.",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#40",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     81.9146478183,
+     345.9315065053,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "39",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "46.15",
+   "content": "46.15",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#41",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     115.106285519,
+     351.3839075867,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "40",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "125",
+   "content": "125",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#42",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     122.9927324055,
+     351.3839075867,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "41",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.15",
+   "content": "±0.15",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#43",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     51.2131218988,
+     331.431936633,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "42",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "⌀5",
+   "content": "⌀5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#44",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     52.5155098193,
+     314.7905114573,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "43",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "⌀1.8",
+   "content": "⌀1.8",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#45",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     37.2856431634,
+     334.7093984661,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "44",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "8",
+   "content": "8",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#46",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     74.8247670824,
+     238.01192533,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "45",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "26.5",
+   "content": "26.5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#47",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     94.5495089623,
+     238.01192533,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "46",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "15",
+   "content": "15",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#48",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     125.0495089623,
+     233.6931808939,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "47",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "76",
+   "content": "76",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#49",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     150.0495089623,
+     229.1709983865,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "48",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "126",
+   "content": "126",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#50",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     155.7908182997,
+     238.01192533,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "49",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "15",
+   "content": "15",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#51",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     204.9973852656,
+     238.01192533,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "50",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "15",
+   "content": "15",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#52",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     266.529578054,
+     238.01192533,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "51",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "15",
+   "content": "15",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#53",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     178.4734932593,
+     220.5593683112,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "52",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "187",
+   "content": "187",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#54",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     186.3599401458,
+     220.5593683112,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "53",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.15",
+   "content": "±0.15",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#55",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     287.7754703563,
+     234.5813680893,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "54",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "8XR1",
+   "content": "8XR1",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#56",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     284.9182140759,
+     242.2224058955,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "55",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "8XR1.5",
+   "content": "8XR1.5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#57",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     188.6409304974,
+     338.7326716601,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "56",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "⌀6.6",
+   "content": "⌀6.6",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#58",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     181.0916034523,
+     339.9197134582,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "57",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "⌀5",
+   "content": "⌀5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#59",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     196.1337776353,
+     337.8978154481,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "58",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "⌀1.8",
+   "content": "⌀1.8",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#60",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     230.3797065809,
+     339.3615808265,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "59",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "3.3",
+   "content": "3.3",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#61",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     289.6701959534,
+     342.4172896716,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "60",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#62",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     288.9664653058,
+     350.1585275317,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "61",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "6",
+   "content": "6",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#63",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     303.5456851191,
+     331.1830673509,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "62",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "8",
+   "content": "8",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#64",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     307.3694292865,
+     286.5120253155,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "63",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "75",
+   "content": "75",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#65",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     312.5203713807,
+     283.4675653216,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "64",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "77",
+   "content": "77",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#66",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     320.4403905194,
+     275.5243418784,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "65",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "2X",
+   "content": "2X",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#67",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     320.4403905194,
+     279.5243418784,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "66",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "79",
+   "content": "79",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#68",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     320.4403905194,
+     285.4107887648,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "67",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.15",
+   "content": "±0.15",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#69",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     323.4772448821,
+     286.4675653216,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "68",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "83 MAX",
+   "content": "83 MAX",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#70",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     335.6661467774,
+     351.5066662077,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "69",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "1.7",
+   "content": "1.7",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#71",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     339.3123527881,
+     358.0628975224,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "70",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "3.8",
+   "content": "3.8",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#72",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     347.1987996745,
+     358.0628975224,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "71",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#73",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     337.7234986201,
+     347.5028621164,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "72",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "0.9",
+   "content": "0.9",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#74",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     361.4442024092,
+     229.0120646822,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "73",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "37.5°",
+   "content": "37.5°",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#75",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     372.3605020182,
+     235.6361758411,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "74",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "4.95",
+   "content": "4.95",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#76",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     373.7917378096,
+     292.7294598621,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "75",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "6.25 MAX\n(AFTER 1K CYCLE)",
+   "content": "6.25 MAX\n(AFTER 1K CYCLE)",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#77",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     304.6799849298,
+     205.794395372,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "76",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "1.2",
+   "content": "1.2",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#78",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     304.6799849298,
+     213.6808422584,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "77",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#79",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     309.3697087396,
+     204.4669623546,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "78",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "3.8",
+   "content": "3.8",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#80",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     309.3697087396,
+     212.353409241,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "79",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#81",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     56.5794689378,
+     204.2771467346,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "80",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "1.2",
+   "content": "1.2",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#82",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     56.5794689378,
+     212.163593621,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "81",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#83",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     51.170174571,
+     205.4592438714,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "82",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "3.8",
+   "content": "3.8",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#84",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     51.170174571,
+     213.3456907578,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "83",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#85",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     119.0035085513,
+     381.1827289382,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "84",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "1 MIN",
+   "content": "1 MIN",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#86",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     42.3055388288,
+     184.1839222667,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "85",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "4X",
+   "content": "4X",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#87",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     42.3055388288,
+     188.1839222667,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "86",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "4.95",
+   "content": "4.95",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#88",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     42.3055388288,
+     198.0703691531,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "87",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#89",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     46.9728580652,
+     184.8904855965,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "88",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "4X",
+   "content": "4X",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#90",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     46.9728580652,
+     188.8904855965,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "89",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "1.2",
+   "content": "1.2",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#91",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     46.9728580652,
+     196.7769324829,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "90",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#92",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     312.1347755375,
+     185.3783685965,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "91",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "6.25 MAX",
+   "content": "6.25 MAX",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#93",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     172.606285519,
+     156.2384712805,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "92",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "234",
+   "content": "234",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#94",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     180.4927324055,
+     156.2384712805,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "93",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.25",
+   "content": "±0.25",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#95",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     160.7834125139,
+     77.6556225334,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "94",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "11.3",
+   "content": "11.3",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#96",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     199.7533179767,
+     78.8834585539,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "95",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "11.3",
+   "content": "11.3",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#97",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     199.532828252,
+     47.2025969329,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "96",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "5.6",
+   "content": "5.6",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#98",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     116.606285519,
+     36.6177680522,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "97",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "122",
+   "content": "122",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#99",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     124.4927324055,
+     36.6177680522,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "98",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.15",
+   "content": "±0.15",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#100",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     136.482880659,
+     56.758282898,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "99",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "7MAX",
+   "content": "7MAX",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#101",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     98.2995089623,
+     42.3444078902,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "100",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "47",
+   "content": "47",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#102",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     102.2995089623,
+     43.8444078902,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "101",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "+1.5",
+   "content": "+1.5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#103",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     102.2995089623,
+     41.8444078902,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "102",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": " 0",
+   "content": " 0",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#104",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     105.6644434657,
+     57.1582922986,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "103",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "⌀7MAX",
+   "content": "⌀7MAX",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#105",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     97.0717319988,
+     94.6083159021,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "104",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "(65.65)",
+   "content": "(65.65)",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#106",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     45.9513130873,
+     81.5910863958,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "105",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "12",
+   "content": "12",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#107",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     52.1710182703,
+     79.927742721,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "106",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "10.04",
+   "content": "10.04",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#108",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     56.0988146161,
+     61.0680240676,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "107",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "5.04",
+   "content": "5.04",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#109",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     53.2573527273,
+     56.1068423633,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "108",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "7",
+   "content": "7",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#110",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     41.1584291913,
+     54.2757143843,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "109",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "7MAX",
+   "content": "7MAX",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#111",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     345.4717736675,
+     144.3229568817,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "110",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "4.6",
+   "content": "4.6",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#112",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     351.4717736675,
+     145.8229568817,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "111",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": " 0",
+   "content": " 0",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#113",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     351.4717736675,
+     143.8229568817,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "112",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "-0.2",
+   "content": "-0.2",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#114",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     328.2027598698,
+     129.6570501106,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "113",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "1.66~1.7",
+   "content": "1.66~1.7",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#115",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     361.4838614453,
+     102.5721138872,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "114",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#116",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     363.4838614453,
+     104.0721138872,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "115",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": " 0",
+   "content": " 0",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#117",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     363.4838614453,
+     102.0721138872,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "116",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "-0.12",
+   "content": "-0.12",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#118",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     375.280107966,
+     115.7512732091,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "117",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "4.2",
+   "content": "4.2",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#119",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     373.780107966,
+     121.7512732091,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "118",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": " 0",
+   "content": " 0",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#120",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     375.780107966,
+     121.7512732091,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "119",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "-0.2",
+   "content": "-0.2",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#121",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     375.280107966,
+     137.2936039134,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "120",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "0.8",
+   "content": "0.8",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#122",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     373.780107966,
+     143.2936039134,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "121",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": " 0",
+   "content": " 0",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#123",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     375.780107966,
+     143.2936039134,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "122",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "-0.1",
+   "content": "-0.1",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#124",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     328.5279339478,
+     102.2749597968,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "123",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "1.6(Tapping Area)",
+   "content": "1.6(Tapping Area)",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#125",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     428.5097284919,
+     116.2901846453,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "124",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "⌀4",
+   "content": "⌀4",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#126",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     431.973906327,
+     114.5283840528,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "125",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.2",
+   "content": "±0.2",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#127",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     416.6532355906,
+     144.2703948367,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "126",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "1.29~1.34",
+   "content": "1.29~1.34",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#128",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     447.4669791279,
+     141.6730529954,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "127",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "0.4",
+   "content": "0.4",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#129",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     455.3534260144,
+     141.6730529954,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "128",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.03",
+   "content": "±0.03",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#130",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     284.3418831476,
+     334.0097069292,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "129",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "⌀1.8",
+   "content": "⌀1.8",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#131",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     312.3472768657,
+     336.0454117302,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "130",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "⌀5",
+   "content": "⌀5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#132",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BC5",
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     450.9215246637,
+     397.3094170404,
+     0.0
+    ]
+   },
+   "type": "table",
+   "quote": "REV\tDESCRIPTION OF CHANGE\tREV BY\tDATE\n\t\t\t",
+   "content": [
+    [
+     "REV",
+     "DESCRIPTION OF CHANGE",
+     "REV BY",
+     "DATE"
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#133",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BC6",
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     456.9215246637,
+     97.3094170404,
+     0.0
+    ]
+   },
+   "type": "table",
+   "quote": "\t\t\t\t\t\t\t\t\nPART NUMBER\t\t\tDESCRIPTION\t\t\tSPECIFICATION\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\tDESIGNED BY\t\t\tDRAWN BY\t\t\n\t\t\t\t\t\t\t\t\n\t\t\tCHECKED BY\t\t\tAPPROVED BY\t\t\nMODEL\t\t\t\t\t\t\t\t\nTHIRD ANGLE PROJECTION\t\t\tISSUED DATE\t\t\t\tSCALE\tUNIT\n\t\t\tFeb-01-23\t\t\t\t1.000\tmm\n\t\t\tDRAWING FILE NAME\t\t\t\t\t\n\t\t\tFW 13.5 BATTERY\t\t\t\t\t\n\t\t\tSIZE\tSHEET\t\t\tREVISION\tVERSION\n\t\t\tA2\t1\tOF\t1\t0\t0",
+   "content": [
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "PART NUMBER",
+     "",
+     "",
+     "DESCRIPTION",
+     "",
+     "",
+     "SPECIFICATION",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "DESIGNED BY",
+     "",
+     "",
+     "DRAWN BY",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "CHECKED BY",
+     "",
+     "",
+     "APPROVED BY",
+     "",
+     ""
+    ],
+    [
+     "MODEL",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "THIRD ANGLE PROJECTION",
+     "",
+     "",
+     "ISSUED DATE",
+     "",
+     "",
+     "",
+     "SCALE",
+     "UNIT"
+    ],
+    [
+     "",
+     "",
+     "",
+     "Feb-01-23",
+     "",
+     "",
+     "",
+     "1.000",
+     "mm"
+    ],
+    [
+     "",
+     "",
+     "",
+     "DRAWING FILE NAME",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "FW 13.5 BATTERY",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "SIZE",
+     "SHEET",
+     "",
+     "",
+     "REVISION",
+     "VERSION"
+    ],
+    [
+     "",
+     "",
+     "",
+     "A2",
+     "1",
+     "OF",
+     "1",
+     "0",
+     "0"
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#134",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BDE",
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     422.9215247051,
+     71.8094170404,
+     0.0
+    ]
+   },
+   "type": "table",
+   "quote": "UNLESS SPECIFIED\nTOLERANCE ARE:\t\t\n\t\t\n300 ABOVE :\t\t±0.20\n300   X   150 :\t\t±0.15\n150    X    50 :\t\t±0.10\n50    X    20 :\t\t±0.075\n20mm BELOW :\t\t±0.05\nANGLES :\t\t±1°\nFLATNESS :\t\t⏥0.20\nCONCENTRICITY :\t\t±0.05",
+   "content": [
+    [
+     "UNLESS SPECIFIED\nTOLERANCE ARE:",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "300 ABOVE :",
+     "",
+     "±0.20"
+    ],
+    [
+     "300   X   150 :",
+     "",
+     "±0.15"
+    ],
+    [
+     "150    X    50 :",
+     "",
+     "±0.10"
+    ],
+    [
+     "50    X    20 :",
+     "",
+     "±0.075"
+    ],
+    [
+     "20mm BELOW :",
+     "",
+     "±0.05"
+    ],
+    [
+     "ANGLES :",
+     "",
+     "±1°"
+    ],
+    [
+     "FLATNESS :",
+     "",
+     "⏥0.20"
+    ],
+    [
+     "CONCENTRICITY :",
+     "",
+     "±0.05"
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#135",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BDF",
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     484.1969556849,
+     344.781640147,
+     0.0
+    ]
+   },
+   "type": "table",
+   "quote": "No.\tSignal\tColor\tWirw D#\n1\tBATT+\tRED\tAWG 24\n2\tBATT+\tRED\tAWG 24\n3\tBATT+\tRED\tAWG 24\n4\tCLK_SMB\tGREEN\tAWG 28\n5\tDAT_SMB\tBLUE\tAWG 28\n6\tBATT_PRS\tWHITE\tAWG 28\n7\tSYS_PRES\tYELLOW\tAWG 28\n8\tGND\tBLACK\tAWG 24\n9\tGND\tBLACK\tAWG 24\n10\tGND\tBLACK\tAWG 24",
+   "content": [
+    [
+     "No.",
+     "Signal",
+     "Color",
+     "Wirw D#"
+    ],
+    [
+     "1",
+     "BATT+",
+     "RED",
+     "AWG 24"
+    ],
+    [
+     "2",
+     "BATT+",
+     "RED",
+     "AWG 24"
+    ],
+    [
+     "3",
+     "BATT+",
+     "RED",
+     "AWG 24"
+    ],
+    [
+     "4",
+     "CLK_SMB",
+     "GREEN",
+     "AWG 28"
+    ],
+    [
+     "5",
+     "DAT_SMB",
+     "BLUE",
+     "AWG 28"
+    ],
+    [
+     "6",
+     "BATT_PRS",
+     "WHITE",
+     "AWG 28"
+    ],
+    [
+     "7",
+     "SYS_PRES",
+     "YELLOW",
+     "AWG 28"
+    ],
+    [
+     "8",
+     "GND",
+     "BLACK",
+     "AWG 24"
+    ],
+    [
+     "9",
+     "GND",
+     "BLACK",
+     "AWG 24"
+    ],
+    [
+     "10",
+     "GND",
+     "BLACK",
+     "AWG 24"
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#136",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     221.8185705708,
+     168.1031492657,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BE0",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "Deformation Max",
+   "content": "Deformation Max",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#137",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     171.5907608723,
+     174.536329597,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BE2",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "Max 0.5 mm",
+   "content": "Max 0.5 mm",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#138",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     130.6785939992,
+     160.794191444,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BE4",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "Max 0.5 mm",
+   "content": "Max 0.5 mm",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#139",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     506.867962363,
+     350.4797490522,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BE5",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "PIN ASSIGNMENT",
+   "content": "PIN ASSIGNMENT",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#140",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     63.2212575878,
+     338.5840271879,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BE7",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "Pull Tape",
+   "content": "Pull Tape",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#141",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     353.8829708914,
+     224.6868521896,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BE8",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "Section X1-X1",
+   "content": "Section X1-X1",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#142",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     196.9159434622,
+     193.7945524892,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BE9",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "Section Y1-Y1",
+   "content": "Section Y1-Y1",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#143",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     44.1336494126,
+     74.475662303,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BEB",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "PIN1",
+   "content": "PIN1",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#144",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     59.7276266376,
+     41.1544710769,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BED",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "ACES P/N:\n50459-010H0M0-001",
+   "content": "ACES P/N:\n50459-010H0M0-001",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#145",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     98.213322498,
+     81.1051509802,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BEF",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "T=3.0MAX",
+   "content": "T=3.0MAX",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#146",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     67.481148059,
+     49.2783974503,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BF1",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "Detail細節 A",
+   "content": "Detail細節 A",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#147",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     134.2220846849,
+     45.2966827638,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BF3",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "WIRE-UL10064",
+   "content": "WIRE-UL10064",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#148",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     477.8586750684,
+     257.5805540331,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "147",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "SCREW",
+   "content": "SCREW",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#149",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     441.0268481187,
+     182.2922873866,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "148",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "E-RING",
+   "content": "E-RING",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#150",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     364.0941570036,
+     77.2969474825,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BFC",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "Scale 5.000",
+   "content": "Scale 5.000",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#151",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     362.8583369271,
+     182.6736035003,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BFE",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "TORX T5\nM2X4.2\nOD4.6 T=0.8",
+   "content": "TORX T5\nM2X4.2\nOD4.6 T=0.8",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#152",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     422.5250204505,
+     91.3780258815,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BFF",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "Scale 5.000",
+   "content": "Scale 5.000",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#153",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     416.1735047737,
+     104.5127834542,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "C6B",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "⌀1.67~1.7",
+   "content": "⌀1.67~1.7",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#154",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     447.9638531789,
+     290.1032342112,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "C6C",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "細節Detail A\nScale 3.000",
+   "content": "細節Detail A\nScale 3.000",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5inch_battery.dxf#155",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     390.6227926228,
+     324.7343188642,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "C6E",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "PIN1",
+   "content": "PIN1",
+   "status": "confirmed"
+  }
+ ]
+}

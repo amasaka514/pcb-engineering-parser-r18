@@ -1,0 +1,5640 @@
+{
+ "files": [
+  {
+   "file": "fw_13_5inch_battery.dxf",
+   "sha256": "932cd386dd7fa8ac9a1a0a60cf238a4fd31db936d6f4d0cf9dc3b810bce41fa8",
+   "count": 155
+  }
+ ],
+ "items": [
+  {
+   "quote": "A",
+   "content": "A",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     53.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6C1",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#1",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "7",
+   "content": "7",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     20.9215246637,
+     59.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6C2",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#2",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "6",
+   "content": "6",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     20.9215246637,
+     112.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6C3",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#3",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "5",
+   "content": "5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     20.9215246637,
+     165.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6C4",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#4",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "C",
+   "content": "C",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     161.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6C5",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#5",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "B",
+   "content": "B",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     107.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6C6",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#6",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "D",
+   "content": "D",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     215.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6C7",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#7",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "1",
+   "content": "1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     20.9215246637,
+     377.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6C8",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#8",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "4",
+   "content": "4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     20.9215246637,
+     218.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6C9",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#9",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "3",
+   "content": "3",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     20.9215246637,
+     271.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6CA",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#10",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "2",
+   "content": "2",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     20.9215246637,
+     324.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6CB",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#11",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "A",
+   "content": "A",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     53.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6CC",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#12",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "C",
+   "content": "C",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     161.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6CD",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#13",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "B",
+   "content": "B",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     107.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6CE",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#14",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "D",
+   "content": "D",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     215.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6CF",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#15",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "E",
+   "content": "E",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     269.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6D0",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#16",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "F",
+   "content": "F",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     323.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6D1",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#17",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "G",
+   "content": "G",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     377.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6D2",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#18",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "H",
+   "content": "H",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     431.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6D3",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#19",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "I",
+   "content": "I",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     485.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6D4",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#20",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "E",
+   "content": "E",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     269.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6D5",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#21",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "F",
+   "content": "F",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     323.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6D6",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#22",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "G",
+   "content": "G",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     377.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6D7",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#23",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "H",
+   "content": "H",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     431.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6D8",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#24",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "I",
+   "content": "I",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     485.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6D9",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#25",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "J",
+   "content": "J",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     539.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6DA",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#26",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "7",
+   "content": "7",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     566.9215246637,
+     59.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6DB",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#27",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "6",
+   "content": "6",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     566.9215246637,
+     112.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6DC",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#28",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "5",
+   "content": "5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     566.9215246637,
+     165.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6DD",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#29",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "1",
+   "content": "1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     566.9215246637,
+     377.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6DE",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#30",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "4",
+   "content": "4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     566.9215246637,
+     218.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6DF",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#31",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "3",
+   "content": "3",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     566.9215246637,
+     271.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6E0",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#32",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "2",
+   "content": "2",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     566.9215246637,
+     324.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6E1",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#33",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "J",
+   "content": "J",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     539.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6E2",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#34",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "X1",
+   "content": "X1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     165.4701609147,
+     215.4277162333,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6E9",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#35",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "X1",
+   "content": "X1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     165.4701609147,
+     368.0828043807,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6EB",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#36",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "Y1",
+   "content": "Y1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     327.5984591748,
+     341.5842210848,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6ED",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#37",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "Y1",
+   "content": "Y1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     32.5043468265,
+     341.5842210848,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "6EF",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#38",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "240 MAX.",
+   "content": "240 MAX.",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     167.951658971,
+     361.2237235429,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "38",
+    "blocks": [
+     "DIM:6F1"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "6F1",
+    "dimension_template": "<> MAX.",
+    "dimension_type": 0,
+    "geometry_length": 240.00000000000003,
+    "dimension_measurement": 240.00000000000003,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#39",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "6F1",
+    "dimension_type": 0,
+    "dimension_template": "<> MAX.",
+    "dimension_measurement": 240.00000000000003
+   }
+  },
+  {
+   "quote": "46.15",
+   "content": "46.15",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     81.9146478183,
+     345.9315065053,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "39",
+    "blocks": [
+     "DIM:6F2"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "6F2",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 46.15015231273705,
+    "dimension_measurement": 46.15015231273705,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#40",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "6F2",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 46.15015231273705
+   }
+  },
+  {
+   "quote": "125",
+   "content": "125",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     115.106285519,
+     351.3839075867,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "40",
+    "blocks": [
+     "DIM:6FF"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "6FF",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 125.0,
+    "dimension_measurement": 125.0,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.15",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#41",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "6FF",
+    "dimension_type": 0,
+    "tolerance": "±0.15",
+    "dimension_template": "",
+    "dimension_measurement": 125.0
+   }
+  },
+  {
+   "quote": "±0.15",
+   "content": "±0.15",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     122.9927324055,
+     351.3839075867,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "41",
+    "blocks": [
+     "DIM:6FF"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "6FF",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "display_fragment": "0.15",
+    "dimension_part": "tolerance",
+    "nominal": "125",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "fw_13_5inch_battery.dxf#42",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "6FF",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "125",
+    "dimension_template": ""
+   }
+  },
+  {
+   "quote": "⌀5",
+   "content": "⌀5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     51.2131218988,
+     331.431936633,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "42",
+    "blocks": [
+     "DIM:76A"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "76A",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": " 5",
+    "dimension_measurement": 4.999999999988573,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#43",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "76A",
+    "dimension_type": 3,
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 4.999999999988573
+   }
+  },
+  {
+   "quote": "⌀1.8",
+   "content": "⌀1.8",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     52.5155098193,
+     314.7905114573,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "43",
+    "blocks": [
+     "DIM:7D5"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "7D5",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": " 1.8",
+    "dimension_measurement": 1.7999999999968417,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#44",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "7D5",
+    "dimension_type": 3,
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 1.7999999999968417
+   }
+  },
+  {
+   "quote": "8",
+   "content": "8",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     37.2856431634,
+     334.7093984661,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "44",
+    "blocks": [
+     "DIM:7D6"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "7D6",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 8.0,
+    "dimension_measurement": 8.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#45",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "7D6",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 8.0
+   }
+  },
+  {
+   "quote": "26.5",
+   "content": "26.5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     74.8247670824,
+     238.01192533,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "45",
+    "blocks": [
+     "DIM:7D7"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "7D7",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 26.499999999999993,
+    "dimension_measurement": 26.499999999999993,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#46",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "7D7",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 26.499999999999993
+   }
+  },
+  {
+   "quote": "15",
+   "content": "15",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     94.5495089623,
+     238.01192533,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "46",
+    "blocks": [
+     "DIM:7D8"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "7D8",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 15.0,
+    "dimension_measurement": 15.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#47",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "7D8",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 15.0
+   }
+  },
+  {
+   "quote": "76",
+   "content": "76",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     125.0495089623,
+     233.6931808939,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "47",
+    "blocks": [
+     "DIM:7D9"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "7D9",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 76.0,
+    "dimension_measurement": 76.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#48",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "7D9",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 76.0
+   }
+  },
+  {
+   "quote": "126",
+   "content": "126",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     150.0495089623,
+     229.1709983865,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "48",
+    "blocks": [
+     "DIM:7DA"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "7DA",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 126.0,
+    "dimension_measurement": 126.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#49",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "7DA",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 126.0
+   }
+  },
+  {
+   "quote": "15",
+   "content": "15",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     155.7908182997,
+     238.01192533,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "49",
+    "blocks": [
+     "DIM:7DB"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "7DB",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 15.0,
+    "dimension_measurement": 15.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#50",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "7DB",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 15.0
+   }
+  },
+  {
+   "quote": "15",
+   "content": "15",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     204.9973852656,
+     238.01192533,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "50",
+    "blocks": [
+     "DIM:7DC"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "7DC",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 15.0,
+    "dimension_measurement": 15.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#51",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "7DC",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 15.0
+   }
+  },
+  {
+   "quote": "15",
+   "content": "15",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     266.529578054,
+     238.01192533,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "51",
+    "blocks": [
+     "DIM:7DD"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "7DD",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 15.0,
+    "dimension_measurement": 15.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#52",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "7DD",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 15.0
+   }
+  },
+  {
+   "quote": "187",
+   "content": "187",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     178.4734932593,
+     220.5593683112,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "52",
+    "blocks": [
+     "DIM:7EA"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "7EA",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 187.00000000000003,
+    "dimension_measurement": 187.00000000000003,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.15",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#53",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "7EA",
+    "dimension_type": 0,
+    "tolerance": "±0.15",
+    "dimension_template": "",
+    "dimension_measurement": 187.00000000000003
+   }
+  },
+  {
+   "quote": "±0.15",
+   "content": "±0.15",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     186.3599401458,
+     220.5593683112,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "53",
+    "blocks": [
+     "DIM:7EA"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "7EA",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "display_fragment": "0.15",
+    "dimension_part": "tolerance",
+    "nominal": "187",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "fw_13_5inch_battery.dxf#54",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "7EA",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "187",
+    "dimension_template": ""
+   }
+  },
+  {
+   "quote": "8XR1",
+   "content": "8XR1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     287.7754703563,
+     234.5813680893,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "54",
+    "blocks": [
+     "DIM:7EB"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "7EB",
+    "dimension_template": "8XR<>",
+    "dimension_type": 4,
+    "dimension_measurement": 0.999999999999221,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#55",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "7EB",
+    "dimension_type": 4,
+    "dimension_template": "8XR<>",
+    "dimension_measurement": 0.999999999999221
+   }
+  },
+  {
+   "quote": "8XR1.5",
+   "content": "8XR1.5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     284.9182140759,
+     242.2224058955,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "55",
+    "blocks": [
+     "DIM:7EC"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "7EC",
+    "dimension_template": "8XR<>",
+    "dimension_type": 4,
+    "dimension_measurement": 1.5000000000518783,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#56",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "7EC",
+    "dimension_type": 4,
+    "dimension_template": "8XR<>",
+    "dimension_measurement": 1.5000000000518783
+   }
+  },
+  {
+   "quote": "⌀6.6",
+   "content": "⌀6.6",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     188.6409304974,
+     338.7326716601,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "56",
+    "blocks": [
+     "DIM:857"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "857",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": " 6.6",
+    "dimension_measurement": 6.5999998635999875,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#57",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "857",
+    "dimension_type": 3,
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 6.5999998635999875
+   }
+  },
+  {
+   "quote": "⌀5",
+   "content": "⌀5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     181.0916034523,
+     339.9197134582,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "57",
+    "blocks": [
+     "DIM:8C2"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "8C2",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": " 5",
+    "dimension_measurement": 5.000000000049403,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#58",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8C2",
+    "dimension_type": 3,
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 5.000000000049403
+   }
+  },
+  {
+   "quote": "⌀1.8",
+   "content": "⌀1.8",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     196.1337776353,
+     337.8978154481,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "58",
+    "blocks": [
+     "DIM:92D"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "92D",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": " 1.8",
+    "dimension_measurement": 1.7999999999123346,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#59",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "92D",
+    "dimension_type": 3,
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 1.7999999999123346
+   }
+  },
+  {
+   "quote": "3.3",
+   "content": "3.3",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     230.3797065809,
+     339.3615808265,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "59",
+    "blocks": [
+     "DIM:92E"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "92E",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 3.3000000000000114,
+    "dimension_measurement": 3.3000000000000114,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#60",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "92E",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 3.3000000000000114
+   }
+  },
+  {
+   "quote": "3",
+   "content": "3",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     289.6701959534,
+     342.4172896716,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "60",
+    "blocks": [
+     "DIM:92F"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "92F",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 3.0,
+    "dimension_measurement": 3.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#61",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "92F",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 3.0
+   }
+  },
+  {
+   "quote": "6",
+   "content": "6",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     288.9664653058,
+     350.1585275317,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "61",
+    "blocks": [
+     "DIM:930"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "930",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 6.0,
+    "dimension_measurement": 6.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#62",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "930",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 6.0
+   }
+  },
+  {
+   "quote": "8",
+   "content": "8",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     303.5456851191,
+     331.1830673509,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "62",
+    "blocks": [
+     "DIM:931"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "931",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 8.0,
+    "dimension_measurement": 8.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#63",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "931",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 8.0
+   }
+  },
+  {
+   "quote": "75",
+   "content": "75",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     307.3694292865,
+     286.5120253155,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "63",
+    "blocks": [
+     "DIM:932"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "932",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 74.99999999999994,
+    "dimension_measurement": 74.99999999999994,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#64",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "932",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 74.99999999999994
+   }
+  },
+  {
+   "quote": "77",
+   "content": "77",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     312.5203713807,
+     283.4675653216,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "64",
+    "blocks": [
+     "DIM:933"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "933",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 76.99999999999997,
+    "dimension_measurement": 76.99999999999997,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#65",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "933",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 76.99999999999997
+   }
+  },
+  {
+   "quote": "2X",
+   "content": "2X",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     320.4403905194,
+     275.5243418784,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "65",
+    "blocks": [
+     "DIM:940"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "940",
+    "dimension_template": "2X<>",
+    "dimension_type": 0,
+    "geometry_length": 78.99999999999997,
+    "dimension_part": "template fragment",
+    "verification": "DXF dimension rendered fragment equals native template"
+   },
+   "id": "fw_13_5inch_battery.dxf#66",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "940",
+    "dimension_type": 0,
+    "dimension_part": "template fragment",
+    "dimension_template": "2X<>"
+   }
+  },
+  {
+   "quote": "79",
+   "content": "79",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     320.4403905194,
+     279.5243418784,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "66",
+    "blocks": [
+     "DIM:940"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "940",
+    "dimension_template": "2X<>",
+    "dimension_type": 0,
+    "dimension_measurement": 78.99999999999997,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.15",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#67",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "940",
+    "dimension_type": 0,
+    "tolerance": "±0.15",
+    "dimension_template": "2X<>",
+    "dimension_measurement": 78.99999999999997
+   }
+  },
+  {
+   "quote": "±0.15",
+   "content": "±0.15",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     320.4403905194,
+     285.4107887648,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "67",
+    "blocks": [
+     "DIM:940"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "940",
+    "dimension_template": "2X<>",
+    "dimension_type": 0,
+    "display_fragment": "0.15",
+    "dimension_part": "tolerance",
+    "nominal": "79",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "fw_13_5inch_battery.dxf#68",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "940",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "79",
+    "dimension_template": "2X<>"
+   }
+  },
+  {
+   "quote": "83 MAX",
+   "content": "83 MAX",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     323.4772448821,
+     286.4675653216,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "68",
+    "blocks": [
+     "DIM:941"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "941",
+    "dimension_template": "<> MAX",
+    "dimension_type": 0,
+    "geometry_length": 82.99999999999994,
+    "dimension_measurement": 82.99999999999994,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#69",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "941",
+    "dimension_type": 0,
+    "dimension_template": "<> MAX",
+    "dimension_measurement": 82.99999999999994
+   }
+  },
+  {
+   "quote": "1.7",
+   "content": "1.7",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     335.6661467774,
+     351.5066662077,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "69",
+    "blocks": [
+     "DIM:942"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "942",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 1.6999999999999886,
+    "dimension_measurement": 1.6999999999999886,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#70",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "942",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 1.6999999999999886
+   }
+  },
+  {
+   "quote": "3.8",
+   "content": "3.8",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     339.3123527881,
+     358.0628975224,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "70",
+    "blocks": [
+     "DIM:94F"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "94F",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 3.8000000000000114,
+    "dimension_measurement": 3.8000000000000114,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#71",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "94F",
+    "dimension_type": 0,
+    "tolerance": "±0.05",
+    "dimension_template": "",
+    "dimension_measurement": 3.8000000000000114
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     347.1987996745,
+     358.0628975224,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "71",
+    "blocks": [
+     "DIM:94F"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "94F",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "3.8",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "fw_13_5inch_battery.dxf#72",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "94F",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "3.8",
+    "dimension_template": ""
+   }
+  },
+  {
+   "quote": "0.9",
+   "content": "0.9",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     337.7234986201,
+     347.5028621164,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "72",
+    "blocks": [
+     "DIM:950"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "950",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 0.8999999999999773,
+    "dimension_measurement": 0.8999999999999773,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#73",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "950",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 0.8999999999999773
+   }
+  },
+  {
+   "quote": "37.5°",
+   "content": "37.5°",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     361.4442024092,
+     229.0120646822,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "73",
+    "blocks": [
+     "DIM:981"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "981",
+    "dimension_template": "",
+    "dimension_type": 2,
+    "display_fragment": "37.5 \\~",
+    "dimension_measurement": 37.47999999916307,
+    "dimension_scale": 1,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#74",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "981",
+    "dimension_type": 2,
+    "dimension_template": "",
+    "dimension_measurement": 37.47999999916307
+   }
+  },
+  {
+   "quote": "4.95",
+   "content": "4.95",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     372.3605020182,
+     235.6361758411,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "74",
+    "blocks": [
+     "DIM:982"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "982",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 4.949999999999989,
+    "dimension_measurement": 4.949999999999989,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#75",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "982",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 4.949999999999989
+   }
+  },
+  {
+   "quote": "6.25 MAX\n(AFTER 1K CYCLE)",
+   "content": "6.25 MAX\n(AFTER 1K CYCLE)",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     373.7917378096,
+     292.7294598621,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "75",
+    "blocks": [
+     "DIM:983"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "983",
+    "dimension_template": "<> MAX\n(AFTER 1K CYCLE)",
+    "dimension_type": 0,
+    "geometry_length": 6.100000000000023,
+    "dimension_measurement": 6.100000000000023,
+    "dimension_scale": 1.0,
+    "dimension_note": "Displayed limit/range differs from geometry; transcription only",
+    "verification": "DXF literal displayed limits reproduced verbatim; geometry check separate"
+   },
+   "id": "fw_13_5inch_battery.dxf#76",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "983",
+    "dimension_type": 0,
+    "dimension_template": "<> MAX\n(AFTER 1K CYCLE)",
+    "dimension_measurement": 6.100000000000023
+   }
+  },
+  {
+   "quote": "1.2",
+   "content": "1.2",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     304.6799849298,
+     205.794395372,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "76",
+    "blocks": [
+     "DIM:990"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "990",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 1.1999999999999886,
+    "dimension_measurement": 1.1999999999999886,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#77",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "990",
+    "dimension_type": 0,
+    "tolerance": "±0.05",
+    "dimension_template": "",
+    "dimension_measurement": 1.1999999999999886
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     304.6799849298,
+     213.6808422584,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "77",
+    "blocks": [
+     "DIM:990"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "990",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "1.2",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "fw_13_5inch_battery.dxf#78",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "990",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "1.2",
+    "dimension_template": ""
+   }
+  },
+  {
+   "quote": "3.8",
+   "content": "3.8",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     309.3697087396,
+     204.4669623546,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "78",
+    "blocks": [
+     "DIM:99D"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "99D",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 3.8000000000000114,
+    "dimension_measurement": 3.8000000000000114,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#79",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "99D",
+    "dimension_type": 0,
+    "tolerance": "±0.05",
+    "dimension_template": "",
+    "dimension_measurement": 3.8000000000000114
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     309.3697087396,
+     212.353409241,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "79",
+    "blocks": [
+     "DIM:99D"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "99D",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "3.8",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "fw_13_5inch_battery.dxf#80",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "99D",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "3.8",
+    "dimension_template": ""
+   }
+  },
+  {
+   "quote": "1.2",
+   "content": "1.2",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     56.5794689378,
+     204.2771467346,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "80",
+    "blocks": [
+     "DIM:9AA"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "9AA",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 1.1999999999999886,
+    "dimension_measurement": 1.1999999999999886,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#81",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9AA",
+    "dimension_type": 0,
+    "tolerance": "±0.05",
+    "dimension_template": "",
+    "dimension_measurement": 1.1999999999999886
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     56.5794689378,
+     212.163593621,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "81",
+    "blocks": [
+     "DIM:9AA"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "9AA",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "1.2",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "fw_13_5inch_battery.dxf#82",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9AA",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "1.2",
+    "dimension_template": ""
+   }
+  },
+  {
+   "quote": "3.8",
+   "content": "3.8",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     51.170174571,
+     205.4592438714,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "82",
+    "blocks": [
+     "DIM:9B7"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "9B7",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 3.8000000000000114,
+    "dimension_measurement": 3.8000000000000114,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#83",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9B7",
+    "dimension_type": 0,
+    "tolerance": "±0.05",
+    "dimension_template": "",
+    "dimension_measurement": 3.8000000000000114
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     51.170174571,
+     213.3456907578,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "83",
+    "blocks": [
+     "DIM:9B7"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "9B7",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "3.8",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "fw_13_5inch_battery.dxf#84",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9B7",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "3.8",
+    "dimension_template": ""
+   }
+  },
+  {
+   "quote": "1 MIN",
+   "content": "1 MIN",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     119.0035085513,
+     381.1827289382,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "84",
+    "blocks": [
+     "DIM:9B8"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "9B8",
+    "dimension_template": "<> MIN",
+    "dimension_type": 0,
+    "geometry_length": 0.7999999999999545,
+    "dimension_measurement": 0.7999999999999545,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#85",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9B8",
+    "dimension_type": 0,
+    "dimension_template": "<> MIN",
+    "dimension_measurement": 0.7999999999999545
+   }
+  },
+  {
+   "quote": "4X",
+   "content": "4X",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     42.3055388288,
+     184.1839222667,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "85",
+    "blocks": [
+     "DIM:9C5"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "9C5",
+    "dimension_template": "4X<>",
+    "dimension_type": 0,
+    "geometry_length": 4.9500000000000455,
+    "dimension_part": "template fragment",
+    "verification": "DXF dimension rendered fragment equals native template"
+   },
+   "id": "fw_13_5inch_battery.dxf#86",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9C5",
+    "dimension_type": 0,
+    "dimension_part": "template fragment",
+    "dimension_template": "4X<>"
+   }
+  },
+  {
+   "quote": "4.95",
+   "content": "4.95",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     42.3055388288,
+     188.1839222667,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "86",
+    "blocks": [
+     "DIM:9C5"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "9C5",
+    "dimension_template": "4X<>",
+    "dimension_type": 0,
+    "dimension_measurement": 4.9500000000000455,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#87",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9C5",
+    "dimension_type": 0,
+    "tolerance": "±0.05",
+    "dimension_template": "4X<>",
+    "dimension_measurement": 4.9500000000000455
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     42.3055388288,
+     198.0703691531,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "87",
+    "blocks": [
+     "DIM:9C5"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "9C5",
+    "dimension_template": "4X<>",
+    "dimension_type": 0,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "4.95",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "fw_13_5inch_battery.dxf#88",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9C5",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "4.95",
+    "dimension_template": "4X<>"
+   }
+  },
+  {
+   "quote": "4X",
+   "content": "4X",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     46.9728580652,
+     184.8904855965,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "88",
+    "blocks": [
+     "DIM:9D2"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "9D2",
+    "dimension_template": "4X<>",
+    "dimension_type": 0,
+    "geometry_length": 1.200000000000017,
+    "dimension_part": "template fragment",
+    "verification": "DXF dimension rendered fragment equals native template"
+   },
+   "id": "fw_13_5inch_battery.dxf#89",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9D2",
+    "dimension_type": 0,
+    "dimension_part": "template fragment",
+    "dimension_template": "4X<>"
+   }
+  },
+  {
+   "quote": "1.2",
+   "content": "1.2",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     46.9728580652,
+     188.8904855965,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "89",
+    "blocks": [
+     "DIM:9D2"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "9D2",
+    "dimension_template": "4X<>",
+    "dimension_type": 0,
+    "dimension_measurement": 1.200000000000017,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#90",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9D2",
+    "dimension_type": 0,
+    "tolerance": "±0.05",
+    "dimension_template": "4X<>",
+    "dimension_measurement": 1.200000000000017
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     46.9728580652,
+     196.7769324829,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "90",
+    "blocks": [
+     "DIM:9D2"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "9D2",
+    "dimension_template": "4X<>",
+    "dimension_type": 0,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "1.2",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "fw_13_5inch_battery.dxf#91",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9D2",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "1.2",
+    "dimension_template": "4X<>"
+   }
+  },
+  {
+   "quote": "6.25 MAX",
+   "content": "6.25 MAX",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     312.1347755375,
+     185.3783685965,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "91",
+    "blocks": [
+     "DIM:9D3"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "9D3",
+    "dimension_template": "<> MAX",
+    "dimension_type": 0,
+    "geometry_length": 6.099999999999994,
+    "dimension_measurement": 6.099999999999994,
+    "dimension_scale": 1.0,
+    "dimension_note": "Displayed limit/range differs from geometry; transcription only",
+    "verification": "DXF literal displayed limits reproduced verbatim; geometry check separate"
+   },
+   "id": "fw_13_5inch_battery.dxf#92",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9D3",
+    "dimension_type": 0,
+    "dimension_template": "<> MAX",
+    "dimension_measurement": 6.099999999999994
+   }
+  },
+  {
+   "quote": "234",
+   "content": "234",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     172.606285519,
+     156.2384712805,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "92",
+    "blocks": [
+     "DIM:9E0"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "9E0",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 234.00000000000003,
+    "dimension_measurement": 234.00000000000003,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.25",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#93",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9E0",
+    "dimension_type": 0,
+    "tolerance": "±0.25",
+    "dimension_template": "",
+    "dimension_measurement": 234.00000000000003
+   }
+  },
+  {
+   "quote": "±0.25",
+   "content": "±0.25",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     180.4927324055,
+     156.2384712805,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "93",
+    "blocks": [
+     "DIM:9E0"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "9E0",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "display_fragment": "0.25",
+    "dimension_part": "tolerance",
+    "nominal": "234",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "fw_13_5inch_battery.dxf#94",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9E0",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "234",
+    "dimension_template": ""
+   }
+  },
+  {
+   "quote": "11.3",
+   "content": "11.3",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     160.7834125139,
+     77.6556225334,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "94",
+    "blocks": [
+     "DIM:9E1"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "9E1",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 11.299999999999983,
+    "dimension_measurement": 11.299999999999983,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#95",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9E1",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 11.299999999999983
+   }
+  },
+  {
+   "quote": "11.3",
+   "content": "11.3",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     199.7533179767,
+     78.8834585539,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "95",
+    "blocks": [
+     "DIM:9E2"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "9E2",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 11.299999999999997,
+    "dimension_measurement": 11.299999999999997,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#96",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9E2",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 11.299999999999997
+   }
+  },
+  {
+   "quote": "5.6",
+   "content": "5.6",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     199.532828252,
+     47.2025969329,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "96",
+    "blocks": [
+     "DIM:9E3"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "9E3",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 5.599999999999994,
+    "dimension_measurement": 5.599999999999994,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#97",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9E3",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 5.599999999999994
+   }
+  },
+  {
+   "quote": "122",
+   "content": "122",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     116.606285519,
+     36.6177680522,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "97",
+    "blocks": [
+     "DIM:9F0"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "9F0",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 122.0,
+    "dimension_measurement": 122.0,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.15",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#98",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9F0",
+    "dimension_type": 0,
+    "tolerance": "±0.15",
+    "dimension_template": "",
+    "dimension_measurement": 122.0
+   }
+  },
+  {
+   "quote": "±0.15",
+   "content": "±0.15",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     124.4927324055,
+     36.6177680522,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "98",
+    "blocks": [
+     "DIM:9F0"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "9F0",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "display_fragment": "0.15",
+    "dimension_part": "tolerance",
+    "nominal": "122",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "fw_13_5inch_battery.dxf#99",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9F0",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "122",
+    "dimension_template": ""
+   }
+  },
+  {
+   "quote": "7MAX",
+   "content": "7MAX",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     136.482880659,
+     56.758282898,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "99",
+    "blocks": [
+     "DIM:9F1"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "9F1",
+    "dimension_template": "<>MAX",
+    "dimension_type": 0,
+    "geometry_length": 6.200000000000003,
+    "dimension_measurement": 6.200000000000003,
+    "dimension_scale": 1.0,
+    "dimension_note": "Displayed limit/range differs from geometry; transcription only",
+    "verification": "DXF literal displayed limits reproduced verbatim; geometry check separate"
+   },
+   "id": "fw_13_5inch_battery.dxf#100",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9F1",
+    "dimension_type": 0,
+    "dimension_template": "<>MAX",
+    "dimension_measurement": 6.200000000000003
+   }
+  },
+  {
+   "quote": "47",
+   "content": "47",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     98.2995089623,
+     42.3444078902,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "100",
+    "blocks": [
+     "DIM:9F2"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "9F2",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 47.0,
+    "dimension_measurement": 47.0,
+    "dimension_scale": 1.0,
+    "tolerance": [
+     "+1.5",
+     "0"
+    ],
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#101",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9F2",
+    "dimension_type": 0,
+    "tolerance": [
+     "+1.5",
+     "0"
+    ],
+    "dimension_template": "",
+    "dimension_measurement": 47.0
+   }
+  },
+  {
+   "quote": "+1.5",
+   "content": "+1.5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     102.2995089623,
+     43.8444078902,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "101",
+    "blocks": [
+     "DIM:9F2"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "9F2",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "dimension_part": "upper",
+    "nominal": "47",
+    "verification": "DXF limits match native tolerance and display"
+   },
+   "id": "fw_13_5inch_battery.dxf#102",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9F2",
+    "dimension_type": 0,
+    "dimension_part": "upper",
+    "nominal": "47",
+    "dimension_template": ""
+   }
+  },
+  {
+   "quote": " 0",
+   "content": " 0",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     102.2995089623,
+     41.8444078902,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "102",
+    "blocks": [
+     "DIM:9F2"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "9F2",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "dimension_part": "lower",
+    "nominal": "47",
+    "verification": "DXF limits match native tolerance and display"
+   },
+   "id": "fw_13_5inch_battery.dxf#103",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9F2",
+    "dimension_type": 0,
+    "dimension_part": "lower",
+    "nominal": "47",
+    "dimension_template": ""
+   }
+  },
+  {
+   "quote": "⌀7MAX",
+   "content": "⌀7MAX",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     105.6644434657,
+     57.1582922986,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "103",
+    "blocks": [
+     "DIM:A5D"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "A5D",
+    "dimension_template": "⌀7MAX",
+    "dimension_type": 0,
+    "geometry_length": 6.199999999999989,
+    "display_fragment": " 7MAX",
+    "dimension_measurement": 6.199999999999989,
+    "dimension_note": "Explicit upper limit; not a geometric measurement",
+    "verification": "DXF upper limit literal matches dimension text block"
+   },
+   "id": "fw_13_5inch_battery.dxf#104",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A5D",
+    "dimension_type": 0,
+    "dimension_template": "⌀7MAX",
+    "dimension_measurement": 6.199999999999989
+   }
+  },
+  {
+   "quote": "(65.65)",
+   "content": "(65.65)",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     97.0717319988,
+     94.6083159021,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "104",
+    "blocks": [
+     "DIM:A5E"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "A5E",
+    "dimension_template": "(<>)",
+    "dimension_type": 0,
+    "geometry_length": 65.64999999999999,
+    "dimension_measurement": 65.64999999999999,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#105",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A5E",
+    "dimension_type": 0,
+    "dimension_template": "(<>)",
+    "dimension_measurement": 65.64999999999999
+   }
+  },
+  {
+   "quote": "12",
+   "content": "12",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     45.9513130873,
+     81.5910863958,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "105",
+    "blocks": [
+     "DIM:A5F"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "A5F",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 11.999999999999986,
+    "dimension_measurement": 11.999999999999986,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#106",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A5F",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 11.999999999999986
+   }
+  },
+  {
+   "quote": "10.04",
+   "content": "10.04",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     52.1710182703,
+     79.927742721,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "106",
+    "blocks": [
+     "DIM:A60"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "A60",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 10.039607805284376,
+    "dimension_measurement": 10.039607805284376,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#107",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A60",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 10.039607805284376
+   }
+  },
+  {
+   "quote": "5.04",
+   "content": "5.04",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     56.0988146161,
+     61.0680240676,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "107",
+    "blocks": [
+     "DIM:A61"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "A61",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 5.039607805393196,
+    "dimension_measurement": 5.039607805393196,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#108",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A61",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 5.039607805393196
+   }
+  },
+  {
+   "quote": "7",
+   "content": "7",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     53.2573527273,
+     56.1068423633,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "108",
+    "blocks": [
+     "DIM:A62"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "A62",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 6.999999999999986,
+    "dimension_measurement": 6.999999999999986,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#109",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A62",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 6.999999999999986
+   }
+  },
+  {
+   "quote": "7MAX",
+   "content": "7MAX",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     41.1584291913,
+     54.2757143843,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "109",
+    "blocks": [
+     "DIM:A63"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "A63",
+    "dimension_template": "<>MAX",
+    "dimension_type": 0,
+    "geometry_length": 6.999999999999986,
+    "dimension_measurement": 6.999999999999986,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#110",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A63",
+    "dimension_type": 0,
+    "dimension_template": "<>MAX",
+    "dimension_measurement": 6.999999999999986
+   }
+  },
+  {
+   "quote": "4.6",
+   "content": "4.6",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     345.4717736675,
+     144.3229568817,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "110",
+    "blocks": [
+     "DIM:A64"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "A64",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 23.0,
+    "dimension_measurement": 23.0,
+    "dimension_scale": 0.2,
+    "tolerance": [
+     "0",
+     "-0.2"
+    ],
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#111",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A64",
+    "dimension_type": 0,
+    "tolerance": [
+     "0",
+     "-0.2"
+    ],
+    "dimension_template": "",
+    "dimension_measurement": 23.0
+   }
+  },
+  {
+   "quote": " 0",
+   "content": " 0",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     351.4717736675,
+     145.8229568817,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "111",
+    "blocks": [
+     "DIM:A64"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "A64",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "dimension_part": "upper",
+    "nominal": "4.6",
+    "verification": "DXF limits match native tolerance and display"
+   },
+   "id": "fw_13_5inch_battery.dxf#112",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A64",
+    "dimension_type": 0,
+    "dimension_part": "upper",
+    "nominal": "4.6",
+    "dimension_template": ""
+   }
+  },
+  {
+   "quote": "-0.2",
+   "content": "-0.2",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     351.4717736675,
+     143.8229568817,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "112",
+    "blocks": [
+     "DIM:A64"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "A64",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "dimension_part": "lower",
+    "nominal": "4.6",
+    "verification": "DXF limits match native tolerance and display"
+   },
+   "id": "fw_13_5inch_battery.dxf#113",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A64",
+    "dimension_type": 0,
+    "dimension_part": "lower",
+    "nominal": "4.6",
+    "dimension_template": ""
+   }
+  },
+  {
+   "quote": "1.66~1.7",
+   "content": "1.66~1.7",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     328.2027598698,
+     129.6570501106,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "113",
+    "blocks": [
+     "DIM:A65"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "A65",
+    "dimension_template": "<>~1.7",
+    "dimension_type": 0,
+    "geometry_length": 8.5,
+    "dimension_measurement": 8.5,
+    "dimension_scale": 0.2,
+    "dimension_note": "Displayed limit/range differs from geometry; transcription only",
+    "verification": "DXF literal displayed limits reproduced verbatim; geometry check separate"
+   },
+   "id": "fw_13_5inch_battery.dxf#114",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A65",
+    "dimension_type": 0,
+    "dimension_template": "<>~1.7",
+    "dimension_measurement": 8.5
+   }
+  },
+  {
+   "quote": "2",
+   "content": "2",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     361.4838614453,
+     102.5721138872,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "114",
+    "blocks": [
+     "DIM:A66"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "A66",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 10.0,
+    "dimension_measurement": 10.0,
+    "dimension_scale": 0.2,
+    "tolerance": [
+     "0",
+     "-0.12"
+    ],
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#115",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A66",
+    "dimension_type": 0,
+    "tolerance": [
+     "0",
+     "-0.12"
+    ],
+    "dimension_template": "",
+    "dimension_measurement": 10.0
+   }
+  },
+  {
+   "quote": " 0",
+   "content": " 0",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     363.4838614453,
+     104.0721138872,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "115",
+    "blocks": [
+     "DIM:A66"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "A66",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "dimension_part": "upper",
+    "nominal": "2",
+    "verification": "DXF limits match native tolerance and display"
+   },
+   "id": "fw_13_5inch_battery.dxf#116",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A66",
+    "dimension_type": 0,
+    "dimension_part": "upper",
+    "nominal": "2",
+    "dimension_template": ""
+   }
+  },
+  {
+   "quote": "-0.12",
+   "content": "-0.12",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     363.4838614453,
+     102.0721138872,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "116",
+    "blocks": [
+     "DIM:A66"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "A66",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "dimension_part": "lower",
+    "nominal": "2",
+    "verification": "DXF limits match native tolerance and display"
+   },
+   "id": "fw_13_5inch_battery.dxf#117",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A66",
+    "dimension_type": 0,
+    "dimension_part": "lower",
+    "nominal": "2",
+    "dimension_template": ""
+   }
+  },
+  {
+   "quote": "4.2",
+   "content": "4.2",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     375.280107966,
+     115.7512732091,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "117",
+    "blocks": [
+     "DIM:A67"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "A67",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 20.999999999999986,
+    "dimension_measurement": 20.999999999999986,
+    "dimension_scale": 0.2,
+    "tolerance": [
+     "0",
+     "-0.2"
+    ],
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#118",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A67",
+    "dimension_type": 0,
+    "tolerance": [
+     "0",
+     "-0.2"
+    ],
+    "dimension_template": "",
+    "dimension_measurement": 20.999999999999986
+   }
+  },
+  {
+   "quote": " 0",
+   "content": " 0",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     373.780107966,
+     121.7512732091,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "118",
+    "blocks": [
+     "DIM:A67"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "A67",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "dimension_part": "upper",
+    "nominal": "4.2",
+    "verification": "DXF limits match native tolerance and display"
+   },
+   "id": "fw_13_5inch_battery.dxf#119",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A67",
+    "dimension_type": 0,
+    "dimension_part": "upper",
+    "nominal": "4.2",
+    "dimension_template": ""
+   }
+  },
+  {
+   "quote": "-0.2",
+   "content": "-0.2",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     375.780107966,
+     121.7512732091,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "119",
+    "blocks": [
+     "DIM:A67"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "A67",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "dimension_part": "lower",
+    "nominal": "4.2",
+    "verification": "DXF limits match native tolerance and display"
+   },
+   "id": "fw_13_5inch_battery.dxf#120",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A67",
+    "dimension_type": 0,
+    "dimension_part": "lower",
+    "nominal": "4.2",
+    "dimension_template": ""
+   }
+  },
+  {
+   "quote": "0.8",
+   "content": "0.8",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     375.280107966,
+     137.2936039134,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "120",
+    "blocks": [
+     "DIM:A68"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "A68",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 4.0,
+    "dimension_measurement": 4.0,
+    "dimension_scale": 0.2,
+    "tolerance": [
+     "0",
+     "-0.1"
+    ],
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#121",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A68",
+    "dimension_type": 0,
+    "tolerance": [
+     "0",
+     "-0.1"
+    ],
+    "dimension_template": "",
+    "dimension_measurement": 4.0
+   }
+  },
+  {
+   "quote": " 0",
+   "content": " 0",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     373.780107966,
+     143.2936039134,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "121",
+    "blocks": [
+     "DIM:A68"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "A68",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "dimension_part": "upper",
+    "nominal": "0.8",
+    "verification": "DXF limits match native tolerance and display"
+   },
+   "id": "fw_13_5inch_battery.dxf#122",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A68",
+    "dimension_type": 0,
+    "dimension_part": "upper",
+    "nominal": "0.8",
+    "dimension_template": ""
+   }
+  },
+  {
+   "quote": "-0.1",
+   "content": "-0.1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     375.780107966,
+     143.2936039134,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "122",
+    "blocks": [
+     "DIM:A68"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "A68",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "dimension_part": "lower",
+    "nominal": "0.8",
+    "verification": "DXF limits match native tolerance and display"
+   },
+   "id": "fw_13_5inch_battery.dxf#123",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A68",
+    "dimension_type": 0,
+    "dimension_part": "lower",
+    "nominal": "0.8",
+    "dimension_template": ""
+   }
+  },
+  {
+   "quote": "1.6(Tapping Area)",
+   "content": "1.6(Tapping Area)",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     328.5279339478,
+     102.2749597968,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "123",
+    "blocks": [
+     "DIM:A69"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "A69",
+    "dimension_template": "<>(Tapping Area)",
+    "dimension_type": 0,
+    "geometry_length": 8.0,
+    "dimension_measurement": 8.0,
+    "dimension_scale": 0.2,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#124",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A69",
+    "dimension_type": 0,
+    "dimension_template": "<>(Tapping Area)",
+    "dimension_measurement": 8.0
+   }
+  },
+  {
+   "quote": "⌀4",
+   "content": "⌀4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     428.5097284919,
+     116.2901846453,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "124",
+    "blocks": [
+     "DIM:AE0"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "AE0",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "4",
+    "dimension_measurement": 19.999999999963904,
+    "dimension_scale": 0.2,
+    "tolerance": "±0.2",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#125",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "AE0",
+    "dimension_type": 3,
+    "tolerance": "±0.2",
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 19.999999999963904
+   }
+  },
+  {
+   "quote": "±0.2",
+   "content": "±0.2",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     431.973906327,
+     114.5283840528,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "125",
+    "blocks": [
+     "DIM:AE0"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "AE0",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "0.2",
+    "dimension_part": "tolerance",
+    "nominal": "⌀4",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "fw_13_5inch_battery.dxf#126",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "AE0",
+    "dimension_type": 3,
+    "dimension_part": "tolerance",
+    "nominal": "⌀4",
+    "dimension_template": "⌀<>"
+   }
+  },
+  {
+   "quote": "1.29~1.34",
+   "content": "1.29~1.34",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     416.6532355906,
+     144.2703948367,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "126",
+    "blocks": [
+     "DIM:AE1"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "AE1",
+    "dimension_template": "<>~1.34",
+    "dimension_type": 0,
+    "geometry_length": 6.445732523900006,
+    "dimension_measurement": 6.445732523900006,
+    "dimension_scale": 0.2,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#127",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "AE1",
+    "dimension_type": 0,
+    "dimension_template": "<>~1.34",
+    "dimension_measurement": 6.445732523900006
+   }
+  },
+  {
+   "quote": "0.4",
+   "content": "0.4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     447.4669791279,
+     141.6730529954,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "127",
+    "blocks": [
+     "DIM:AEE"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "AEE",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 2.0,
+    "dimension_measurement": 2.0,
+    "dimension_scale": 0.2,
+    "tolerance": "±0.03",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#128",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "AEE",
+    "dimension_type": 0,
+    "tolerance": "±0.03",
+    "dimension_template": "",
+    "dimension_measurement": 2.0
+   }
+  },
+  {
+   "quote": "±0.03",
+   "content": "±0.03",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     455.3534260144,
+     141.6730529954,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "128",
+    "blocks": [
+     "DIM:AEE"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "AEE",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "display_fragment": "0.03",
+    "dimension_part": "tolerance",
+    "nominal": "0.4",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "fw_13_5inch_battery.dxf#129",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "AEE",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "0.4",
+    "dimension_template": ""
+   }
+  },
+  {
+   "quote": "⌀1.8",
+   "content": "⌀1.8",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     284.3418831476,
+     334.0097069292,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "129",
+    "blocks": [
+     "DIM:B59"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "B59",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": " 1.8",
+    "dimension_measurement": 1.8000000000314378,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#130",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "B59",
+    "dimension_type": 3,
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 1.8000000000314378
+   }
+  },
+  {
+   "quote": "⌀5",
+   "content": "⌀5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     312.3472768657,
+     336.0454117302,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "130",
+    "blocks": [
+     "DIM:BC4"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "BC4",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": " 5",
+    "dimension_measurement": 5.000000000040499,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#131",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "BC4",
+    "dimension_type": 3,
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 5.000000000040499
+   }
+  },
+  {
+   "quote": "REV\tDESCRIPTION OF CHANGE\tREV BY\tDATE\n\t\t\t",
+   "content": [
+    [
+     "REV",
+     "DESCRIPTION OF CHANGE",
+     "REV BY",
+     "DATE"
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "type": "table",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BC5",
+    "blocks": [],
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     450.9215246637,
+     397.3094170404,
+     0.0
+    ],
+    "declared_shape": [
+     2,
+     4
+    ],
+    "formatting_removed": true,
+    "verification": "DXF table cells and display block agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#132",
+   "category": "修订栏",
+   "structure": {
+    "rows": 2,
+    "columns": 4
+   }
+  },
+  {
+   "quote": "\t\t\t\t\t\t\t\t\nPART NUMBER\t\t\tDESCRIPTION\t\t\tSPECIFICATION\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\tDESIGNED BY\t\t\tDRAWN BY\t\t\n\t\t\t\t\t\t\t\t\n\t\t\tCHECKED BY\t\t\tAPPROVED BY\t\t\nMODEL\t\t\t\t\t\t\t\t\nTHIRD ANGLE PROJECTION\t\t\tISSUED DATE\t\t\t\tSCALE\tUNIT\n\t\t\tFeb-01-23\t\t\t\t1.000\tmm\n\t\t\tDRAWING FILE NAME\t\t\t\t\t\n\t\t\tFW 13.5 BATTERY\t\t\t\t\t\n\t\t\tSIZE\tSHEET\t\t\tREVISION\tVERSION\n\t\t\tA2\t1\tOF\t1\t0\t0",
+   "content": [
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "PART NUMBER",
+     "",
+     "",
+     "DESCRIPTION",
+     "",
+     "",
+     "SPECIFICATION",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "DESIGNED BY",
+     "",
+     "",
+     "DRAWN BY",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "CHECKED BY",
+     "",
+     "",
+     "APPROVED BY",
+     "",
+     ""
+    ],
+    [
+     "MODEL",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "THIRD ANGLE PROJECTION",
+     "",
+     "",
+     "ISSUED DATE",
+     "",
+     "",
+     "",
+     "SCALE",
+     "UNIT"
+    ],
+    [
+     "",
+     "",
+     "",
+     "Feb-01-23",
+     "",
+     "",
+     "",
+     "1.000",
+     "mm"
+    ],
+    [
+     "",
+     "",
+     "",
+     "DRAWING FILE NAME",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "FW 13.5 BATTERY",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "SIZE",
+     "SHEET",
+     "",
+     "",
+     "REVISION",
+     "VERSION"
+    ],
+    [
+     "",
+     "",
+     "",
+     "A2",
+     "1",
+     "OF",
+     "1",
+     "0",
+     "0"
+    ]
+   ],
+   "type": "table",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BC6",
+    "blocks": [],
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     456.9215246637,
+     97.3094170404,
+     0.0
+    ],
+    "declared_shape": [
+     14,
+     9
+    ],
+    "formatting_removed": true,
+    "verification": "DXF table cells and display block agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#133",
+   "category": "标题栏",
+   "structure": {
+    "rows": 14,
+    "columns": 9
+   }
+  },
+  {
+   "quote": "UNLESS SPECIFIED\nTOLERANCE ARE:\t\t\n\t\t\n300 ABOVE :\t\t±0.20\n300   X   150 :\t\t±0.15\n150    X    50 :\t\t±0.10\n50    X    20 :\t\t±0.075\n20mm BELOW :\t\t±0.05\nANGLES :\t\t±1°\nFLATNESS :\t\t⏥0.20\nCONCENTRICITY :\t\t±0.05",
+   "content": [
+    [
+     "UNLESS SPECIFIED\nTOLERANCE ARE:",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "300 ABOVE :",
+     "",
+     "±0.20"
+    ],
+    [
+     "300   X   150 :",
+     "",
+     "±0.15"
+    ],
+    [
+     "150    X    50 :",
+     "",
+     "±0.10"
+    ],
+    [
+     "50    X    20 :",
+     "",
+     "±0.075"
+    ],
+    [
+     "20mm BELOW :",
+     "",
+     "±0.05"
+    ],
+    [
+     "ANGLES :",
+     "",
+     "±1°"
+    ],
+    [
+     "FLATNESS :",
+     "",
+     "⏥0.20"
+    ],
+    [
+     "CONCENTRICITY :",
+     "",
+     "±0.05"
+    ]
+   ],
+   "type": "table",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BDE",
+    "blocks": [],
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     422.9215247051,
+     71.8094170404,
+     0.0
+    ],
+    "declared_shape": [
+     10,
+     3
+    ],
+    "formatting_removed": true,
+    "range_symbols": [
+     {
+      "row": 4,
+      "marks": [
+       {
+        "symbol": "≥",
+        "handle": "6E8",
+        "xy": [
+         429.2254914567,
+         57.69167955655
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "6E5",
+        "xy": [
+         434.8578812543,
+         57.59310676515
+        ]
+       }
+      ]
+     },
+     {
+      "row": 5,
+      "marks": [
+       {
+        "symbol": ">",
+        "handle": "6E7",
+        "xy": [
+         429.4023884513,
+         53.042599821625004
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "6E4",
+        "xy": [
+         436.0053216255,
+         53.082479098925006
+        ]
+       }
+      ]
+     },
+     {
+      "row": 6,
+      "marks": [
+       {
+        "symbol": ">",
+        "handle": "6E6",
+        "xy": [
+         428.5631117018,
+         48.655471358225
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "6E3",
+        "xy": [
+         435.5192070727,
+         48.69370091645
+        ]
+       }
+      ]
+     }
+    ],
+    "geometry_marks": [
+     {
+      "row": 3,
+      "column": 3,
+      "original": "0.20",
+      "handles": [
+       "BC7",
+       "BC8",
+       "BC9"
+      ],
+      "display": "±0.20",
+      "xyz": [
+       445.7215247051,
+       62.80941704040001,
+       0.0
+      ]
+     },
+     {
+      "row": 4,
+      "column": 3,
+      "original": "0.15",
+      "handles": [
+       "BCA",
+       "BCB",
+       "BCC"
+      ],
+      "display": "±0.15",
+      "xyz": [
+       445.7215247051,
+       58.30941704040001,
+       0.0
+      ]
+     },
+     {
+      "row": 5,
+      "column": 3,
+      "original": "0.10",
+      "handles": [
+       "BCD",
+       "BCE",
+       "BCF"
+      ],
+      "display": "±0.10",
+      "xyz": [
+       445.7215247051,
+       53.80941704040001,
+       0.0
+      ]
+     },
+     {
+      "row": 6,
+      "column": 3,
+      "original": "0.075",
+      "handles": [
+       "BD0",
+       "BD1",
+       "BD2"
+      ],
+      "display": "±0.075",
+      "xyz": [
+       445.7215247051,
+       49.30941704040001,
+       0.0
+      ]
+     },
+     {
+      "row": 7,
+      "column": 3,
+      "original": "0.05",
+      "handles": [
+       "BD3",
+       "BD4",
+       "BD5"
+      ],
+      "display": "±0.05",
+      "xyz": [
+       445.7215247051,
+       44.80941704040001,
+       0.0
+      ]
+     },
+     {
+      "row": 8,
+      "column": 3,
+      "original": "1",
+      "handles": [
+       "BD6",
+       "BD7",
+       "BD8",
+       "BD9"
+      ],
+      "display": "±1°",
+      "xyz": [
+       445.7215247051,
+       40.30941704040001,
+       0.0
+      ]
+     },
+     {
+      "row": 9,
+      "column": 3,
+      "original": "0.20",
+      "handles": [
+       "BDA"
+      ],
+      "display": "⏥0.20",
+      "xyz": [
+       445.7215247051,
+       35.80941704040001,
+       0.0
+      ]
+     },
+     {
+      "row": 10,
+      "column": 3,
+      "original": "0.05",
+      "handles": [
+       "BDB",
+       "BDC",
+       "BDD"
+      ],
+      "display": "±0.05",
+      "xyz": [
+       445.7215247051,
+       31.309417040400007,
+       0.0
+      ]
+     }
+    ],
+    "verified_mark_layout": true,
+    "verification": "DXF text cells and independently located graphic marks; reading order only"
+   },
+   "id": "fw_13_5inch_battery.dxf#134",
+   "category": "公差表",
+   "structure": {
+    "rows": 10,
+    "columns": 3,
+    "range_symbols": [
+     {
+      "row": 4,
+      "marks": [
+       {
+        "symbol": "≥",
+        "handle": "6E8",
+        "xy": [
+         429.2254914567,
+         57.69167955655
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "6E5",
+        "xy": [
+         434.8578812543,
+         57.59310676515
+        ]
+       }
+      ]
+     },
+     {
+      "row": 5,
+      "marks": [
+       {
+        "symbol": ">",
+        "handle": "6E7",
+        "xy": [
+         429.4023884513,
+         53.042599821625004
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "6E4",
+        "xy": [
+         436.0053216255,
+         53.082479098925006
+        ]
+       }
+      ]
+     },
+     {
+      "row": 6,
+      "marks": [
+       {
+        "symbol": ">",
+        "handle": "6E6",
+        "xy": [
+         428.5631117018,
+         48.655471358225
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "6E3",
+        "xy": [
+         435.5192070727,
+         48.69370091645
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "quote": "No.\tSignal\tColor\tWirw D#\n1\tBATT+\tRED\tAWG 24\n2\tBATT+\tRED\tAWG 24\n3\tBATT+\tRED\tAWG 24\n4\tCLK_SMB\tGREEN\tAWG 28\n5\tDAT_SMB\tBLUE\tAWG 28\n6\tBATT_PRS\tWHITE\tAWG 28\n7\tSYS_PRES\tYELLOW\tAWG 28\n8\tGND\tBLACK\tAWG 24\n9\tGND\tBLACK\tAWG 24\n10\tGND\tBLACK\tAWG 24",
+   "content": [
+    [
+     "No.",
+     "Signal",
+     "Color",
+     "Wirw D#"
+    ],
+    [
+     "1",
+     "BATT+",
+     "RED",
+     "AWG 24"
+    ],
+    [
+     "2",
+     "BATT+",
+     "RED",
+     "AWG 24"
+    ],
+    [
+     "3",
+     "BATT+",
+     "RED",
+     "AWG 24"
+    ],
+    [
+     "4",
+     "CLK_SMB",
+     "GREEN",
+     "AWG 28"
+    ],
+    [
+     "5",
+     "DAT_SMB",
+     "BLUE",
+     "AWG 28"
+    ],
+    [
+     "6",
+     "BATT_PRS",
+     "WHITE",
+     "AWG 28"
+    ],
+    [
+     "7",
+     "SYS_PRES",
+     "YELLOW",
+     "AWG 28"
+    ],
+    [
+     "8",
+     "GND",
+     "BLACK",
+     "AWG 24"
+    ],
+    [
+     "9",
+     "GND",
+     "BLACK",
+     "AWG 24"
+    ],
+    [
+     "10",
+     "GND",
+     "BLACK",
+     "AWG 24"
+    ]
+   ],
+   "type": "table",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BDF",
+    "blocks": [],
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     484.1969556849,
+     344.781640147,
+     0.0
+    ],
+    "declared_shape": [
+     11,
+     4
+    ],
+    "formatting_removed": true,
+    "verification": "DXF table cells and display block agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#135",
+   "category": "其他表格",
+   "structure": {
+    "rows": 11,
+    "columns": 4
+   }
+  },
+  {
+   "quote": "Deformation Max",
+   "content": "Deformation Max",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     221.8185705708,
+     168.1031492657,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BE0",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#136",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "Max 0.5 mm",
+   "content": "Max 0.5 mm",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     171.5907608723,
+     174.536329597,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BE2",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#137",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "Max 0.5 mm",
+   "content": "Max 0.5 mm",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     130.6785939992,
+     160.794191444,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BE4",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#138",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "PIN ASSIGNMENT",
+   "content": "PIN ASSIGNMENT",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     506.867962363,
+     350.4797490522,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BE5",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#139",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "Pull Tape",
+   "content": "Pull Tape",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     63.2212575878,
+     338.5840271879,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BE7",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#140",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "Section X1-X1",
+   "content": "Section X1-X1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     353.8829708914,
+     224.6868521896,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BE8",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#141",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "Section Y1-Y1",
+   "content": "Section Y1-Y1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     196.9159434622,
+     193.7945524892,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BE9",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#142",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "PIN1",
+   "content": "PIN1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     44.1336494126,
+     74.475662303,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BEB",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#143",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "ACES P/N:\n50459-010H0M0-001",
+   "content": "ACES P/N:\n50459-010H0M0-001",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     59.7276266376,
+     41.1544710769,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BED",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#144",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "T=3.0MAX",
+   "content": "T=3.0MAX",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     98.213322498,
+     81.1051509802,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BEF",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#145",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "Detail細節 A",
+   "content": "Detail細節 A",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     67.481148059,
+     49.2783974503,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BF1",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#146",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "WIRE-UL10064",
+   "content": "WIRE-UL10064",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     134.2220846849,
+     45.2966827638,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BF3",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#147",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "SCREW",
+   "content": "SCREW",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     477.8586750684,
+     257.5805540331,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "147",
+    "blocks": [
+     "BALLOON_BL6"
+    ],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#148",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "E-RING",
+   "content": "E-RING",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     441.0268481187,
+     182.2922873866,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "148",
+    "blocks": [
+     "BALLOON_BL7"
+    ],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#149",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "Scale 5.000",
+   "content": "Scale 5.000",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     364.0941570036,
+     77.2969474825,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BFC",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#150",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "TORX T5\nM2X4.2\nOD4.6 T=0.8",
+   "content": "TORX T5\nM2X4.2\nOD4.6 T=0.8",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     362.8583369271,
+     182.6736035003,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BFE",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#151",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "Scale 5.000",
+   "content": "Scale 5.000",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     422.5250204505,
+     91.3780258815,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "BFF",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#152",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "⌀1.67~1.7",
+   "content": "⌀1.67~1.7",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     416.1735047737,
+     104.5127834542,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "C6B",
+    "blocks": [],
+    "entity": "MTEXT",
+    "solid_symbols": [
+     {
+      "symbol": "⌀",
+      "box": [
+       416.4107310511,
+       101.392345498,
+       418.8559865255,
+       105.09672506
+      ],
+      "handles": [
+       "C00",
+       "C01",
+       "C02",
+       "C03",
+       "C04",
+       "C05",
+       "C06",
+       "C07",
+       "C08",
+       "C09",
+       "C0A",
+       "C0B",
+       "C0C",
+       "C0D",
+       "C0E",
+       "C0F",
+       "C10",
+       "C11",
+       "C12",
+       "C13",
+       "C14",
+       "C15",
+       "C16",
+       "C17",
+       "C18",
+       "C19",
+       "C1A",
+       "C1B",
+       "C1C",
+       "C1D",
+       "C1E",
+       "C1F",
+       "C20",
+       "C21",
+       "C22",
+       "C23",
+       "C24",
+       "C25",
+       "C26",
+       "C27",
+       "C28",
+       "C29",
+       "C2A",
+       "C2B",
+       "C2C",
+       "C2D",
+       "C2E",
+       "C2F",
+       "C30",
+       "C31",
+       "C32",
+       "C33",
+       "C34",
+       "C35",
+       "C36",
+       "C37",
+       "C38",
+       "C39",
+       "C3A",
+       "C3B",
+       "C3C",
+       "C3D",
+       "C3E",
+       "C3F",
+       "C40",
+       "C41",
+       "C42",
+       "C43",
+       "C44",
+       "C45",
+       "C46",
+       "C47",
+       "C48",
+       "C49",
+       "C4A",
+       "C4B",
+       "C4C",
+       "C4D",
+       "C4E",
+       "C4F",
+       "C50",
+       "C51",
+       "C52",
+       "C53",
+       "C54",
+       "C55",
+       "C56",
+       "C57",
+       "C58",
+       "C59",
+       "C5A",
+       "C5B",
+       "C5C",
+       "C5D",
+       "C5E",
+       "C5F",
+       "C60",
+       "C61",
+       "C62",
+       "C63",
+       "C64",
+       "C65",
+       "C66",
+       "C67",
+       "C68",
+       "C69"
+      ]
+     }
+    ],
+    "display_fragment": " 1.67~1.7",
+    "verification": "MTEXT placeholders matched to positioned SOLID contours"
+   },
+   "id": "fw_13_5inch_battery.dxf#153",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "細節Detail A\nScale 3.000",
+   "content": "細節Detail A\nScale 3.000",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     447.9638531789,
+     290.1032342112,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "C6C",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#154",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "PIN1",
+   "content": "PIN1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5inch_battery.dxf",
+    "xyz": [
+     390.6227926228,
+     324.7343188642,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "C6E",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5inch_battery.dxf#155",
+   "category": "文字标注",
+   "structure": {}
+  }
+ ],
+ "unparsed": [
+  {
+   "file": "fw_13_5inch_battery.dxf",
+   "location": {
+    "layer": "0",
+    "layout": "Model",
+    "handle": "983",
+    "blocks": [],
+    "entity": "DIMENSION",
+    "xyz": [
+     373.7917378096,
+     292.7294598621,
+     0.0
+    ],
+    "display": "6.25 MAX\n(AFTER 1K CYCLE)",
+    "geometry": 6.100000000000023
+   },
+   "reason": "check dimension display versus geometry, units and overrides"
+  },
+  {
+   "file": "fw_13_5inch_battery.dxf",
+   "location": {
+    "layer": "0",
+    "layout": "Model",
+    "handle": "9D3",
+    "blocks": [],
+    "entity": "DIMENSION",
+    "xyz": [
+     312.1347755375,
+     185.3783685965,
+     0.0
+    ],
+    "display": "6.25 MAX",
+    "geometry": 6.099999999999994
+   },
+   "reason": "check dimension display versus geometry, units and overrides"
+  },
+  {
+   "file": "fw_13_5inch_battery.dxf",
+   "location": {
+    "layer": "0",
+    "layout": "Model",
+    "handle": "9F1",
+    "blocks": [],
+    "entity": "DIMENSION",
+    "xyz": [
+     136.482880659,
+     56.758282898,
+     0.0
+    ],
+    "display": "7MAX",
+    "geometry": 6.200000000000003
+   },
+   "reason": "check dimension display versus geometry, units and overrides"
+  },
+  {
+   "file": "fw_13_5inch_battery.dxf",
+   "location": {
+    "layer": "0",
+    "layout": "Model",
+    "handle": "A65",
+    "blocks": [],
+    "entity": "DIMENSION",
+    "xyz": [
+     328.2027598698,
+     129.6570501106,
+     0.0
+    ],
+    "display": "1.66~1.7",
+    "geometry": 8.5
+   },
+   "reason": "check dimension display versus geometry, units and overrides"
+  }
+ ]
+}

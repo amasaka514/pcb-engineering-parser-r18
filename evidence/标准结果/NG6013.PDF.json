@@ -1,0 +1,4033 @@
+{
+ "file": "NG6013.PDF",
+ "items": [
+  {
+   "id": "NG6013.PDF#1",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     95.144,
+     4.272759999999948,
+     102.02378,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#2",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     256.3219,
+     4.272759999999948,
+     263.20168,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#3",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     417.2149,
+     4.272759999999948,
+     424.67316,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#4",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     578.3928,
+     4.272759999999948,
+     585.85106,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#5",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     739.8557999999999,
+     4.272759999999948,
+     746.7355799999999,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#6",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     45.76789900000051,
+     631.7884020000005,
+     53.26789900000051
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "FABRICATION NOTES:",
+   "content": "FABRICATION NOTES:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#7",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     238.53951500000016,
+     56.49737900000025,
+     314.5265150000002,
+     65.49737900000025
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Layer 1 (Scale 5:2)",
+   "content": "Layer 1 (Scale 5:2)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#8",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     63.01789900000051,
+     705.5434020000005,
+     70.51789900000051
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Fabricate per IPC-6011 & IPC-6012 CLASS 2",
+   "content": "Fabricate per IPC-6011 & IPC-6012 CLASS 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#9",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     71.64289900000051,
+     660.9634020000004,
+     79.14289900000051
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Inspect per IPC-A-600 CLASS 2",
+   "content": "Inspect per IPC-A-600 CLASS 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#10",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     6.1275,
+     83.18215999999995,
+     11.870980000000001,
+     93.51216
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#11",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     80.26789900000051,
+     621.8284020000004,
+     87.76789900000045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Test per IPC-TM-650",
+   "content": "Test per IPC-TM-650",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#12",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     830.0173000000001,
+     83.18215999999995,
+     835.7607800000001,
+     93.51216
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#13",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     97.51789900000045,
+     642.6559020000004,
+     105.01789900000045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* PCB has 2 copper layers",
+   "content": "* PCB has 2 copper layers",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#14",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     106.14289900000045,
+     775.8334020000002,
+     113.64289900000045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* Copper thicknesses are finished and include base foil plus Cu",
+   "content": "* Copper thicknesses are finished and include base foil plus Cu",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#15",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     114.76789900000045,
+     635.5309020000005,
+     122.26789900000045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "plating on plated layers.",
+   "content": "plating on plated layers.",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#16",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     123.39289900000045,
+     659.0884020000005,
+     130.89289900000045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* PCB thickness: 63mil +/- 3mil",
+   "content": "* PCB thickness: 63mil +/- 3mil",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#17",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     132.01789900000045,
+     673.8709020000005,
+     139.51789900000045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* Min. trace width/clearance: 5/5mil",
+   "content": "* Min. trace width/clearance: 5/5mil",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#18",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     140.64289900000045,
+     664.2334020000005,
+     148.14289900000045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* Min. hole drill/ring: 10mil/20mil",
+   "content": "* Min. hole drill/ring: 10mil/20mil",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#19",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     149.26789900000045,
+     778.3159020000002,
+     156.76789900000045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* Soldermask gang relief is allowed for pads in same footprint, if",
+   "content": "* Soldermask gang relief is allowed for pads in same footprint, if",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#20",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     157.89289900000045,
+     615.1234020000005,
+     165.39289900000045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "footprint is NSMD.",
+   "content": "footprint is NSMD.",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#21",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     166.51789900000045,
+     735.0334020000004,
+     174.01789900000045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* Silkscreen, non-conductive epoxy ink, color: white",
+   "content": "* Silkscreen, non-conductive epoxy ink, color: white",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#22",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     175.14289900000045,
+     771.3259020000003,
+     182.64289900000045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* Remove slikscreen as needed to prevent ink on any exposed",
+   "content": "* Remove slikscreen as needed to prevent ink on any exposed",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#23",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     183.76789900000045,
+     574.7659020000006,
+     191.26789900000045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "copper",
+   "content": "copper",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#24",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     192.39289900000045,
+     627.2134020000004,
+     199.89289900000045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* Surface finish: ENIG",
+   "content": "* Surface finish: ENIG",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#25",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     201.01789900000045,
+     703.1959020000005,
+     208.51789900000045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* Hole dimensions are finished size, +/-3mil",
+   "content": "* Hole dimensions are finished size, +/-3mil",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#26",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     209.64289900000045,
+     707.7784020000005,
+     217.14289900000045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* Linear board dimension tolerance: +/-10mil",
+   "content": "* Linear board dimension tolerance: +/-10mil",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#27",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     218.26789900000045,
+     780.0109020000002,
+     225.76789900000045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* Bow, twist, warp not to exceed 0.75% of greatest diagonal span",
+   "content": "* Bow, twist, warp not to exceed 0.75% of greatest diagonal span",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#28",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     6.1275,
+     223.00106,
+     11.870980000000001,
+     233.33105999999998
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#29",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     830.0173000000001,
+     223.00106,
+     835.7607800000001,
+     233.33105999999998
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#30",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     226.89289900000045,
+     765.3859020000003,
+     234.39289900000045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* PCB shall be UL Recognized printed wiring board (ZPMV2),",
+   "content": "* PCB shall be UL Recognized printed wiring board (ZPMV2),",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#31",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     235.51789900000045,
+     673.8634020000005,
+     243.01789900000045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "minimum flammability rating 94V-0",
+   "content": "minimum flammability rating 94V-0",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#32",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     244.14289900000045,
+     783.7834020000003,
+     251.64289900000045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* PCB shall be marked with fabricator company or trade name, UL",
+   "content": "* PCB shall be marked with fabricator company or trade name, UL",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#33",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     252.76789900000045,
+     751.2784020000003,
+     260.26789900000045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "mark, and date code using legend ink on secondary side",
+   "content": "mark, and date code using legend ink on secondary side",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#34",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     261.39289900000045,
+     771.7009020000003,
+     268.89289900000045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* All PCBs shall be electrically tested for opens and shorts per",
+   "content": "* All PCBs shall be electrically tested for opens and shorts per",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#35",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     549.7834020000005,
+     270.01789900000045,
+     752.9734020000002,
+     277.51789900000045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "gerber. Test marking shall be marked on secondard side.",
+   "content": "gerber. Test marking shall be marked on secondard side.",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#36",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     234.00000200000045,
+     304.35562800000037,
+     309.9870020000005,
+     313.35562800000037
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Layer 2 (Scale 5:2)",
+   "content": "Layer 2 (Scale 5:2)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#37",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     6.1275,
+     362.81996,
+     11.870980000000001,
+     373.14995999999996
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#38",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     830.0173000000001,
+     362.81996,
+     835.7607800000001,
+     373.14995999999996
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#39",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     6.127500000000055,
+     502.63886,
+     11.870980000000056,
+     512.9688600000001
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#40",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     830.0173000000001,
+     502.63886,
+     835.7607800000001,
+     512.9688600000001
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#41",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     487.85160200000047,
+     510.09159900000043,
+     544.2211020000004,
+     519.0915990000004
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Title: NG6013",
+   "content": "Title: NG6013",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#42",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     605.4502020000004,
+     524.6365990000004,
+     625.4527020000004,
+     532.1365990000004
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "R3M2",
+   "content": "R3M2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#43",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     488.0268020000005,
+     528.9175990000005,
+     602.9261020000005,
+     536.4175990000005
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Number: Revision:",
+   "content": "Number: Revision:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#44",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     605.4502020000004,
+     533.2615990000004,
+     614.6152020000004,
+     540.7615990000004
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E3",
+   "content": "E3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#45",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     487.98280200000045,
+     546.9175990000005,
+     720.4192520000005,
+     554.4490990000004
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Date:03/08/2022 Sheet:1 of 3 PROPRIETARY AND CONFIDENTIAL",
+   "content": "Date:03/08/2022 Sheet:1 of 3 PROPRIETARY AND CONFIDENTIAL",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#46",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     630.3765020000005,
+     559.3282990000005,
+     822.3795020000005,
+     564.5782990000005
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "THE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY",
+   "content": "THE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#47",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     487.89260200000047,
+     564.8336990000004,
+     817.1610020000005,
+     572.4175990000005
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Drawn by: Nejc Gostincar OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR",
+   "content": "Drawn by: Nejc Gostincar OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#48",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     630.3765020000005,
+     571.4032990000005,
+     801.9675020000005,
+     576.6532990000005
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "AS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.",
+   "content": "AS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#49",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     95.144,
+     581.54836,
+     102.02378,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#50",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     256.3219,
+     581.54836,
+     263.20168,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#51",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     417.2149,
+     581.54836,
+     424.67316,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#52",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     578.3928,
+     581.54836,
+     585.85106,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#53",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     739.8557999999999,
+     581.54836,
+     746.7355799999999,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#54",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     18.0,
+     18.0,
+     823.89,
+     577.276
+    ],
+    "unit": "pt"
+   },
+   "type": "table",
+   "quote": "FABRICATION NOTES:\nLayer 1 (Scale 5:2)\nFabricate per IPC-6011 & IPC-6012 CLASS 2\nInspect per IPC-A-600 CLASS 2\nTest per IPC-TM-650\n* PCB has 2 copper layers\n* Copper thicknesses are finished and include base foil plus Cu\nplating on plated layers.\n* PCB thickness: 63mil +/- 3mil\n* Min. trace width/clearance: 5/5mil\n* Min. hole drill/ring: 10mil/20mil\n* Soldermask gang relief is allowed for pads in same footprint, if\nfootprint is NSMD.\n* Silkscreen, non-conductive epoxy ink, color: white\n* Remove slikscreen as needed to prevent ink on any exposed\ncopper\n* Surface finish: ENIG\n* Hole dimensions are finished size, +/-3mil\n* Linear board dimension tolerance: +/-10mil\n* Bow, twist, warp not to exceed 0.75% of greatest diagonal span\n* PCB shall be UL Recognized printed wiring board (ZPMV2),\nminimum flammability rating 94V-0\n* PCB shall be marked with fabricator company or trade name, UL\nmark, and date code using legend ink on secondary side\n* All PCBs shall be electrically tested for opens and shorts per\ngerber. Test marking shall be marked on secondard side.\nLayer 2 (Scale 5:2)\nTitle: NG6013\nR3M2\nNumber: Revision:\nE3\nDate:03/08/2022 Sheet:1 of 3 PROPRIETARY AND CONFIDENTIAL\nTHE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY\nDrawn by: Nejc Gostincar OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR\nAS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.\t\t\n\tTitle: NG6013\tPROPRIETARY AND CONFIDENTIAL\nTHE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY\nOF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR\nAS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.\n\tR3M2\nNumber: Revision:\nE3\nDate:03/08/2022 Sheet:1 of 3\nDrawn by: Nejc Gostincar\t",
+   "content": [
+    [
+     "FABRICATION NOTES:\nLayer 1 (Scale 5:2)\nFabricate per IPC-6011 & IPC-6012 CLASS 2\nInspect per IPC-A-600 CLASS 2\nTest per IPC-TM-650\n* PCB has 2 copper layers\n* Copper thicknesses are finished and include base foil plus Cu\nplating on plated layers.\n* PCB thickness: 63mil +/- 3mil\n* Min. trace width/clearance: 5/5mil\n* Min. hole drill/ring: 10mil/20mil\n* Soldermask gang relief is allowed for pads in same footprint, if\nfootprint is NSMD.\n* Silkscreen, non-conductive epoxy ink, color: white\n* Remove slikscreen as needed to prevent ink on any exposed\ncopper\n* Surface finish: ENIG\n* Hole dimensions are finished size, +/-3mil\n* Linear board dimension tolerance: +/-10mil\n* Bow, twist, warp not to exceed 0.75% of greatest diagonal span\n* PCB shall be UL Recognized printed wiring board (ZPMV2),\nminimum flammability rating 94V-0\n* PCB shall be marked with fabricator company or trade name, UL\nmark, and date code using legend ink on secondary side\n* All PCBs shall be electrically tested for opens and shorts per\ngerber. Test marking shall be marked on secondard side.\nLayer 2 (Scale 5:2)\nTitle: NG6013\nR3M2\nNumber: Revision:\nE3\nDate:03/08/2022 Sheet:1 of 3 PROPRIETARY AND CONFIDENTIAL\nTHE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY\nDrawn by: Nejc Gostincar OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR\nAS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.",
+     null,
+     null
+    ],
+    [
+     null,
+     "Title: NG6013",
+     "PROPRIETARY AND CONFIDENTIAL\nTHE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY\nOF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR\nAS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED."
+    ],
+    [
+     null,
+     "R3M2\nNumber: Revision:\nE3\nDate:03/08/2022 Sheet:1 of 3\nDrawn by: Nejc Gostincar",
+     null
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#55",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     548.7429606119791,
+     260.4583333333333,
+     773.2479654947916,
+     270.1832275390625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "*AllPCBsshallbeelectricallytestedforopens andshortsper",
+   "content": "*AllPCBsshallbeelectricallytestedforopens andshortsper",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#56",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     662.4808349609375,
+     506.1178792317708,
+     792.7701822916666,
+     542.0577392578125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "LUXonis",
+   "content": "LUXonis",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#57",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     487.6300455729167,
+     509.9232991536458,
+     506.3034261067708,
+     518.8025309244791
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Title:",
+   "content": "Title:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#58",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     510.1230061848958,
+     509.9232991536458,
+     545.7721761067709,
+     518.8025309244791
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "NG6013",
+   "content": "NG6013",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#59",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     486.3568522135417,
+     526.8361409505209,
+     518.6108805338541,
+     537.8295491536459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Number:",
+   "content": "Number:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#60",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     570.3870849609375,
+     526.8361409505209,
+     605.1875,
+     537.8295491536459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Revision:",
+   "content": "Revision:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#61",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     487.6300455729167,
+     546.2859700520834,
+     546.1965738932291,
+     554.7423909505209
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Date:03/08/2022",
+   "content": "Date:03/08/2022",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#62",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     558.9284261067709,
+     545.8631591796875,
+     610.7046305338541,
+     554.319580078125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Sheet:1of3",
+   "content": "Sheet:1of3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#63",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     630.226806640625,
+     546.2859700520834,
+     721.04736328125,
+     553.0511067708334
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "PROPRIETARYAND CONFIDENTIAL",
+   "content": "PROPRIETARYAND CONFIDENTIAL",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#64",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     487.6300455729167,
+     564.4673258463541,
+     575.0554606119791,
+     572.9237467447916
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Drawnby:Nejc Gostincar",
+   "content": "Drawnby:Nejc Gostincar",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#65",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 1,
+    "bbox": [
+     630.226806640625,
+     564.89013671875,
+     819.0826822916666,
+     571.6552734375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTIONIN PART OR",
+   "content": "OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTIONIN PART OR",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#66",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     95.144,
+     4.272759999999948,
+     102.02378,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#67",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     256.3219,
+     4.272759999999948,
+     263.20168,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#68",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     417.2149,
+     4.272759999999948,
+     424.67316,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#69",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     578.3928,
+     4.272759999999948,
+     585.85106,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#70",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     739.8557999999999,
+     4.272759999999948,
+     746.7355799999999,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#71",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     6.1275,
+     83.18215999999995,
+     11.870980000000001,
+     93.51216
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#72",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     830.0173000000001,
+     83.18215999999995,
+     835.7607800000001,
+     93.51216
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#73",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     6.1275,
+     223.00106,
+     11.870980000000001,
+     233.33105999999998
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#74",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     166.509913,
+     222.03002700000002,
+     246.519913,
+     231.03002700000002
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Layer Stack Legend",
+   "content": "Layer Stack Legend",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#75",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     830.0173000000001,
+     223.00106,
+     835.7607800000001,
+     233.33105999999998
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#76",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     418.775613,
+     233.88002699999998,
+     751.576113,
+     242.88002699999998
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Layer Thickness Type Gerber Df Dk",
+   "content": "Layer Thickness Type Gerber Df Dk",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#77",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     418.7756129999999,
+     247.40592700000002,
+     755.1626129999999,
+     257.905927
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Top Solder Mask 0.39mil(0.010mm) Solder Mask GTS 3,5",
+   "content": "Top Solder Mask 0.39mil(0.010mm) Solder Mask GTS 3,5",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#78",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     418.7756129999999,
+     262.305027,
+     697.6176129999999,
+     271.305027
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Layer 1 1.38mil(0.035mm) Signal GTL",
+   "content": "Layer 1 1.38mil(0.035mm) Signal GTL",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#79",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     519.315613,
+     305.516527,
+     755.1626129999999,
+     316.016527
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "59.06mil(1.500mm) Dielectric 0,02 4,3",
+   "content": "59.06mil(1.500mm) Dielectric 0,02 4,3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#80",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     418.7756129999999,
+     353.683627,
+     698.1216129999999,
+     362.683627
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Layer 2 1.38mil(0.035mm) Signal GBL",
+   "content": "Layer 2 1.38mil(0.035mm) Signal GBL",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#81",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     6.1275,
+     362.81996,
+     11.870980000000001,
+     373.14995999999996
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#82",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     830.0173000000001,
+     362.81996,
+     835.7607800000001,
+     373.14995999999996
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#83",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     418.7756129999999,
+     367.209527,
+     755.1626129999999,
+     377.709527
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Bottom Solder Mask 0.39mil(0.010mm) Solder Mask GBS 3,5",
+   "content": "Bottom Solder Mask 0.39mil(0.010mm) Solder Mask GBS 3,5",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#84",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     415.775613,
+     381.175527,
+     558.245613,
+     390.175527
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Total thickness: 62.60mil(1.590mm)",
+   "content": "Total thickness: 62.60mil(1.590mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#85",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     166.509913,
+     480.15731099999994,
+     206.991913,
+     489.15731099999994
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Drill Table",
+   "content": "Drill Table",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#86",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     169.79341300000002,
+     490.790711,
+     422.63561300000003,
+     499.790711
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Symbol Count Hole Size Plated Hole Tolerance",
+   "content": "Symbol Count Hole Size Plated Hole Tolerance",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#87",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     6.127500000000055,
+     502.63886,
+     11.870980000000056,
+     512.9688600000001
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#88",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     206.370313,
+     503.357711,
+     355.046213,
+     512.357711
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "34 7.99mil(0.203mm) Plated",
+   "content": "34 7.99mil(0.203mm) Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#89",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     830.0173000000001,
+     502.63886,
+     835.7607800000001,
+     512.9688600000001
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#90",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     487.8199,
+     510.1790000000002,
+     544.1893,
+     519.1790000000002
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Title: NG6013",
+   "content": "Title: NG6013",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#91",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     206.370313,
+     515.9246109999999,
+     355.046213,
+     524.9246109999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4 23.62mil(0.600mm) Plated",
+   "content": "4 23.62mil(0.600mm) Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#92",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     605.4184,
+     524.7240000000002,
+     625.4209,
+     532.2240000000002
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "R3M2",
+   "content": "R3M2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#93",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     206.370313,
+     528.491511,
+     355.046213,
+     537.491511
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "12 39.37mil(1.000mm) Plated",
+   "content": "12 39.37mil(1.000mm) Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#94",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     487.99510000000004,
+     529.0051000000001,
+     602.8944,
+     536.5051000000001
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Number: Revision:",
+   "content": "Number: Revision:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#95",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     605.4184,
+     533.3490000000002,
+     614.5834,
+     540.8490000000002
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E3",
+   "content": "E3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#96",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     206.370313,
+     539.408411,
+     238.860313,
+     548.408411
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "50 Total",
+   "content": "50 Total",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#97",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     487.9511,
+     547.0051000000001,
+     720.3874500000001,
+     554.5365000000002
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Date:03/08/2022 Sheet:2 of 3 PROPRIETARY AND CONFIDENTIAL",
+   "content": "Date:03/08/2022 Sheet:2 of 3 PROPRIETARY AND CONFIDENTIAL",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#98",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     630.3447000000001,
+     559.4157,
+     822.3477,
+     564.6657
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "THE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY",
+   "content": "THE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#99",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     487.8609,
+     564.9211000000001,
+     817.1292000000001,
+     572.5051000000001
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Drawn by: Nejc Gostincar OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR",
+   "content": "Drawn by: Nejc Gostincar OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#100",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     630.3447000000001,
+     571.4907000000001,
+     801.9357000000001,
+     576.7407000000001
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "AS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.",
+   "content": "AS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#101",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     95.144,
+     581.54836,
+     102.02378,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#102",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     256.3219,
+     581.54836,
+     263.20168,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#103",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     417.2149,
+     581.54836,
+     424.67316,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#104",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     578.3928,
+     581.54836,
+     585.85106,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#105",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     739.8557999999999,
+     581.54836,
+     746.7355799999999,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#106",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     18.0,
+     18.0,
+     823.89,
+     577.276
+    ],
+    "unit": "pt"
+   },
+   "type": "table",
+   "quote": "Layer Stack Legend\nLayer Thickness Type Gerber Df Dk\nTop Solder Mask 0.39mil(0.010mm) Solder Mask GTS 3,5\nLayer 1 1.38mil(0.035mm) Signal GTL\n59.06mil(1.500mm) Dielectric 0,02 4,3\nLayer 2 1.38mil(0.035mm) Signal GBL\nBottom Solder Mask 0.39mil(0.010mm) Solder Mask GBS 3,5\nTotal thickness: 62.60mil(1.590mm)\nDrill Table\nSymbol Count Hole Size Plated Hole Tolerance\n34 7.99mil(0.203mm) Plated\nTitle: NG6013\n4 23.62mil(0.600mm) Plated\nR3M2\n12 39.37mil(1.000mm) Plated Number: Revision:\nE3\n50 Total\nDate:03/08/2022 Sheet:2 of 3 PROPRIETARY AND CONFIDENTIAL\nTHE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY\nDrawn by: Nejc Gostincar OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR\nAS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.\t\t\n\tTitle: NG6013\tPROPRIETARY AND CONFIDENTIAL\nTHE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY\nOF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR\nAS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.\n\tR3M2\nNumber: Revision:\nE3\nDate:03/08/2022 Sheet:2 of 3\nDrawn by: Nejc Gostincar\t",
+   "content": [
+    [
+     "Layer Stack Legend\nLayer Thickness Type Gerber Df Dk\nTop Solder Mask 0.39mil(0.010mm) Solder Mask GTS 3,5\nLayer 1 1.38mil(0.035mm) Signal GTL\n59.06mil(1.500mm) Dielectric 0,02 4,3\nLayer 2 1.38mil(0.035mm) Signal GBL\nBottom Solder Mask 0.39mil(0.010mm) Solder Mask GBS 3,5\nTotal thickness: 62.60mil(1.590mm)\nDrill Table\nSymbol Count Hole Size Plated Hole Tolerance\n34 7.99mil(0.203mm) Plated\nTitle: NG6013\n4 23.62mil(0.600mm) Plated\nR3M2\n12 39.37mil(1.000mm) Plated Number: Revision:\nE3\n50 Total\nDate:03/08/2022 Sheet:2 of 3 PROPRIETARY AND CONFIDENTIAL\nTHE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY\nDrawn by: Nejc Gostincar OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR\nAS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.",
+     null,
+     null
+    ],
+    [
+     null,
+     "Title: NG6013",
+     "PROPRIETARY AND CONFIDENTIAL\nTHE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY\nOF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR\nAS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED."
+    ],
+    [
+     null,
+     "R3M2\nNumber: Revision:\nE3\nDate:03/08/2022 Sheet:2 of 3\nDrawn by: Nejc Gostincar",
+     null
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#107",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     416.7560628255208,
+     232.1292521158854,
+     443.4929606119792,
+     245.23673502604166
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Layer",
+   "content": "Layer",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#108",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     517.7620849609375,
+     231.7064412434896,
+     561.8992106119791,
+     244.3910929361979
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Thickness",
+   "content": "Thickness",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#109",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     614.5242106119791,
+     232.55208333333334,
+     637.4415283203125,
+     244.81392415364584
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Type",
+   "content": "Type",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#110",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     679.8810628255209,
+     232.55208333333334,
+     725.2913411458334,
+     242.6998087565104
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Gerber Df",
+   "content": "Gerber Df",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#111",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     739.7207845052084,
+     232.55208333333334,
+     753.3014322916666,
+     243.12261962890625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Dk",
+   "content": "Dk",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#112",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     416.7560628255208,
+     246.92801920572916,
+     499.0887044270833,
+     258.34421793619794
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Top Solder Mask",
+   "content": "Top Solder Mask",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#113",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     518.6108805338541,
+     246.50520833333334,
+     604.7631022135416,
+     257.92138671875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "0.39mil(0.010mm)",
+   "content": "0.39mil(0.010mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#114",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     614.9486083984375,
+     246.50520833333334,
+     702.7984212239584,
+     257.4985758463542
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Solder Mask GTS",
+   "content": "Solder Mask GTS",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#115",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     738.8719889322916,
+     245.6595662434896,
+     757.1210123697916,
+     258.76702880859375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3,5",
+   "content": "3,5",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#116",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     415.4828694661458,
+     260.03550211588544,
+     450.2832845052083,
+     272.72015380859375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Layer 1",
+   "content": "Layer 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#117",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     518.6108805338541,
+     260.8811442057292,
+     593.304443359375,
+     272.29734293619794
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1.38mil(0.035mm)",
+   "content": "1.38mil(0.035mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#118",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     614.0998128255209,
+     260.03550211588544,
+     642.5342610677084,
+     272.29734293619794
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": " Signal",
+   "content": " Signal",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#119",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     679.4566650390625,
+     260.4583333333333,
+     699.4032389322916,
+     271.87451171875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GTL",
+   "content": "GTL",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#120",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     519.4596761067709,
+     304.0089925130208,
+     659.9344889322916,
+     315.84800211588544
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "59.06mil(1.500mm)Dielectric",
+   "content": "59.06mil(1.500mm)Dielectric",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#121",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     713.8326822916666,
+     304.4318033854167,
+     757.1210123697916,
+     316.2708333333333
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "0,02 4,3",
+   "content": "0,02 4,3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#122",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     417.6048583984375,
+     352.6335042317708,
+     449.85888671875,
+     363.2040608723958
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Layer 2",
+   "content": "Layer 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#123",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     518.1864827473959,
+     351.3650309244792,
+     592.4556477864584,
+     363.6268717447917
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1.38mil(0.035mm)",
+   "content": "1.38mil(0.035mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#124",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     614.9486083984375,
+     351.7878824869792,
+     642.5342610677084,
+     364.0497233072917
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Signal",
+   "content": "Signal",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#125",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     679.4566650390625,
+     351.7878824869792,
+     699.4032389322916,
+     362.78125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GBL",
+   "content": "GBL",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#126",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     738.023193359375,
+     364.4725341796875,
+     758.3941243489584,
+     379.2712809244792
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3,5",
+   "content": "3,5",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#127",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     416.7560628255208,
+     366.5866292317708,
+     603.914306640625,
+     377.5799967447917
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "BottomSolder Mask0.39mil(0.010mm)",
+   "content": "BottomSolder Mask0.39mil(0.010mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#128",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     616.2217610677084,
+     367.0094401041667,
+     702.3740234375,
+     376.734375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "SolderMaskGBS",
+   "content": "SolderMaskGBS",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#129",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     168.4848836263021,
+     489.6278483072917,
+     205.8316446940104,
+     501.0440266927083
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Symbol",
+   "content": "Symbol",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#130",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     200.31451416015625,
+     490.0506591796875,
+     232.9929402669271,
+     500.1983642578125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Count",
+   "content": "Count",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#131",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     243.60282389322916,
+     490.0506591796875,
+     285.19354248046875,
+     500.1983642578125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Hole Size",
+   "content": "Hole Size",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#132",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     328.0574544270833,
+     489.6278483072917,
+     357.76513671875,
+     499.7755533854167
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Plated ",
+   "content": "Plated ",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#133",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     359.8870849609375,
+     490.0506591796875,
+     424.3951822916667,
+     499.7755533854167
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Hole Tolerance",
+   "content": "Hole Tolerance",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#134",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     204.98286946614584,
+     501.8896484375,
+     218.13911946614584,
+     512.8830159505209
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "34",
+   "content": "34",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#135",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     244.45161946614584,
+     501.8896484375,
+     319.14516194661456,
+     512.8830159505209
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "7.99mil(0.203mm)",
+   "content": "7.99mil(0.203mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#136",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     328.0574544270833,
+     501.8896484375,
+     356.491943359375,
+     512.460205078125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Plated",
+   "content": "Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#137",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     487.2056477864583,
+     509.9232991536458,
+     508.4254150390625,
+     518.8025309244791
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Title:",
+   "content": "Title:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#138",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     509.6986083984375,
+     509.9232991536458,
+     545.3477783203125,
+     518.8025309244791
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "NG6013",
+   "content": "NG6013",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#139",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     244.87601725260416,
+     514.5743408203125,
+     323.3891194661458,
+     525.5677083333334
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "23.62mil(0.600mm)",
+   "content": "23.62mil(0.600mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#140",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     328.0574544270833,
+     514.1514892578125,
+     356.491943359375,
+     524.7220458984375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Plated",
+   "content": "Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#141",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     666.7248128255209,
+     511.1917317708333,
+     698.9788411458334,
+     536.98388671875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "L",
+   "content": "L",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#142",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     205.40726725260416,
+     515.4199625651041,
+     212.6219685872396,
+     524.7220458984375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#143",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     740.569580078125,
+     513.3058675130209,
+     787.6774088541666,
+     531.0643717447916
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "onis",
+   "content": "onis",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#144",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     205.40726725260416,
+     527.2589925130209,
+     218.13911946614584,
+     538.2523600260416
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "12",
+   "content": "12",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#145",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     244.45161946614584,
+     527.2589925130209,
+     323.3891194661458,
+     538.2523600260416
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "39.37mil(1.000mm)",
+   "content": "39.37mil(1.000mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#146",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     328.0574544270833,
+     527.2589925130209,
+     356.491943359375,
+     537.8295491536459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Plated",
+   "content": "Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#147",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     486.78125,
+     527.6818033854166,
+     517.7620849609375,
+     536.5610758463541
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Number:",
+   "content": "Number:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#148",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     569.9626871744791,
+     525.1448567708334,
+     608.1582845052084,
+     539.9436442057291
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Revision:",
+   "content": "Revision:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#149",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     487.2056477864583,
+     545.8631591796875,
+     545.3477783203125,
+     554.319580078125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Date:03/08/2022",
+   "content": "Date:03/08/2022",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#150",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     558.9284261067709,
+     545.4403076171875,
+     611.1290283203125,
+     555.1652425130209
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Sheet:2 of 3",
+   "content": "Sheet:2 of 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#151",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     630.226806640625,
+     546.7087809244791,
+     720.6229654947916,
+     553.4739583333334
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "PROPRIETARYANDCONFIDENTIAL",
+   "content": "PROPRIETARYANDCONFIDENTIAL",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#152",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     488.054443359375,
+     564.4673258463541,
+     574.2066650390625,
+     572.9237467447916
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Drawnby:NejcGostincar",
+   "content": "Drawnby:NejcGostincar",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#153",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     629.8024088541666,
+     564.0444742838541,
+     819.0826822916666,
+     572.078125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "OFLUXONISHOLDINGCORPORATION.ANYREPRODUCTIONINPARTOR",
+   "content": "OFLUXONISHOLDINGCORPORATION.ANYREPRODUCTIONINPARTOR",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#154",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 2,
+    "bbox": [
+     165.66666666666666,
+     488.6666666666667,
+     426.6666666666667,
+     549.6666666666666
+    ],
+    "unit": "pt",
+    "symbol_images": [
+     {
+      "row": 2,
+      "column": 1,
+      "bbox": [
+       167.0,
+       501.6666666666667,
+       202.33333333333334,
+       513.0
+      ],
+      "png": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAiCAIAAAA4SNvBAAACfElEQVR4nO2Zu6riQBjHJ7oqFtpaWChYCYKFtXhBRS2DPoGKELHQJ7CyF9SkFRRBFHwB02gKsfOCsfT6AKYwgiQHNrtBXI8cM4ct5syvy1yaH//5mG9CLBYLgNGKTvNODNYHC04fFFjf/9Uny3Kr1RJF8a1d5/O51+sB5NCir16vRyKRdrv9FYmCIDAME41GG40GQI639el0unK57HK5ZrNZIpF4IVERl0wmt9utzWarVCoAObTUPpIkD4dDLpdrNptPJaridrtdu92ORCImkykYDALkILRdm7vd7mQyUc7jer1mGGY+n2cymXg83u/3O52O3+/P5/MOh0OW5XQ6XSgUQqEQQA6N+q7XazKZrNVqHo9HGVEkchwXi8UUccr4aDRiGKbX6xEEAZBDo76HAKpcLhez2ax+oh09qHsfSZI8zy+Xy/vBe3cAAJZlCYJAsurB6jOZTNlslqbpzxbIskzTNEVRSB7bb+g6SJJcrVYcxz2d7ff7t9sN4ejB6jMYDGaz+XQ6PZ09Ho9WqxXh6MHqY1nWYrGkUqmnsxRFnU6nh+KIGNr1SZL0urQZjcbXxfFH62NZVq/XBwKBF2tIktxsNggHUPdd0RMEgabpQCBw38AhH0AdfPSEvx3ufr+vVCoPXTDaAdTSdUiSlE6ni8Wiz+fr/EbtcJUF911wKpUaDofj8Rg/WP2BZVkAAM/z6ptKtVpV3QEA3G53rVZT32NEUfy3P/mh6ZNlORQKiaIYDofvE/cZShKn06ndbh8MBgAtfr27QZIkr9dbKpWcTudX1itJnM/nrVYLIIf2FxcM/tMGC/5RCQXWBwXWBwXWBwXWBwXWBwXWB2D4AF0AXcxKg1YAAAAAAElFTkSuQmCC",
+      "rejected_ocr": []
+     },
+     {
+      "row": 3,
+      "column": 1,
+      "bbox": [
+       167.0,
+       514.3333333333334,
+       202.33333333333334,
+       525.6666666666666
+      ],
+      "png": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAiCAIAAAA4SNvBAAABPUlEQVR4nO3ZMY5FUBSA4ft4ohUJdkBjBwqxCQvQKF6itwWlsB3RqHUKtQ5RICGumGSKySQqTjJvct/52pNT+MON8MjznKC7uNubCPNB4d0HgvlAnlcXKKW+76uqemnrOI5pmpIkIR+eb13Xpmk8z7u0tSxLFEWEOc87DzzHWZZ1aWWeZ45j8KBg8JL++933W9d1bdvyPH8ereuq67ooioRd0HxxHFdVJUnSedT3veM4QRAQdkHzaZpmmqbruudRmqaKohCm4dkHgvlAMB8I5gPBfCCY760vLtu2tW1b1/V5NAyDLMuEadB8giAURVGW5Xk0jqNhGIRp0Hyvb+RT4dkHgvn+/OHdti0Mw0sr+75TSglzHjf+82ZZduMzFKXUtm3Cljv50A88+0AwHwjmA8F8IJgPBPOBYD5E3uYL6lxeHZqJ+kAAAAAASUVORK5CYII=",
+      "rejected_ocr": [
+       "回"
+      ]
+     },
+     {
+      "row": 4,
+      "column": 1,
+      "bbox": [
+       167.0,
+       527.0,
+       202.33333333333334,
+       538.3333333333334
+      ],
+      "png": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAiCAIAAAA4SNvBAAAAwUlEQVR4nO3ZMQ6EIBBGYUA67sIFrL27iaVXoTCEiMWeYPgTN8u+r2ZieNFm9Od5OowKw5Mgn4q3T0I+SbQOXNe1rmut1TqYUtr33f15vtZajPE4DtNUKWXbNjcdc76PEGxfvfX8r5jzVq8hn4R8EvJJyCchn4R8EvJJyCchn4R8EvJJyCchn4R87+77lmVpreWcTVO995SSm44f+M9733fv3fwk7+dbmo5sm+erMIwQEvJJyCchn4R8EvJJyAf3NQ+7ICQAeJ4bIQAAAABJRU5ErkJggg==",
+      "rejected_ocr": [
+       "口"
+      ]
+     }
+    ]
+   },
+   "type": "table",
+   "quote": "Symbol\tCount\tHole Size\tPlated\tHole Tolerance\n\t34\t7.99mil(0.203mm)\tPlated\t\n\t4\t23.62mil(0.600mm)\tPlated\t\n\t12\t39.37mil(1.000mm)\tPlated\t\n\t50 Total\t\t\t",
+   "content": [
+    [
+     "Symbol",
+     "Count",
+     "Hole Size",
+     "Plated",
+     "Hole Tolerance"
+    ],
+    [
+     "",
+     "34",
+     "7.99mil(0.203mm)",
+     "Plated",
+     ""
+    ],
+    [
+     "",
+     "4",
+     "23.62mil(0.600mm)",
+     "Plated",
+     ""
+    ],
+    [
+     "",
+     "12",
+     "39.37mil(1.000mm)",
+     "Plated",
+     ""
+    ],
+    [
+     "",
+     "50 Total",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#155",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     95.144,
+     4.272759999999948,
+     102.02378,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#156",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     256.3219,
+     4.272759999999948,
+     263.20168,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#157",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     417.2149,
+     4.272759999999948,
+     424.67316,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#158",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     578.3928,
+     4.272759999999948,
+     585.85106,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#159",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     739.8557999999999,
+     4.272759999999948,
+     746.7355799999999,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#160",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     6.1275,
+     83.18215999999995,
+     11.870980000000001,
+     93.51216
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#161",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     830.0173000000001,
+     83.18215999999995,
+     835.7607800000001,
+     93.51216
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#162",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     361.4996,
+     88.16150000000005,
+     484.6556,
+     97.16150000000005
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "90 OHM (+/-10%) DIFF PAIRS",
+   "content": "90 OHM (+/-10%) DIFF PAIRS",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#163",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     6.1275,
+     223.00106,
+     11.870980000000001,
+     233.33105999999998
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#164",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     830.0173000000001,
+     223.00106,
+     835.7607800000001,
+     233.33105999999998
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#165",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     6.1275,
+     362.81996,
+     11.870980000000001,
+     373.14995999999996
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#166",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     830.0173000000001,
+     362.81996,
+     835.7607800000001,
+     373.14995999999996
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#167",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     195.581046,
+     396.256045,
+     332.552046,
+     405.256045
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Transmission Line Structure Table",
+   "content": "Transmission Line Structure Table",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#168",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     197.364546,
+     408.389445,
+     619.819446,
+     417.389445
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Target Impedance Trace layer Lower Trace Width Upper Trace Width Gap Reference layers",
+   "content": "Target Impedance Trace layer Lower Trace Width Upper Trace Width Gap Reference layers",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#169",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     197.364546,
+     422.306445,
+     581.8214459999999,
+     431.306445
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "90 Layer 1 5.9mil(0.150mm) 5.9mil(0.150mm) 3.9mil(0.100mm) Layer 2",
+   "content": "90 Layer 1 5.9mil(0.150mm) 5.9mil(0.150mm) 3.9mil(0.100mm) Layer 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#170",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     197.364546,
+     436.223345,
+     581.8214459999999,
+     445.223345
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "90 Layer 2 5.9mil(0.150mm) 5.9mil(0.150mm) 3.9mil(0.100mm) Layer 1",
+   "content": "90 Layer 2 5.9mil(0.150mm) 5.9mil(0.150mm) 3.9mil(0.100mm) Layer 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#171",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     6.127500000000055,
+     502.63886,
+     11.870980000000056,
+     512.9688600000001
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#172",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     830.0173000000001,
+     502.63886,
+     835.7607800000001,
+     512.9688600000001
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#173",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     487.902,
+     510.24900000000025,
+     544.2715000000001,
+     519.2490000000003
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Title: NG6013",
+   "content": "Title: NG6013",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#174",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     605.5006000000001,
+     524.7940000000002,
+     625.5031,
+     532.2940000000002
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "R3M2",
+   "content": "R3M2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#175",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     488.0772,
+     529.0751,
+     602.9765,
+     536.5751
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Number: Revision:",
+   "content": "Number: Revision:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#176",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     605.5006000000001,
+     533.4190000000002,
+     614.6656,
+     540.9190000000002
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E3",
+   "content": "E3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#177",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     488.03319999999997,
+     547.0751,
+     720.4696500000001,
+     554.6065000000002
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Date:03/08/2022 Sheet:3 of 3 PROPRIETARY AND CONFIDENTIAL",
+   "content": "Date:03/08/2022 Sheet:3 of 3 PROPRIETARY AND CONFIDENTIAL",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#178",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     630.4269000000002,
+     559.4857000000002,
+     822.4299000000001,
+     564.7357000000002
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "THE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY",
+   "content": "THE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#179",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     487.943,
+     564.9911000000002,
+     817.2114000000001,
+     572.5751
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Drawn by: Nejc Gostincar OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR",
+   "content": "Drawn by: Nejc Gostincar OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#180",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     630.4269000000002,
+     571.5607000000002,
+     802.0179000000002,
+     576.8107000000002
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "AS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.",
+   "content": "AS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#181",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     95.144,
+     581.54836,
+     102.02378,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#182",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     256.3219,
+     581.54836,
+     263.20168,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#183",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     417.2149,
+     581.54836,
+     424.67316,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#184",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     578.3928,
+     581.54836,
+     585.85106,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#185",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     739.8557999999999,
+     581.54836,
+     746.7355799999999,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#186",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     18.0,
+     18.0,
+     823.89,
+     577.276
+    ],
+    "unit": "pt"
+   },
+   "type": "table",
+   "quote": "90 OHM (+/-10%) DIFF PAIRS\nTransmission Line Structure Table\nTarget Impedance Trace layer Lower Trace Width Upper Trace Width Gap Reference layers\n90 Layer 1 5.9mil(0.150mm) 5.9mil(0.150mm) 3.9mil(0.100mm) Layer 2\n90 Layer 2 5.9mil(0.150mm) 5.9mil(0.150mm) 3.9mil(0.100mm) Layer 1\nTitle: NG6013\nR3M2\nNumber: Revision:\nE3\nDate:03/08/2022 Sheet:3 of 3 PROPRIETARY AND CONFIDENTIAL\nTHE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY\nDrawn by: Nejc Gostincar OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR\nAS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.\t\t\n\tTitle: NG6013\tPROPRIETARY AND CONFIDENTIAL\nTHE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY\nOF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR\nAS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.\n\tR3M2\nNumber: Revision:\nE3\nDate:03/08/2022 Sheet:3 of 3\nDrawn by: Nejc Gostincar\t",
+   "content": [
+    [
+     "90 OHM (+/-10%) DIFF PAIRS\nTransmission Line Structure Table\nTarget Impedance Trace layer Lower Trace Width Upper Trace Width Gap Reference layers\n90 Layer 1 5.9mil(0.150mm) 5.9mil(0.150mm) 3.9mil(0.100mm) Layer 2\n90 Layer 2 5.9mil(0.150mm) 5.9mil(0.150mm) 3.9mil(0.100mm) Layer 1\nTitle: NG6013\nR3M2\nNumber: Revision:\nE3\nDate:03/08/2022 Sheet:3 of 3 PROPRIETARY AND CONFIDENTIAL\nTHE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY\nDrawn by: Nejc Gostincar OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR\nAS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.",
+     null,
+     null
+    ],
+    [
+     null,
+     "Title: NG6013",
+     "PROPRIETARY AND CONFIDENTIAL\nTHE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY\nOF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR\nAS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED."
+    ],
+    [
+     null,
+     "R3M2\nNumber: Revision:\nE3\nDate:03/08/2022 Sheet:3 of 3\nDrawn by: Nejc Gostincar",
+     null
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#187",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     195.581046,
+     405.550545,
+     621.630046,
+     447.3015450000001
+    ],
+    "unit": "pt"
+   },
+   "type": "table",
+   "quote": "Target Impedance\tTrace layer\tLower Trace Width\tUpper Trace Width\tGap\tReference layers\n90\tLayer 1\t5.9mil(0.150mm)\t5.9mil(0.150mm)\t3.9mil(0.100mm)\tLayer 2\n90\tLayer 2\t5.9mil(0.150mm)\t5.9mil(0.150mm)\t3.9mil(0.100mm)\tLayer 1",
+   "content": [
+    [
+     "Target Impedance",
+     "Trace layer",
+     "Lower Trace Width",
+     "Upper Trace Width",
+     "Gap",
+     "Reference layers"
+    ],
+    [
+     "90",
+     "Layer 1",
+     "5.9mil(0.150mm)",
+     "5.9mil(0.150mm)",
+     "3.9mil(0.100mm)",
+     "Layer 2"
+    ],
+    [
+     "90",
+     "Layer 2",
+     "5.9mil(0.150mm)",
+     "5.9mil(0.150mm)",
+     "3.9mil(0.100mm)",
+     "Layer 1"
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#188",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     417.6048583984375,
+     145.87357584635416,
+     429.0635172526042,
+     151.79308064778647
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GND",
+   "content": "GND",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#189",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     367.9506022135417,
+     181.81343587239584,
+     376.4385172526042,
+     214.3707275390625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "10 : GND",
+   "content": "10 : GND",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#190",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     471.07861328125,
+     181.390625,
+     479.9909261067708,
+     213.52508544921875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "12 : GND",
+   "content": "12 : GND",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#191",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     196.49495442708334,
+     407.6003824869792,
+     479.5665283203125,
+     418.59375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Target ImpedanceTracelayer|LowerTraceWidthUpperTraceWidth",
+   "content": "Target ImpedanceTracelayer|LowerTraceWidthUpperTraceWidth",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#192",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     476.5957845052083,
+     406.7547200520833,
+     499.5131022135417,
+     419.4393717447917
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Gap",
+   "content": "Gap",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#193",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     550.4405110677084,
+     406.7547200520833,
+     621.3145345052084,
+     418.59375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Reference layers",
+   "content": "Reference layers",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#194",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     195.64617919921875,
+     420.7078450520833,
+     209.226806640625,
+     432.9696858723958
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "90",
+   "content": "90",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#195",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     272.88608805338544,
+     421.1306559244792,
+     305.56451416015625,
+     432.9696858723958
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Layer 1",
+   "content": "Layer 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#196",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     321.6915283203125,
+     421.5535074869792,
+     390.8679606119792,
+     431.7012125651042
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "5.9mil(0.150mm)",
+   "content": "5.9mil(0.150mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#197",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     401.0534261067708,
+     421.5535074869792,
+     470.2298583984375,
+     431.7012125651042
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "5.9mil(0.150mm)",
+   "content": "5.9mil(0.150mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#198",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     479.9909261067708,
+     420.7078450520833,
+     583.5433349609375,
+     432.9696858723958
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3.9mil(0.100mm)|Layer 2",
+   "content": "3.9mil(0.100mm)|Layer 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#199",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     196.070556640625,
+     435.5066324869792,
+     208.80242919921875,
+     446.5
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "90",
+   "content": "90",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#200",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     272.88608805338544,
+     435.0837809244792,
+     306.41330973307294,
+     446.9228108723958
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Layer 2",
+   "content": "Layer 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#201",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     321.6915283203125,
+     435.5066324869792,
+     390.4435628255208,
+     445.6543375651042
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "5.9mil(0.150mm)",
+   "content": "5.9mil(0.150mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#202",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     401.0534261067708,
+     435.5066324869792,
+     470.2298583984375,
+     445.6543375651042
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "5.9mil(0.150mm)",
+   "content": "5.9mil(0.150mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#203",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     479.9909261067708,
+     435.0837809244792,
+     583.1189371744791,
+     446.0771484375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3.9mil(0.100mm)|Layer 1",
+   "content": "3.9mil(0.100mm)|Layer 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#204",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     487.6300455729167,
+     509.9232991536458,
+     506.7278238932292,
+     518.8025309244791
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Title:",
+   "content": "Title:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#205",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     510.1230061848958,
+     509.9232991536458,
+     545.3477783203125,
+     518.8025309244791
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "NG6013",
+   "content": "NG6013",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#206",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     663.3296305338541,
+     507.3863525390625,
+     792.3457845052084,
+     540.7892659505209
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "LUXonis",
+   "content": "LUXonis",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#207",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     486.3568522135417,
+     526.8361409505209,
+     518.6108805338541,
+     537.8295491536459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Number:",
+   "content": "Number:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#208",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     570.8114827473959,
+     526.413330078125,
+     606.0362955729166,
+     538.2523600260416
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Revision:",
+   "content": "Revision:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#209",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     487.6300455729167,
+     546.2859700520834,
+     545.7721761067709,
+     554.7423909505209
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Date:03/08/2022",
+   "content": "Date:03/08/2022",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#210",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     559.7772216796875,
+     546.2859700520834,
+     611.1290283203125,
+     554.7423909505209
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Sheet:3of3",
+   "content": "Sheet:3of3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#211",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     630.226806640625,
+     546.7087809244791,
+     720.6229654947916,
+     553.4739583333334
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "PROPRIETARYAND CONFIDENTIAL",
+   "content": "PROPRIETARYAND CONFIDENTIAL",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#212",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     488.054443359375,
+     564.4673258463541,
+     574.6310628255209,
+     572.9237467447916
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Drawnby:NejcGostincar",
+   "content": "Drawnby:NejcGostincar",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#213",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     630.6512044270834,
+     564.89013671875,
+     818.6582845052084,
+     571.6552734375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR",
+   "content": "OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013.PDF#214",
+   "source": {
+    "file": "NG6013.PDF",
+    "page": 3,
+    "bbox": [
+     195.0,
+     405.0,
+     622.3333333333334,
+     448.0
+    ],
+    "unit": "pt"
+   },
+   "type": "table",
+   "quote": "Target Impedance\tTrace layer\tLower Trace Width\tUpper Trace Width\tGap\tReference layers\n90\tLayer 1\t5.9mil(0.150mm)\t5.9mil(0.150mm)\t3.9mil(0.100mm)\tLayer 2\n90\tLayer 2\t5.9mil(0.150mm)\t5.9mil(0.150mm)\t3.9mil(0.100mm)\tLayer 1",
+   "content": [
+    [
+     "Target Impedance",
+     "Trace layer",
+     "Lower Trace Width",
+     "Upper Trace Width",
+     "Gap",
+     "Reference layers"
+    ],
+    [
+     "90",
+     "Layer 1",
+     "5.9mil(0.150mm)",
+     "5.9mil(0.150mm)",
+     "3.9mil(0.100mm)",
+     "Layer 2"
+    ],
+    [
+     "90",
+     "Layer 2",
+     "5.9mil(0.150mm)",
+     "5.9mil(0.150mm)",
+     "3.9mil(0.100mm)",
+     "Layer 1"
+    ]
+   ],
+   "status": "confirmed"
+  }
+ ]
+}

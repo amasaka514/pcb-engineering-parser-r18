@@ -1,0 +1,2254 @@
+{
+ "file": "13_5_hinge_l_assy_2.dxf",
+ "items": [
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#1",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     46.25,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5E1",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#2",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     91.75,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5E2",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#3",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     20.5,
+     49.2,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5E3",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "5",
+   "content": "5",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#4",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     20.5,
+     99.6,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5E4",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#5",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     20.5,
+     150.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5E5",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#6",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     20.5,
+     200.4,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5E6",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#7",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     46.25,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5E7",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#8",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     20.5,
+     250.8,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5E8",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#9",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     91.75,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5E9",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#10",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     137.25,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5EA",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#11",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     182.75,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5EB",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#12",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     228.25,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5EC",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#13",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     273.75,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5ED",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "F",
+   "content": "F",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#14",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     137.25,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5EE",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#15",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     182.75,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5EF",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#16",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     228.25,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5F0",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#17",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     273.75,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5F1",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "F",
+   "content": "F",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#18",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     319.25,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5F2",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "G",
+   "content": "G",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#19",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     364.75,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5F3",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "H",
+   "content": "H",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#20",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     397.0,
+     49.2,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5F4",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "5",
+   "content": "5",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#21",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     397.0,
+     99.6,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5F5",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#22",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     319.25,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5F6",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "G",
+   "content": "G",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#23",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     364.75,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5F7",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "H",
+   "content": "H",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#24",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     397.0,
+     150.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5F8",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#25",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     397.0,
+     200.4,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5F9",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#26",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     397.0,
+     250.8,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5FA",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#27",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     165.6887160571,
+     62.9052777926,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "26",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "□14.15",
+   "content": "□14.15",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#28",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     179.9524523208,
+     62.9052777926,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "27",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#29",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     230.1634905611,
+     78.3816280544,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "28",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "0.45",
+   "content": "0.45",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#30",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     219.8039959561,
+     80.0008368185,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "29",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "1.75",
+   "content": "1.75",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#31",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     208.2074264853,
+     91.4758728786,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "30",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "□5.85",
+   "content": "□5.85",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#32",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     208.2074264853,
+     103.3396091423,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "31",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.10",
+   "content": "±0.10",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#33",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     200.1668768701,
+     91.5557857339,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "32",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "2.95",
+   "content": "2.95",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#34",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     192.3357433185,
+     91.0124266986,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "33",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "11.55",
+   "content": "11.55",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#35",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     184.133622168,
+     91.1200710792,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "34",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "11.40",
+   "content": "11.40",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#36",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     211.2801715955,
+     129.974111118,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "35",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "□8.50",
+   "content": "□8.50",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#37",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     223.1439078592,
+     129.974111118,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "36",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#38",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     183.3670751701,
+     132.974111118,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "37",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "5.50",
+   "content": "5.50",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#39",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     198.5538100221,
+     125.5543063761,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "38",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "14.00",
+   "content": "14.00",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#40",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     190.7814728804,
+     144.4584465692,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "39",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "90°",
+   "content": "90°",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#41",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     199.4935607925,
+     144.4584465692,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "40",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±1°",
+   "content": "±1°",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#42",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     233.1705257615,
+     153.7609544467,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "41",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "4.60",
+   "content": "4.60",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#43",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     231.4990552876,
+     164.9450893436,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "42",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "6.10",
+   "content": "6.10",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#44",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     213.6654895042,
+     166.4312198256,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "43",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "7.80",
+   "content": "7.80",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#45",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     203.3385098049,
+     166.3661338191,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "44",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "1.80",
+   "content": "1.80",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#46",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     197.1987298576,
+     166.5613918386,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "45",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "3.00",
+   "content": "3.00",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#47",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     191.0589499102,
+     166.5396965031,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "46",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "7.50",
+   "content": "7.50",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#48",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     179.9569818334,
+     172.105471345,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "47",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "Ⓟ9.04",
+   "content": "Ⓟ9.04",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#49",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     179.9569818334,
+     183.9692076087,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "48",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.10",
+   "content": "±0.10",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#50",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     196.019491902,
+     181.3265785734,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "49",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "Ⓟ45.80",
+   "content": "Ⓟ45.80",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#51",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     210.2832281657,
+     181.3265785734,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "50",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.10",
+   "content": "±0.10",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#52",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     235.3599274797,
+     231.8660621537,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "51",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "⌀1.90",
+   "content": "⌀1.90",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#53",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     247.2191917501,
+     231.5403489338,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "52",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#54",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     218.2083364485,
+     225.0951999828,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "53",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "⌀3.30",
+   "content": "⌀3.30",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#55",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     229.9411400761,
+     223.3374863625,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "54",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#56",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     214.9548819089,
+     219.5294041222,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "55",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "⌀5.20",
+   "content": "⌀5.20",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#57",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     223.2872900632,
+     211.0843338155,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "56",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#58",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     232.4664446882,
+     242.9875842237,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "57",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "⌀1.30",
+   "content": "⌀1.30",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#59",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     243.2374230507,
+     247.960939555,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "58",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#60",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     169.5020109191,
+     214.2849023162,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "59",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "⌀3.30",
+   "content": "⌀3.30",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#61",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     180.2009202242,
+     219.4114584524,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "60",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#62",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     164.6669298174,
+     223.5066110266,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "61",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "⌀5.20",
+   "content": "⌀5.20",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#63",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     176.3729376208,
+     225.4347239489,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "62",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#64",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     166.8312017714,
+     205.1013614174,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "63",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "⌀3.30",
+   "content": "⌀3.30",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#65",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     177.0030953877,
+     211.2071634445,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "64",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#66",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     202.9900702422,
+     216.9602846911,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "65",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "2-",
+   "content": "2-",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#67",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     208.6149863605,
+     210.8047782545,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "66",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "⌀1.30",
+   "content": "⌀1.30",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#68",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     216.617964011,
+     202.0468911314,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "67",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#69",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     195.3434478254,
+     211.3480490518,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "68",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "1.40",
+   "content": "1.40",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#70",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     208.6099274319,
+     252.3540277047,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "69",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "4.60",
+   "content": "4.60",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#71",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     209.8414993107,
+     245.8263119454,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "70",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "1.40",
+   "content": "1.40",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#72",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     170.7182867068,
+     242.8263119454,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "71",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "□7.25",
+   "content": "□7.25",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#73",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     182.5820229705,
+     242.8263119454,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "72",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#74",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     198.8882922337,
+     257.6779916121,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "73",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "12.45",
+   "content": "12.45",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#75",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     216.9131799163,
+     257.6779916121,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "74",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "21.45",
+   "content": "21.45",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#76",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     109.66260365,
+     131.5854350823,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "75",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "HIINGE FINISHED PRODUCTS ANGLE IS 105°±3°",
+   "content": "HIINGE FINISHED PRODUCTS ANGLE IS 105°±3°",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#77",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     69.748463761,
+     147.0708490378,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "76",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "□165.8°",
+   "content": "□165.8°",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#78",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     85.6605516731,
+     147.0708490378,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "77",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±1.0°",
+   "content": "±1.0°",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#79",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     70.2372934722,
+     161.7499716201,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "78",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "2.00",
+   "content": "2.00",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#80",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     59.905080786,
+     167.4206871449,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "79",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "⌀2.60",
+   "content": "⌀2.60",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#81",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     65.6911115442,
+     177.777814459,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "80",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#82",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     51.3377532688,
+     170.1974893305,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "81",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "□1.18(Axis center to hole)",
+   "content": "□1.18(Axis center to hole)",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#83",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     53.9613574763,
+     148.8718055437,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "82",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "2.30",
+   "content": "2.30",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#84",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     328.2129755008,
+     144.5933428684,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "83",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "⌀2.60",
+   "content": "⌀2.60",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#85",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     338.9410629491,
+     149.6585553847,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "84",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#86",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     283.7224529014,
+     116.2357205801,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "85",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "⌀2.60",
+   "content": "⌀2.60",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#87",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     290.5272769553,
+     125.9538792395,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "86",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#88",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     290.5431844827,
+     116.3858579348,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "87",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "⌀2.70",
+   "content": "⌀2.70",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#89",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     297.0117443135,
+     126.3310060911,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "88",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#90",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     295.4297802365,
+     109.7459493234,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "89",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "2-",
+   "content": "2-",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#91",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     299.8300508935,
+     116.8288554341,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "90",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "⌀2.70",
+   "content": "⌀2.70",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#92",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     306.0906362934,
+     126.9062215874,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "91",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#93",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     318.987287118,
+     134.2842055747,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "92",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "3.10",
+   "content": "3.10",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#94",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     296.4521901381,
+     152.6791170736,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "93",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "6.00",
+   "content": "6.00",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#95",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     278.0270613302,
+     139.6380019481,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "94",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "Ⓟ22.85",
+   "content": "Ⓟ22.85",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#96",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     278.0270613302,
+     153.9017382118,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "95",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.10",
+   "content": "±0.10",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#97",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     281.0723707216,
+     149.653936014,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "96",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "18.55",
+   "content": "18.55",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#98",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     278.3654764328,
+     166.4754393478,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "97",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "□5.00",
+   "content": "□5.00",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#99",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     290.2292126966,
+     166.4754393478,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "98",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#100",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     309.29663702,
+     175.2161888098,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "99",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "□18.55",
+   "content": "□18.55",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#101",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     309.29663702,
+     189.4799250735,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "100",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#102",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     313.146391191,
+     171.150785232,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "101",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "18.55",
+   "content": "18.55",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#103",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     319.4311714649,
+     171.3157540622,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "102",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "18.55",
+   "content": "18.55",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#104",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     214.605357539,
+     92.522346379,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "103",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "□9.80",
+   "content": "□9.80",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#105",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "xyz": [
+     214.605357539,
+     104.3860826427,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "104",
+    "entity": "TEXT"
+   },
+   "type": "text",
+   "quote": "±0.05",
+   "content": "±0.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#106",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "1038",
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     320.0,
+     276.0,
+     0.0
+    ]
+   },
+   "type": "table",
+   "quote": "REV\tDESCRIPTION OF CHANGE\tREV BY\tDATE\n\t\t\t",
+   "content": [
+    [
+     "REV",
+     "DESCRIPTION OF CHANGE",
+     "REV BY",
+     "DATE"
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#107",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "1039",
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     324.0,
+     60.0,
+     0.0
+    ]
+   },
+   "type": "table",
+   "quote": "\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\tDESIGNED BY\t\t\tDRAWN BY\t\t\n\t\t\t\t\t\t\t\t\n\t\t\tCHECKED BY\t\t\tAPPROVED BY\t\t\nMODEL\t\t\t\t\t\t\t\t\nTHIRD ANGLE PROJECTION\t\t\tISSUED DATE\t\t\t\tSCALE\tUNIT\n\t\t\tJun-27-23\t\t\t\t1.000\tmm\n\t\t\tDRAWING FILE NAME\t\t\t\t\t\n\t\t\tHinge_L_Assy\t\t\t\t\t\n\t\t\tSIZE\tSHEET\t\t\tREVISION\tVERSION\n\t\t\tA3\t2\tOF\t2\t0\t0",
+   "content": [
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "DESIGNED BY",
+     "",
+     "",
+     "DRAWN BY",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "CHECKED BY",
+     "",
+     "",
+     "APPROVED BY",
+     "",
+     ""
+    ],
+    [
+     "MODEL",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "THIRD ANGLE PROJECTION",
+     "",
+     "",
+     "ISSUED DATE",
+     "",
+     "",
+     "",
+     "SCALE",
+     "UNIT"
+    ],
+    [
+     "",
+     "",
+     "",
+     "Jun-27-23",
+     "",
+     "",
+     "",
+     "1.000",
+     "mm"
+    ],
+    [
+     "",
+     "",
+     "",
+     "DRAWING FILE NAME",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "Hinge_L_Assy",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "SIZE",
+     "SHEET",
+     "",
+     "",
+     "REVISION",
+     "VERSION"
+    ],
+    [
+     "",
+     "",
+     "",
+     "A3",
+     "2",
+     "OF",
+     "2",
+     "0",
+     "0"
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_2.dxf#108",
+   "source": {
+    "file": "13_5_hinge_l_assy_2.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "1051",
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     302.0000000915,
+     51.0,
+     0.0
+    ]
+   },
+   "type": "table",
+   "quote": "UNLESS SPECIFIED\nTOLERANCE ARE:\t\t\n\t\t\n300 ABOVE :\t\t±0.20\n300    X    150 :\t\t±0.15\n150    X    50 :\t\t±0.10\n50    X    20 :\t\t±0.075\n20mm BELOW :\t\t±0.05\nANGLES :\t\t±1°\nFLATNESS :\t\t⏥0.20\nCONCENTRICITY :\t\t±0.05",
+   "content": [
+    [
+     "UNLESS SPECIFIED\nTOLERANCE ARE:",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "300 ABOVE :",
+     "",
+     "±0.20"
+    ],
+    [
+     "300    X    150 :",
+     "",
+     "±0.15"
+    ],
+    [
+     "150    X    50 :",
+     "",
+     "±0.10"
+    ],
+    [
+     "50    X    20 :",
+     "",
+     "±0.075"
+    ],
+    [
+     "20mm BELOW :",
+     "",
+     "±0.05"
+    ],
+    [
+     "ANGLES :",
+     "",
+     "±1°"
+    ],
+    [
+     "FLATNESS :",
+     "",
+     "⏥0.20"
+    ],
+    [
+     "CONCENTRICITY :",
+     "",
+     "±0.05"
+    ]
+   ],
+   "status": "confirmed"
+  }
+ ]
+}

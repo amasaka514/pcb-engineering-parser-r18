@@ -1,0 +1,2043 @@
+{
+ "files": [
+  {
+   "file": "13_5_hinge_r_assy_1.dxf",
+   "sha256": "0f024cfba62cb69b8f72b813c6c656fa4f333d3093c9b606aae5ddaeebb93bb2",
+   "count": 40
+  }
+ ],
+ "items": [
+  {
+   "quote": "A",
+   "content": "A",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     46.25,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "409",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#1",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "B",
+   "content": "B",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     91.75,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "40A",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#2",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "5",
+   "content": "5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     20.5,
+     49.2,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "40B",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#3",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "4",
+   "content": "4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     20.5,
+     99.6,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "40C",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#4",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "3",
+   "content": "3",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     20.5,
+     150.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "40D",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#5",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "2",
+   "content": "2",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     20.5,
+     200.4,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "40E",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#6",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "A",
+   "content": "A",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     46.25,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "40F",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#7",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "1",
+   "content": "1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     20.5,
+     250.8,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "410",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#8",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "B",
+   "content": "B",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     91.75,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "411",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#9",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "C",
+   "content": "C",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     137.25,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "412",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#10",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "D",
+   "content": "D",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     182.75,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "413",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#11",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "E",
+   "content": "E",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     228.25,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "414",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#12",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "F",
+   "content": "F",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     273.75,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "415",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#13",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "C",
+   "content": "C",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     137.25,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "416",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#14",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "D",
+   "content": "D",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     182.75,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "417",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#15",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "E",
+   "content": "E",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     228.25,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "418",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#16",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "F",
+   "content": "F",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     273.75,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "419",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#17",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "G",
+   "content": "G",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     319.25,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "41A",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#18",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "H",
+   "content": "H",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     364.75,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "41B",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#19",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "5",
+   "content": "5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     397.0,
+     49.2,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "41C",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#20",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "4",
+   "content": "4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     397.0,
+     99.6,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "41D",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#21",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "G",
+   "content": "G",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     319.25,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "41E",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#22",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "H",
+   "content": "H",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     364.75,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "41F",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#23",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "3",
+   "content": "3",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     397.0,
+     150.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "420",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#24",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "2",
+   "content": "2",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     397.0,
+     200.4,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "421",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#25",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "1",
+   "content": "1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     397.0,
+     250.8,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "422",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#26",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "ITEM\tNAME\tMATERIAL\tQ'TY\tREMARK\n01\tGFW30_HINGE_R_LCD_BRK_R\tSK7\t1\tBLACK\n02\tGFW30_LCD_HINGE_SUP_BRK_R2\tSK7\t1\tBLACK\n03\tGFW30_HINGE_R_AXIS\tFE8NI\t1\tBLACK\n04\tGFW30_HINGE_R_BASE_BRK\tSK7\t1\tBLACK\n05\tGFW30_BASE_HINGE_RIVET_R\tSUS304\t2\tBLACK\n\t\t\t\t",
+   "content": [
+    [
+     "ITEM",
+     "NAME",
+     "MATERIAL",
+     "Q'TY",
+     "REMARK"
+    ],
+    [
+     "01",
+     "GFW30_HINGE_R_LCD_BRK_R",
+     "SK7",
+     "1",
+     "BLACK"
+    ],
+    [
+     "02",
+     "GFW30_LCD_HINGE_SUP_BRK_R2",
+     "SK7",
+     "1",
+     "BLACK"
+    ],
+    [
+     "03",
+     "GFW30_HINGE_R_AXIS",
+     "FE8NI",
+     "1",
+     "BLACK"
+    ],
+    [
+     "04",
+     "GFW30_HINGE_R_BASE_BRK",
+     "SK7",
+     "1",
+     "BLACK"
+    ],
+    [
+     "05",
+     "GFW30_BASE_HINGE_RIVET_R",
+     "SUS304",
+     "2",
+     "BLACK"
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "type": "table",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "429",
+    "blocks": [],
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     24.6600775861,
+     274.5369526378,
+     0.0
+    ],
+    "declared_shape": [
+     7,
+     5
+    ],
+    "formatting_removed": true,
+    "verification": "DXF table cells and display block agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#27",
+   "category": "其他表格",
+   "structure": {
+    "rows": 7,
+    "columns": 5
+   }
+  },
+  {
+   "quote": "ITEM\tNAME\tPART NO.\tQ'TY\tREMARK\n01\tHINGE_R_ASSY\tAM3BA000J00\t1\tOPEN HINGE TORQUE:3.3 ±0.5 kg-f/cm\n CLOSE HINGE TORQUE:4.3 ±0.5 kg-f/cm",
+   "content": [
+    [
+     "ITEM",
+     "NAME",
+     "PART NO.",
+     "Q'TY",
+     "REMARK"
+    ],
+    [
+     "01",
+     "HINGE_R_ASSY",
+     "AM3BA000J00",
+     "1",
+     "OPEN HINGE TORQUE:3.3 ±0.5 kg-f/cm\n CLOSE HINGE TORQUE:4.3 ±0.5 kg-f/cm"
+    ]
+   ],
+   "type": "table",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "442",
+    "blocks": [],
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     28.5506436299,
+     51.0670519553,
+     0.0
+    ],
+    "declared_shape": [
+     2,
+     5
+    ],
+    "formatting_removed": true,
+    "solid_symbols": [
+     {
+      "symbol": "±",
+      "box": [
+       180.7351574129,
+       38.4050073244,
+       182.3592450042,
+       40.0290957509
+      ],
+      "handles": [
+       "42A",
+       "42B",
+       "42C",
+       "42D",
+       "42E",
+       "42F",
+       "430",
+       "431",
+       "432",
+       "433",
+       "434",
+       "435"
+      ]
+     },
+     {
+      "symbol": "±",
+      "box": [
+       181.7351574129,
+       34.6550073244,
+       183.3592450042,
+       36.2790957509
+      ],
+      "handles": [
+       "436",
+       "437",
+       "438",
+       "439",
+       "43A",
+       "43B",
+       "43C",
+       "43D",
+       "43E",
+       "43F",
+       "440",
+       "441"
+      ]
+     }
+    ],
+    "solid_cell": [
+     2,
+     5
+    ],
+    "verification": "DXF table cells and display block agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#28",
+   "category": "其他表格",
+   "structure": {
+    "rows": 2,
+    "columns": 5
+   }
+  },
+  {
+   "quote": "REV\tDESCRIPTION OF CHANGE\tREV BY\tDATE\n\t\t\t",
+   "content": [
+    [
+     "REV",
+     "DESCRIPTION OF CHANGE",
+     "REV BY",
+     "DATE"
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "type": "table",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "443",
+    "blocks": [],
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     320.0,
+     276.0,
+     0.0
+    ],
+    "declared_shape": [
+     2,
+     4
+    ],
+    "formatting_removed": true,
+    "verification": "DXF table cells and display block agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#29",
+   "category": "修订栏",
+   "structure": {
+    "rows": 2,
+    "columns": 4
+   }
+  },
+  {
+   "quote": "\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\tDESIGNED BY\t\t\tDRAWN BY\t\t\n\t\t\t\t\t\t\t\t\n\t\t\tCHECKED BY\t\t\tAPPROVED BY\t\t\nMODEL\t\t\t\t\t\t\t\t\nTHIRD ANGLE PROJECTION\t\t\tISSUED DATE\t\t\t\tSCALE\tUNIT\n\t\t\tJun-27-23\t\t\t\t1\tmm\n\t\t\tDRAWING FILE NAME\t\t\t\t\t\n\t\t\tHinge_R_Assy\t\t\t\t\t\n\t\t\tSIZE\tSHEET\t\t\tREVISION\tVERSION\n\t\t\tA3\t1\tOF\t2\t0\t0",
+   "content": [
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "DESIGNED BY",
+     "",
+     "",
+     "DRAWN BY",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "CHECKED BY",
+     "",
+     "",
+     "APPROVED BY",
+     "",
+     ""
+    ],
+    [
+     "MODEL",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "THIRD ANGLE PROJECTION",
+     "",
+     "",
+     "ISSUED DATE",
+     "",
+     "",
+     "",
+     "SCALE",
+     "UNIT"
+    ],
+    [
+     "",
+     "",
+     "",
+     "Jun-27-23",
+     "",
+     "",
+     "",
+     "1",
+     "mm"
+    ],
+    [
+     "",
+     "",
+     "",
+     "DRAWING FILE NAME",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "Hinge_R_Assy",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "SIZE",
+     "SHEET",
+     "",
+     "",
+     "REVISION",
+     "VERSION"
+    ],
+    [
+     "",
+     "",
+     "",
+     "A3",
+     "1",
+     "OF",
+     "2",
+     "0",
+     "0"
+    ]
+   ],
+   "type": "table",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "444",
+    "blocks": [],
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     324.0,
+     60.0,
+     0.0
+    ],
+    "declared_shape": [
+     12,
+     9
+    ],
+    "formatting_removed": true,
+    "verification": "DXF table cells and display block agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#30",
+   "category": "标题栏",
+   "structure": {
+    "rows": 12,
+    "columns": 9
+   }
+  },
+  {
+   "quote": "UNLESS SPECIFIED\nTOLERANCE ARE:\t\t\n\t\t\n300 ABOVE :\t\t±0.20\n300    X    150 :\t\t±0.15\n150    X    50 :\t\t±0.10\n50    X    20 :\t\t±0.075\n20mm BELOW :\t\t±0.05\nANGLES :\t\t±1°\nFLATNESS :\t\t⏥0.20\nCONCENTRICITY :\t\t±0.05",
+   "content": [
+    [
+     "UNLESS SPECIFIED\nTOLERANCE ARE:",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "300 ABOVE :",
+     "",
+     "±0.20"
+    ],
+    [
+     "300    X    150 :",
+     "",
+     "±0.15"
+    ],
+    [
+     "150    X    50 :",
+     "",
+     "±0.10"
+    ],
+    [
+     "50    X    20 :",
+     "",
+     "±0.075"
+    ],
+    [
+     "20mm BELOW :",
+     "",
+     "±0.05"
+    ],
+    [
+     "ANGLES :",
+     "",
+     "±1°"
+    ],
+    [
+     "FLATNESS :",
+     "",
+     "⏥0.20"
+    ],
+    [
+     "CONCENTRICITY :",
+     "",
+     "±0.05"
+    ]
+   ],
+   "type": "table",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "45C",
+    "blocks": [],
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     302.0000000915,
+     51.0,
+     0.0
+    ],
+    "declared_shape": [
+     10,
+     3
+    ],
+    "formatting_removed": true,
+    "range_symbols": [
+     {
+      "row": 4,
+      "marks": [
+       {
+        "symbol": "≥",
+        "handle": "428",
+        "xy": [
+         305.4746715039,
+         40.708152711574996
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "425",
+        "xy": [
+         309.504260194,
+         40.60655628975
+        ]
+       }
+      ]
+     },
+     {
+      "row": 5,
+      "marks": [
+       {
+        "symbol": ">",
+        "handle": "427",
+        "xy": [
+         305.7192180597,
+         37.51921472675
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "424",
+        "xy": [
+         310.0495793076,
+         37.65687562935
+        ]
+       }
+      ]
+     },
+     {
+      "row": 6,
+      "marks": [
+       {
+        "symbol": ">",
+        "handle": "426",
+        "xy": [
+         305.7106496264,
+         34.55765467125
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "423",
+        "xy": [
+         309.9093031742,
+         34.642073269875
+        ]
+       }
+      ]
+     }
+    ],
+    "geometry_marks": [
+     {
+      "row": 3,
+      "column": 3,
+      "original": "0.20",
+      "handles": [
+       "445",
+       "446",
+       "447"
+      ],
+      "display": "±0.20",
+      "xyz": [
+       316.8000000915,
+       44.0,
+       0.0
+      ]
+     },
+     {
+      "row": 4,
+      "column": 3,
+      "original": "0.15",
+      "handles": [
+       "448",
+       "449",
+       "44A"
+      ],
+      "display": "±0.15",
+      "xyz": [
+       316.8000000915,
+       41.0,
+       0.0
+      ]
+     },
+     {
+      "row": 5,
+      "column": 3,
+      "original": "0.10",
+      "handles": [
+       "44B",
+       "44C",
+       "44D"
+      ],
+      "display": "±0.10",
+      "xyz": [
+       316.8000000915,
+       38.0,
+       0.0
+      ]
+     },
+     {
+      "row": 6,
+      "column": 3,
+      "original": "0.075",
+      "handles": [
+       "44E",
+       "44F",
+       "450"
+      ],
+      "display": "±0.075",
+      "xyz": [
+       316.8000000915,
+       35.0,
+       0.0
+      ]
+     },
+     {
+      "row": 7,
+      "column": 3,
+      "original": "0.05",
+      "handles": [
+       "451",
+       "452",
+       "453"
+      ],
+      "display": "±0.05",
+      "xyz": [
+       316.8000000915,
+       32.0,
+       0.0
+      ]
+     },
+     {
+      "row": 8,
+      "column": 3,
+      "original": "1",
+      "handles": [
+       "454",
+       "455",
+       "456",
+       "457"
+      ],
+      "display": "±1°",
+      "xyz": [
+       316.8000000915,
+       29.0,
+       0.0
+      ]
+     },
+     {
+      "row": 9,
+      "column": 3,
+      "original": "0.20",
+      "handles": [
+       "458"
+      ],
+      "display": "⏥0.20",
+      "xyz": [
+       316.8000000915,
+       26.0,
+       0.0
+      ]
+     },
+     {
+      "row": 10,
+      "column": 3,
+      "original": "0.05",
+      "handles": [
+       "459",
+       "45A",
+       "45B"
+      ],
+      "display": "±0.05",
+      "xyz": [
+       316.8000000915,
+       23.0,
+       0.0
+      ]
+     }
+    ],
+    "verified_mark_layout": true,
+    "verification": "DXF text cells and independently located graphic marks; reading order only"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#31",
+   "category": "公差表",
+   "structure": {
+    "rows": 10,
+    "columns": 3,
+    "range_symbols": [
+     {
+      "row": 4,
+      "marks": [
+       {
+        "symbol": "≥",
+        "handle": "428",
+        "xy": [
+         305.4746715039,
+         40.708152711574996
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "425",
+        "xy": [
+         309.504260194,
+         40.60655628975
+        ]
+       }
+      ]
+     },
+     {
+      "row": 5,
+      "marks": [
+       {
+        "symbol": ">",
+        "handle": "427",
+        "xy": [
+         305.7192180597,
+         37.51921472675
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "424",
+        "xy": [
+         310.0495793076,
+         37.65687562935
+        ]
+       }
+      ]
+     },
+     {
+      "row": 6,
+      "marks": [
+       {
+        "symbol": ">",
+        "handle": "426",
+        "xy": [
+         305.7106496264,
+         34.55765467125
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "423",
+        "xy": [
+         309.9093031742,
+         34.642073269875
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "quote": "NOTES:\n1. INTERPRET DIMENSIONS PER ANSI Y14.5M-1982.\n2. ALL DIMENSIONS, UNLESS OTHERWISE NOTED, ARE\nCRITICAL DIMENSIONS AND SHALL BE CHECKED FOR\nCONFORMITY DURING FIRST ARTICLE INSPECTION.\nPROCESS CONTROL DIMENSION: THESE DIMENSIONS\nSHALL BE STATISTICALLY MONITORED BY\nSUPPLIER.\nCRITICAL CONTROL: THESE DIMENSIONS SHALL\nBE MONITORED AS SPECIFIED IN THE SUPPLIER\nQUALITY PLAN.\n3. AN FAI MUST BE APPROVED FOR THE SPECIFIC\nREVISION OF THIS PART PRIOR TO SHIPMENT.\n4. ACTUAL STAMPED PART SHALL CONFORM TO ALL APPLICABLE\nINDUSTRY STANDARDS. SPECIFICATIONS AND\nTHE TOLERANCED FEATURES INDICATED ON THIS DRAWING\nSHALL TAKE PRECEDENCE.\n5.\na. BEFORE AND AFTER HINGE LIFE TEST (20000 TIMES) HINGE CAP AND HINGE CAN'T HAVE CRACK,SCRATCH,FOULING,DENT AND PROTRUDING\nb. AFTER HINGE LIFE TEST(20000TIMES),HINGE CAN'T PULL OUT AND HAVE NOISE\nc. HINGE STOPER ANGLE IS : 180° +10°/-0°\nd. OPEN HINGE TORQUE:3.3 ±0.5 kg-f/cm.\n   CLOSE HINGE TORQUE:4.3 ±0.5 kg-f/cm \ne. DECAY PERCENT SHOULD BE LESS.\nTHEN 15% AFTER 20000 TIMES SWING TEST.\nf. HIINGE FINISHED PRODUCTS ANGLE IS 105° ±3° \ng. LET THE SOLUTION STAND FOR ONE DAY AFTER HINGE CAP AND HINGE ADDING GLUE\nh. The free down angel of close is max 30°and free down angel of open is max \n   150°after 20000 cycles hinge life test",
+   "content": "NOTES:\n1. INTERPRET DIMENSIONS PER ANSI Y14.5M-1982.\n2. ALL DIMENSIONS, UNLESS OTHERWISE NOTED, ARE\nCRITICAL DIMENSIONS AND SHALL BE CHECKED FOR\nCONFORMITY DURING FIRST ARTICLE INSPECTION.\nPROCESS CONTROL DIMENSION: THESE DIMENSIONS\nSHALL BE STATISTICALLY MONITORED BY\nSUPPLIER.\nCRITICAL CONTROL: THESE DIMENSIONS SHALL\nBE MONITORED AS SPECIFIED IN THE SUPPLIER\nQUALITY PLAN.\n3. AN FAI MUST BE APPROVED FOR THE SPECIFIC\nREVISION OF THIS PART PRIOR TO SHIPMENT.\n4. ACTUAL STAMPED PART SHALL CONFORM TO ALL APPLICABLE\nINDUSTRY STANDARDS. SPECIFICATIONS AND\nTHE TOLERANCED FEATURES INDICATED ON THIS DRAWING\nSHALL TAKE PRECEDENCE.\n5.\na. BEFORE AND AFTER HINGE LIFE TEST (20000 TIMES) HINGE CAP AND HINGE CAN'T HAVE CRACK,SCRATCH,FOULING,DENT AND PROTRUDING\nb. AFTER HINGE LIFE TEST(20000TIMES),HINGE CAN'T PULL OUT AND HAVE NOISE\nc. HINGE STOPER ANGLE IS : 180° +10°/-0°\nd. OPEN HINGE TORQUE:3.3 ±0.5 kg-f/cm.\n   CLOSE HINGE TORQUE:4.3 ±0.5 kg-f/cm \ne. DECAY PERCENT SHOULD BE LESS.\nTHEN 15% AFTER 20000 TIMES SWING TEST.\nf. HIINGE FINISHED PRODUCTS ANGLE IS 105° ±3° \ng. LET THE SOLUTION STAND FOR ONE DAY AFTER HINGE CAP AND HINGE ADDING GLUE\nh. The free down angel of close is max 30°and free down angel of open is max \n   150°after 20000 cycles hinge life test",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     35.7556463348,
+     120.5947555229,
+     0.0
+    ],
+    "layer": "DETAIL",
+    "layout": "Model",
+    "handle": "5D1",
+    "blocks": [],
+    "entity": "MTEXT",
+    "solid_symbols": [
+     {
+      "symbol": "°",
+      "box": [
+       71.876084291,
+       75.0363616964,
+       72.4344784516,
+       75.5947555229
+      ],
+      "handles": [
+       "45D",
+       "45E",
+       "45F",
+       "460",
+       "461",
+       "462",
+       "463",
+       "464",
+       "465",
+       "466",
+       "467",
+       "468",
+       "469",
+       "46A",
+       "46B",
+       "46C",
+       "46D",
+       "46E",
+       "46F",
+       "470",
+       "471",
+       "472",
+       "473",
+       "474",
+       "475",
+       "476",
+       "477",
+       "478",
+       "479",
+       "47A",
+       "47B",
+       "47C",
+       "47D",
+       "47E",
+       "47F",
+       "480",
+       "481",
+       "482",
+       "483",
+       "484",
+       "485",
+       "486",
+       "487",
+       "488",
+       "489",
+       "48A",
+       "48B",
+       "48C"
+      ]
+     },
+     {
+      "symbol": "°",
+      "box": [
+       77.5002601152,
+       75.0363616964,
+       78.0586542758,
+       75.5947555229
+      ],
+      "handles": [
+       "48D",
+       "48E",
+       "48F",
+       "490",
+       "491",
+       "492",
+       "493",
+       "494",
+       "495",
+       "496",
+       "497",
+       "498",
+       "499",
+       "49A",
+       "49B",
+       "49C",
+       "49D",
+       "49E",
+       "49F",
+       "4A0",
+       "4A1",
+       "4A2",
+       "4A3",
+       "4A4",
+       "4A5",
+       "4A6",
+       "4A7",
+       "4A8",
+       "4A9",
+       "4AA",
+       "4AB",
+       "4AC",
+       "4AD",
+       "4AE",
+       "4AF",
+       "4B0",
+       "4B1",
+       "4B2",
+       "4B3",
+       "4B4",
+       "4B5",
+       "4B6",
+       "4B7",
+       "4B8",
+       "4B9",
+       "4BA",
+       "4BB",
+       "4BC"
+      ]
+     },
+     {
+      "symbol": "°",
+      "box": [
+       81.9244359394,
+       75.0363616964,
+       82.4828300999,
+       75.5947555229
+      ],
+      "handles": [
+       "4BD",
+       "4BE",
+       "4BF",
+       "4C0",
+       "4C1",
+       "4C2",
+       "4C3",
+       "4C4",
+       "4C5",
+       "4C6",
+       "4C7",
+       "4C8",
+       "4C9",
+       "4CA",
+       "4CB",
+       "4CC",
+       "4CD",
+       "4CE",
+       "4CF",
+       "4D0",
+       "4D1",
+       "4D2",
+       "4D3",
+       "4D4",
+       "4D5",
+       "4D6",
+       "4D7",
+       "4D8",
+       "4D9",
+       "4DA",
+       "4DB",
+       "4DC",
+       "4DD",
+       "4DE",
+       "4DF",
+       "4E0",
+       "4E1",
+       "4E2",
+       "4E3",
+       "4E4",
+       "4E5",
+       "4E6",
+       "4E7",
+       "4E8",
+       "4E9",
+       "4EA",
+       "4EB",
+       "4EC"
+      ]
+     },
+     {
+      "symbol": "±",
+      "box": [
+       65.8322886706,
+       72.1075287443,
+       66.8067412253,
+       73.0819818002
+      ],
+      "handles": [
+       "4ED",
+       "4EE",
+       "4EF",
+       "4F0",
+       "4F1",
+       "4F2",
+       "4F3",
+       "4F4",
+       "4F5",
+       "4F6",
+       "4F7",
+       "4F8"
+      ]
+     },
+     {
+      "symbol": "±",
+      "box": [
+       67.0322886706,
+       69.8575287443,
+       68.0067412253,
+       70.8319818002
+      ],
+      "handles": [
+       "4F9",
+       "4FA",
+       "4FB",
+       "4FC",
+       "4FD",
+       "4FE",
+       "4FF",
+       "500",
+       "501",
+       "502",
+       "503",
+       "504"
+      ]
+     },
+     {
+      "symbol": "°",
+      "box": [
+       83.876084291,
+       63.7863616964,
+       84.4344784516,
+       64.3447555229
+      ],
+      "handles": [
+       "505",
+       "506",
+       "507",
+       "508",
+       "509",
+       "50A",
+       "50B",
+       "50C",
+       "50D",
+       "50E",
+       "50F",
+       "510",
+       "511",
+       "512",
+       "513",
+       "514",
+       "515",
+       "516",
+       "517",
+       "518",
+       "519",
+       "51A",
+       "51B",
+       "51C",
+       "51D",
+       "51E",
+       "51F",
+       "520",
+       "521",
+       "522",
+       "523",
+       "524",
+       "525",
+       "526",
+       "527",
+       "528",
+       "529",
+       "52A",
+       "52B",
+       "52C",
+       "52D",
+       "52E",
+       "52F",
+       "530",
+       "531",
+       "532",
+       "533",
+       "534"
+      ]
+     },
+     {
+      "symbol": "±",
+      "box": [
+       85.8564644947,
+       63.1075287443,
+       86.8309170495,
+       64.0819818002
+      ],
+      "handles": [
+       "535",
+       "536",
+       "537",
+       "538",
+       "539",
+       "53A",
+       "53B",
+       "53C",
+       "53D",
+       "53E",
+       "53F",
+       "540"
+      ]
+     },
+     {
+      "symbol": "°",
+      "box": [
+       88.232128247,
+       63.7863616964,
+       88.7905224076,
+       64.3447555229
+      ],
+      "handles": [
+       "541",
+       "542",
+       "543",
+       "544",
+       "545",
+       "546",
+       "547",
+       "548",
+       "549",
+       "54A",
+       "54B",
+       "54C",
+       "54D",
+       "54E",
+       "54F",
+       "550",
+       "551",
+       "552",
+       "553",
+       "554",
+       "555",
+       "556",
+       "557",
+       "558",
+       "559",
+       "55A",
+       "55B",
+       "55C",
+       "55D",
+       "55E",
+       "55F",
+       "560",
+       "561",
+       "562",
+       "563",
+       "564",
+       "565",
+       "566",
+       "567",
+       "568",
+       "569",
+       "56A",
+       "56B",
+       "56C",
+       "56D",
+       "56E",
+       "56F",
+       "570"
+      ]
+     },
+     {
+      "symbol": "°",
+      "box": [
+       85.076084291,
+       59.2863616964,
+       85.6344784516,
+       59.8447555229
+      ],
+      "handles": [
+       "571",
+       "572",
+       "573",
+       "574",
+       "575",
+       "576",
+       "577",
+       "578",
+       "579",
+       "57A",
+       "57B",
+       "57C",
+       "57D",
+       "57E",
+       "57F",
+       "580",
+       "581",
+       "582",
+       "583",
+       "584",
+       "585",
+       "586",
+       "587",
+       "588",
+       "589",
+       "58A",
+       "58B",
+       "58C",
+       "58D",
+       "58E",
+       "58F",
+       "590",
+       "591",
+       "592",
+       "593",
+       "594",
+       "595",
+       "596",
+       "597",
+       "598",
+       "599",
+       "59A",
+       "59B",
+       "59C",
+       "59D",
+       "59E",
+       "59F",
+       "5A0"
+      ]
+     },
+     {
+      "symbol": "°",
+      "box": [
+       43.076084291,
+       57.0363616964,
+       43.6344784516,
+       57.5947555229
+      ],
+      "handles": [
+       "5A1",
+       "5A2",
+       "5A3",
+       "5A4",
+       "5A5",
+       "5A6",
+       "5A7",
+       "5A8",
+       "5A9",
+       "5AA",
+       "5AB",
+       "5AC",
+       "5AD",
+       "5AE",
+       "5AF",
+       "5B0",
+       "5B1",
+       "5B2",
+       "5B3",
+       "5B4",
+       "5B5",
+       "5B6",
+       "5B7",
+       "5B8",
+       "5B9",
+       "5BA",
+       "5BB",
+       "5BC",
+       "5BD",
+       "5BE",
+       "5BF",
+       "5C0",
+       "5C1",
+       "5C2",
+       "5C3",
+       "5C4",
+       "5C5",
+       "5C6",
+       "5C7",
+       "5C8",
+       "5C9",
+       "5CA",
+       "5CB",
+       "5CC",
+       "5CD",
+       "5CE",
+       "5CF",
+       "5D0"
+      ]
+     }
+    ],
+    "display_fragment": "NOTES:\n1. INTERPRET DIMENSIONS PER ANSI Y14.5M-1982.\n2. ALL DIMENSIONS, UNLESS OTHERWISE NOTED, ARE\nCRITICAL DIMENSIONS AND SHALL BE CHECKED FOR\nCONFORMITY DURING FIRST ARTICLE INSPECTION.\nPROCESS CONTROL DIMENSION: THESE DIMENSIONS\nSHALL BE STATISTICALLY MONITORED BY\nSUPPLIER.\nCRITICAL CONTROL: THESE DIMENSIONS SHALL\nBE MONITORED AS SPECIFIED IN THE SUPPLIER\nQUALITY PLAN.\n3. AN FAI MUST BE APPROVED FOR THE SPECIFIC\nREVISION OF THIS PART PRIOR TO SHIPMENT.\n4. ACTUAL STAMPED PART SHALL CONFORM TO ALL APPLICABLE\nINDUSTRY STANDARDS. SPECIFICATIONS AND\nTHE TOLERANCED FEATURES INDICATED ON THIS DRAWING\nSHALL TAKE PRECEDENCE.\n5.\na. BEFORE AND AFTER HINGE LIFE TEST (20000 TIMES) HINGE CAP AND HINGE CAN'T HAVE CRACK,SCRATCH,FOULING,DENT AND PROTRUDING\nb. AFTER HINGE LIFE TEST(20000TIMES),HINGE CAN'T PULL OUT AND HAVE NOISE\nc. HINGE STOPER ANGLE IS : 180          \\~after 20000 cycles hinge life test",
+    "verification": "MTEXT placeholders matched to positioned SOLID contours"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#32",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "1",
+   "content": "1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     320.8062313853,
+     182.3938549423,
+     0.0
+    ],
+    "layer": "DETAIL",
+    "layout": "Model",
+    "handle": "32",
+    "blocks": [
+     "BALLOON_BL6"
+    ],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#33",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "3",
+   "content": "3",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     334.3210678592,
+     162.1545761899,
+     0.0
+    ],
+    "layer": "DETAIL",
+    "layout": "Model",
+    "handle": "33",
+    "blocks": [
+     "BALLOON_BL7"
+    ],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#34",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "4",
+   "content": "4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     331.2079352334,
+     139.2737673434,
+     0.0
+    ],
+    "layer": "DETAIL",
+    "layout": "Model",
+    "handle": "34",
+    "blocks": [
+     "BALLOON_BL8"
+    ],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#35",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "5",
+   "content": "5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     332.8801888079,
+     149.3951246561,
+     0.0
+    ],
+    "layer": "DETAIL",
+    "layout": "Model",
+    "handle": "35",
+    "blocks": [
+     "BALLOON_BL9"
+    ],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#36",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "The rivet can not protude the plane",
+   "content": "The rivet can not protude the plane",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     308.2760113396,
+     158.2390661953,
+     0.0
+    ],
+    "layer": "DETAIL",
+    "layout": "Model",
+    "handle": "5DD",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#37",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "2",
+   "content": "2",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     131.6886038913,
+     145.3894681578,
+     0.0
+    ],
+    "layer": "DETAIL",
+    "layout": "Model",
+    "handle": "37",
+    "blocks": [
+     "BALLOON_BL10"
+    ],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#38",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "1",
+   "content": "1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     121.886784528,
+     146.3292829726,
+     0.0
+    ],
+    "layer": "DETAIL",
+    "layout": "Model",
+    "handle": "38",
+    "blocks": [
+     "BALLOON_BL11"
+    ],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#39",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "The rivet can not protude the plane",
+   "content": "The rivet can not protude the plane",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_1.dxf",
+    "xyz": [
+     155.9595729663,
+     188.2458057324,
+     0.0
+    ],
+    "layer": "DETAIL",
+    "layout": "Model",
+    "handle": "5E4",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_1.dxf#40",
+   "category": "文字标注",
+   "structure": {}
+  }
+ ],
+ "unparsed": []
+}

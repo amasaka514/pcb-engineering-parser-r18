@@ -1,0 +1,39 @@
+13_5_hinge_l_assy_1.dxf 39 0 0
+13_5_hinge_l_assy_2.dxf 108 0 0
+13_5_hinge_r_assy_1.dxf 40 0 0
+13_5_hinge_r_assy_2.dxf 110 0 0
+BW2098POE.PcbDoc 407 0 270
+BW2098POE.PDF 466 39 75
+BW2098POE_scan.pdf 379 32 69
+DM3370.PDF 373 15 11
+DM3370_scan.pdf 309 31 15
+fw_13_5_inch_display_1.dxf 120 0 1
+fw_13_5_inch_display_2.dxf 89 0 0
+fw_13_5_inch_display_3.dxf 55 0 0
+fw_13_5inch_battery.dxf 155 0 4
+fw_main_pcb_generic_2_w_fan_1.dxf 53 0 0
+fw_main_pcb_generic_2_w_fan_2.dxf 135 0 0
+fw_main_pcb_generic_2_w_fan_3.dxf 40 0 0
+fw_main_pcb_generic_2_w_fan_4.dxf 74 0 0
+NG6013-模拟扫描.pdf 175 12 8
+NG6013.PcbDoc 93 0 16
+NG6013.PDF 214 12 8
+{
+  "alerts": 477,
+  "clipped": 1,
+  "confirmed": 3293,
+  "extra": 0,
+  "files": 20,
+  "items": 3434,
+  "missing": 0,
+  "needs_review": 141,
+  "spacing": 7,
+  "symbols": 56,
+  "tables": 71
+}
+needs_review 4.11%
+missing 0
+extra 0
+wrong_confirmed 0
+wrong_needs_review 0
+PASS against the supplied reference only. Inspect original drawings independently for omissions.

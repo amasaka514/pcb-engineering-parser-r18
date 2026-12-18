@@ -1,0 +1,4143 @@
+{
+ "files": [
+  {
+   "file": "13_5_hinge_r_assy_2.dxf",
+   "sha256": "bc1ab41b32a31549cd18cb8b88e50e6f122f496da06bd35d0c66b802a9b2cddd",
+   "count": 110
+  }
+ ],
+ "items": [
+  {
+   "quote": "A",
+   "content": "A",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     46.25,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5D9",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#1",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "B",
+   "content": "B",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     91.75,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5DA",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#2",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "5",
+   "content": "5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     20.5,
+     49.2,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5DB",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#3",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "4",
+   "content": "4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     20.5,
+     99.6,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5DC",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#4",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "3",
+   "content": "3",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     20.5,
+     150.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5DD",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#5",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "2",
+   "content": "2",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     20.5,
+     200.4,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5DE",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#6",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "A",
+   "content": "A",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     46.25,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5DF",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#7",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "1",
+   "content": "1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     20.5,
+     250.8,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5E0",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#8",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "B",
+   "content": "B",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     91.75,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5E1",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#9",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "C",
+   "content": "C",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     137.25,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5E2",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#10",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "D",
+   "content": "D",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     182.75,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5E3",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#11",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "E",
+   "content": "E",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     228.25,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5E4",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#12",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "F",
+   "content": "F",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     273.75,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5E5",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#13",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "C",
+   "content": "C",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     137.25,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5E6",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#14",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "D",
+   "content": "D",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     182.75,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5E7",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#15",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "E",
+   "content": "E",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     228.25,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5E8",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#16",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "F",
+   "content": "F",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     273.75,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5E9",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#17",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "G",
+   "content": "G",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     319.25,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5EA",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#18",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "H",
+   "content": "H",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     364.75,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5EB",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#19",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "5",
+   "content": "5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     397.0,
+     49.2,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5EC",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#20",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "4",
+   "content": "4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     397.0,
+     99.6,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5ED",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#21",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "G",
+   "content": "G",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     319.25,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5EE",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#22",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "H",
+   "content": "H",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     364.75,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5EF",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#23",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "3",
+   "content": "3",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     397.0,
+     150.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5F0",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#24",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "2",
+   "content": "2",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     397.0,
+     200.4,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5F1",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#25",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "1",
+   "content": "1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     397.0,
+     250.8,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5F2",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#26",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "□1.75",
+   "content": "□1.75",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     191.7133228292,
+     85.1279974734,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "26",
+    "blocks": [
+     "DIM:60D"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "60D",
+    "dimension_template": "□<>",
+    "dimension_type": 0,
+    "geometry_length": 1.75,
+    "display_fragment": "1.75",
+    "dimension_measurement": 1.75,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#27",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "60D",
+    "dimension_type": 0,
+    "tolerance": "±0.05",
+    "dimension_template": "□<>",
+    "dimension_measurement": 1.75
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     191.7133228292,
+     96.9917337371,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "27",
+    "blocks": [
+     "DIM:60D"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "60D",
+    "dimension_template": "□<>",
+    "dimension_type": 0,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "□1.75",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#28",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "60D",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "□1.75",
+    "dimension_template": "□<>"
+   }
+  },
+  {
+   "quote": "11.55",
+   "content": "11.55",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     211.6321988194,
+     97.9462761095,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "28",
+    "blocks": [
+     "DIM:61A"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "61A",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 11.549999999999997,
+    "dimension_measurement": 11.549999999999997,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.10",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#29",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "61A",
+    "dimension_type": 0,
+    "tolerance": "±0.10",
+    "dimension_template": "",
+    "dimension_measurement": 11.549999999999997
+   }
+  },
+  {
+   "quote": "±0.10",
+   "content": "±0.10",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     211.6321988194,
+     112.2100123732,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "29",
+    "blocks": [
+     "DIM:61A"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "61A",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "display_fragment": "0.10",
+    "dimension_part": "tolerance",
+    "nominal": "11.55",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#30",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "61A",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "11.55",
+    "dimension_template": ""
+   }
+  },
+  {
+   "quote": "0.45",
+   "content": "0.45",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     176.2756937583,
+     80.9225441175,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "30",
+    "blocks": [
+     "DIM:61B"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "61B",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 0.45000000000000284,
+    "dimension_measurement": 0.45000000000000284,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#31",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "61B",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 0.45000000000000284
+   }
+  },
+  {
+   "quote": "5.85",
+   "content": "5.85",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     196.1749790085,
+     87.8784103456,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "31",
+    "blocks": [
+     "DIM:61C"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "61C",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 5.849999999999994,
+    "dimension_measurement": 5.849999999999994,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#32",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "61C",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 5.849999999999994
+   }
+  },
+  {
+   "quote": "2.95",
+   "content": "2.95",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     201.297420281,
+     100.1025206569,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "32",
+    "blocks": [
+     "DIM:61D"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "61D",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 2.950000000000003,
+    "dimension_measurement": 2.950000000000003,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#33",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "61D",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 2.950000000000003
+   }
+  },
+  {
+   "quote": "11.40",
+   "content": "11.40",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     229.9661287774,
+     92.3016108535,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "33",
+    "blocks": [
+     "DIM:61E"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "61E",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 11.400000000000006,
+    "dimension_measurement": 11.400000000000006,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#34",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "61E",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 11.400000000000006
+   }
+  },
+  {
+   "quote": "□14.15",
+   "content": "□14.15",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     178.6675003817,
+     62.0349693345,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "34",
+    "blocks": [
+     "DIM:633"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "633",
+    "dimension_template": "□<>",
+    "dimension_type": 0,
+    "geometry_length": 14.150000000000006,
+    "display_fragment": "14.15",
+    "dimension_measurement": 14.150000000000006,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.10",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#35",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "633",
+    "dimension_type": 0,
+    "tolerance": "±0.10",
+    "dimension_template": "□<>",
+    "dimension_measurement": 14.150000000000006
+   }
+  },
+  {
+   "quote": "±0.10",
+   "content": "±0.10",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     192.9312366454,
+     62.0349693345,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "35",
+    "blocks": [
+     "DIM:633"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "633",
+    "dimension_template": "□<>",
+    "dimension_type": 0,
+    "display_fragment": "0.10",
+    "dimension_part": "tolerance",
+    "nominal": "□14.15",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#36",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "633",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "□14.15",
+    "dimension_template": "□<>"
+   }
+  },
+  {
+   "quote": "1.80",
+   "content": "1.80",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     201.4609611031,
+     170.6444012633,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "36",
+    "blocks": [
+     "DIM:634"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "634",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 1.8000000000000114,
+    "dimension_measurement": 1.8000000000000114,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#37",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "634",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 1.8000000000000114
+   }
+  },
+  {
+   "quote": "3.00",
+   "content": "3.00",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     207.2365418861,
+     170.4360493593,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "37",
+    "blocks": [
+     "DIM:635"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "635",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 3.0,
+    "dimension_measurement": 3.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#38",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "635",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 3.0
+   }
+  },
+  {
+   "quote": "Ⓟ9.04",
+   "content": "Ⓟ9.04",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     237.6037094569,
+     175.7090229969,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "38",
+    "blocks": [
+     "DIM:6ED"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "6ED",
+    "dimension_template": "Ⓟ<>",
+    "dimension_type": 0,
+    "geometry_length": 9.0411809549,
+    "display_fragment": "9.04",
+    "dimension_measurement": 9.0411809549,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.10",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#39",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "6ED",
+    "dimension_type": 0,
+    "tolerance": "±0.10",
+    "dimension_template": "Ⓟ<>",
+    "dimension_measurement": 9.0411809549
+   }
+  },
+  {
+   "quote": "±0.10",
+   "content": "±0.10",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     237.6037094569,
+     187.5727592606,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "39",
+    "blocks": [
+     "DIM:6ED"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "6ED",
+    "dimension_template": "Ⓟ<>",
+    "dimension_type": 0,
+    "display_fragment": "0.10",
+    "dimension_part": "tolerance",
+    "nominal": "Ⓟ9.04",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#40",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "6ED",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "Ⓟ9.04",
+    "dimension_template": "Ⓟ<>"
+   }
+  },
+  {
+   "quote": "⌀3.30",
+   "content": "⌀3.30",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     233.1814244769,
+     219.3894130469,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "40",
+    "blocks": [
+     "DIM:764"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "764",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "3.30",
+    "dimension_measurement": 3.2999999999875294,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#41",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "764",
+    "dimension_type": 3,
+    "tolerance": "±0.05",
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 3.2999999999875294
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     244.9575729469,
+     217.9504671313,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "41",
+    "blocks": [
+     "DIM:764"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "764",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "⌀3.30",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#42",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "764",
+    "dimension_type": 3,
+    "dimension_part": "tolerance",
+    "nominal": "⌀3.30",
+    "dimension_template": "⌀<>"
+   }
+  },
+  {
+   "quote": "⌀3.30",
+   "content": "⌀3.30",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     233.9549643108,
+     226.6497900757,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "42",
+    "blocks": [
+     "DIM:7DB"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "7DB",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "3.30",
+    "dimension_measurement": 3.2999999999815364,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#43",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "7DB",
+    "dimension_type": 3,
+    "tolerance": "±0.05",
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 3.2999999999815364
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     245.7230217645,
+     225.1461072957,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "43",
+    "blocks": [
+     "DIM:7DB"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "7DB",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "⌀3.30",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#44",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "7DB",
+    "dimension_type": 3,
+    "dimension_part": "tolerance",
+    "nominal": "⌀3.30",
+    "dimension_template": "⌀<>"
+   }
+  },
+  {
+   "quote": "⌀5.20",
+   "content": "⌀5.20",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     232.1766296623,
+     235.2382466295,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "44",
+    "blocks": [
+     "DIM:852"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "852",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "5.20",
+    "dimension_measurement": 5.199999999995064,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#45",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "852",
+    "dimension_type": 3,
+    "tolerance": "±0.05",
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 5.199999999995064
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     243.7108346987,
+     238.0149987455,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "45",
+    "blocks": [
+     "DIM:852"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "852",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "⌀5.20",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#46",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "852",
+    "dimension_type": 3,
+    "dimension_part": "tolerance",
+    "nominal": "⌀5.20",
+    "dimension_template": "⌀<>"
+   }
+  },
+  {
+   "quote": "⌀3.30",
+   "content": "⌀3.30",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     181.8748334026,
+     208.7638810072,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "46",
+    "blocks": [
+     "DIM:8C9"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "8C9",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "3.30",
+    "dimension_measurement": 3.300000000020934,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#47",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8C9",
+    "dimension_type": 3,
+    "tolerance": "±0.05",
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 3.300000000020934
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     190.9292950983,
+     216.4297117865,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "47",
+    "blocks": [
+     "DIM:8C9"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "8C9",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "⌀3.30",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#48",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8C9",
+    "dimension_type": 3,
+    "dimension_part": "tolerance",
+    "nominal": "⌀3.30",
+    "dimension_template": "⌀<>"
+   }
+  },
+  {
+   "quote": "⌀5.20",
+   "content": "⌀5.20",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     173.7962618277,
+     224.2044339146,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "48",
+    "blocks": [
+     "DIM:940"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "940",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "5.20",
+    "dimension_measurement": 5.1999999999950175,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#49",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "940",
+    "dimension_type": 3,
+    "tolerance": "±0.05",
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 5.1999999999950175
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     185.6126895743,
+     225.2628636214,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "49",
+    "blocks": [
+     "DIM:940"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "940",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "⌀5.20",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#50",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "940",
+    "dimension_type": 3,
+    "dimension_part": "tolerance",
+    "nominal": "⌀5.20",
+    "dimension_template": "⌀<>"
+   }
+  },
+  {
+   "quote": "⌀1.90",
+   "content": "⌀1.90",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     158.4981768117,
+     232.4922173608,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "50",
+    "blocks": [
+     "DIM:9B7"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "9B7",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "1.90",
+    "dimension_measurement": 1.9000000000331483,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#51",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9B7",
+    "dimension_type": 3,
+    "tolerance": "±0.05",
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 1.9000000000331483
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     170.3614212484,
+     232.3841915775,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "51",
+    "blocks": [
+     "DIM:9B7"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "9B7",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "⌀1.90",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#52",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "9B7",
+    "dimension_type": 3,
+    "dimension_part": "tolerance",
+    "nominal": "⌀1.90",
+    "dimension_template": "⌀<>"
+   }
+  },
+  {
+   "quote": "2-",
+   "content": "2-",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     178.1051187189,
+     191.74906382,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "52",
+    "blocks": [
+     "DIM:A2E"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "A2E",
+    "dimension_template": "2-⌀<>",
+    "dimension_type": 3,
+    "dimension_part": "template fragment",
+    "verification": "DXF dimension rendered fragment equals native template"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#53",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A2E",
+    "dimension_type": 3,
+    "dimension_part": "template fragment",
+    "dimension_template": "2-⌀<>"
+   }
+  },
+  {
+   "quote": "⌀1.30",
+   "content": "⌀1.30",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     184.3986410002,
+     197.2191203209,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "53",
+    "blocks": [
+     "DIM:A2E"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "A2E",
+    "dimension_template": "2-⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "1.30",
+    "dimension_measurement": 1.300000000004342,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#54",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A2E",
+    "dimension_type": 3,
+    "tolerance": "±0.05",
+    "dimension_template": "2-⌀<>",
+    "dimension_measurement": 1.300000000004342
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     193.3528933129,
+     205.0017679203,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "54",
+    "blocks": [
+     "DIM:A2E"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "A2E",
+    "dimension_template": "2-⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "⌀1.30",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#55",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A2E",
+    "dimension_type": 3,
+    "dimension_part": "tolerance",
+    "nominal": "⌀1.30",
+    "dimension_template": "2-⌀<>"
+   }
+  },
+  {
+   "quote": "1.40",
+   "content": "1.40",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     213.7382163039,
+     209.6182615012,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "55",
+    "blocks": [
+     "DIM:A2F"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "A2F",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 1.3999999999999773,
+    "dimension_measurement": 1.3999999999999773,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#56",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A2F",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 1.3999999999999773
+   }
+  },
+  {
+   "quote": "4.60",
+   "content": "4.60",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     201.2215931443,
+     253.8921038555,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "56",
+    "blocks": [
+     "DIM:A30"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "A30",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 4.599999999999994,
+    "dimension_measurement": 4.599999999999994,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#57",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A30",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 4.599999999999994
+   }
+  },
+  {
+   "quote": "1.40",
+   "content": "1.40",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     201.176452104,
+     247.6657531608,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "57",
+    "blocks": [
+     "DIM:A31"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "A31",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 1.4000000000000057,
+    "dimension_measurement": 1.4000000000000057,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#58",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A31",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 1.4000000000000057
+   }
+  },
+  {
+   "quote": "21.45",
+   "content": "21.45",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     194.2043958968,
+     260.4358882461,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "58",
+    "blocks": [
+     "DIM:A32"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "A32",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 21.44999999999999,
+    "dimension_measurement": 21.44999999999999,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#59",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A32",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 21.44999999999999
+   }
+  },
+  {
+   "quote": "12.45",
+   "content": "12.45",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     211.1543958968,
+     260.4358882461,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "59",
+    "blocks": [
+     "DIM:A33"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "A33",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 12.449999999999989,
+    "dimension_measurement": 12.449999999999989,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#60",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A33",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 12.449999999999989
+   }
+  },
+  {
+   "quote": "□7.25",
+   "content": "□7.25",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     222.22115241,
+     244.6657531608,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "60",
+    "blocks": [
+     "DIM:A48"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "A48",
+    "dimension_template": "□<>",
+    "dimension_type": 0,
+    "geometry_length": 7.25,
+    "display_fragment": "7.25",
+    "dimension_measurement": 7.25,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#61",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A48",
+    "dimension_type": 0,
+    "tolerance": "±0.05",
+    "dimension_template": "□<>",
+    "dimension_measurement": 7.25
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     234.0848886737,
+     244.6657531608,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "61",
+    "blocks": [
+     "DIM:A48"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "A48",
+    "dimension_template": "□<>",
+    "dimension_type": 0,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "□7.25",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#62",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "A48",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "□7.25",
+    "dimension_template": "□<>"
+   }
+  },
+  {
+   "quote": "Ⓟ45.80",
+   "content": "Ⓟ45.80",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     195.0134618309,
+     184.8321431788,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "62",
+    "blocks": [
+     "DIM:B00"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "B00",
+    "dimension_template": "Ⓟ<>",
+    "dimension_type": 0,
+    "geometry_length": 45.79999999999998,
+    "display_fragment": "45.80",
+    "dimension_measurement": 45.79999999999998,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.10",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#63",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "B00",
+    "dimension_type": 0,
+    "tolerance": "±0.10",
+    "dimension_template": "Ⓟ<>",
+    "dimension_measurement": 45.79999999999998
+   }
+  },
+  {
+   "quote": "±0.10",
+   "content": "±0.10",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     209.2771980946,
+     184.8321431788,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "63",
+    "blocks": [
+     "DIM:B00"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "B00",
+    "dimension_template": "Ⓟ<>",
+    "dimension_type": 0,
+    "display_fragment": "0.10",
+    "dimension_part": "tolerance",
+    "nominal": "Ⓟ45.80",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#64",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "B00",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "Ⓟ45.80",
+    "dimension_template": "Ⓟ<>"
+   }
+  },
+  {
+   "quote": "HIINGE FINISHED PRODUCTS ANGLE IS 105°±3°",
+   "content": "HIINGE FINISHED PRODUCTS ANGLE IS 105°±3°",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     75.1742424004,
+     131.4748032295,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "64",
+    "blocks": [
+     "DIM:B6D"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "B6D",
+    "dimension_template": "HIINGE FINISHED PRODUCTS ANGLE IS 105°±3°",
+    "dimension_type": 2,
+    "display_fragment": "HIINGE FINISHED PRODUCTS ANGLE IS 105  \\~",
+    "verification": "Native angular template, literal digits and angle agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#65",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "B6D",
+    "dimension_type": 2,
+    "dimension_template": "HIINGE FINISHED PRODUCTS ANGLE IS 105°±3°"
+   }
+  },
+  {
+   "quote": "□18.55",
+   "content": "□18.55",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     327.1806493714,
+     176.5242034761,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "65",
+    "blocks": [
+     "DIM:B82"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "B82",
+    "dimension_template": "□<>",
+    "dimension_type": 0,
+    "geometry_length": 18.55000000000001,
+    "display_fragment": "18.55",
+    "dimension_measurement": 18.55000000000001,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#66",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "B82",
+    "dimension_type": 0,
+    "tolerance": "±0.05",
+    "dimension_template": "□<>",
+    "dimension_measurement": 18.55000000000001
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     327.1806493714,
+     190.7879397398,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "66",
+    "blocks": [
+     "DIM:B82"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "B82",
+    "dimension_template": "□<>",
+    "dimension_type": 0,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "□18.55",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#67",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "B82",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "□18.55",
+    "dimension_template": "□<>"
+   }
+  },
+  {
+   "quote": "18.55",
+   "content": "18.55",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     314.9170835266,
+     174.9462588736,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "67",
+    "blocks": [
+     "DIM:B83"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "B83",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 18.55000000000001,
+    "dimension_measurement": 18.55000000000001,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#68",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "B83",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 18.55000000000001
+   }
+  },
+  {
+   "quote": "18.55",
+   "content": "18.55",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     308.6111339752,
+     175.1789174901,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "68",
+    "blocks": [
+     "DIM:B84"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "B84",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 18.55000000000001,
+    "dimension_measurement": 18.55000000000001,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#69",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "B84",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 18.55000000000001
+   }
+  },
+  {
+   "quote": "18.55",
+   "content": "18.55",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     354.5157976854,
+     151.097584538,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "69",
+    "blocks": [
+     "DIM:B85"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "B85",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 18.55000000000001,
+    "dimension_measurement": 18.55000000000001,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#70",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "B85",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 18.55000000000001
+   }
+  },
+  {
+   "quote": "⌀2.60",
+   "content": "⌀2.60",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     340.3794731404,
+     134.0224644745,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "70",
+    "blocks": [
+     "DIM:BFC"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "BFC",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "2.60",
+    "dimension_measurement": 2.5999999999682095,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#71",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "BFC",
+    "dimension_type": 3,
+    "tolerance": "±0.05",
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 2.5999999999682095
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     345.9170014028,
+     123.5303713144,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "71",
+    "blocks": [
+     "DIM:BFC"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "BFC",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "⌀2.60",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#72",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "BFC",
+    "dimension_type": 3,
+    "dimension_part": "tolerance",
+    "nominal": "⌀2.60",
+    "dimension_template": "⌀<>"
+   }
+  },
+  {
+   "quote": "⌀2.70",
+   "content": "⌀2.70",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     335.1440656951,
+     133.0998082379,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "72",
+    "blocks": [
+     "DIM:C73"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "C73",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "2.70",
+    "dimension_measurement": 2.6999999999778415,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#73",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "C73",
+    "dimension_type": 3,
+    "tolerance": "±0.05",
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 2.6999999999778415
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     340.4772636624,
+     122.5023916859,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "73",
+    "blocks": [
+     "DIM:C73"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "C73",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "⌀2.70",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#74",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "C73",
+    "dimension_type": 3,
+    "dimension_part": "tolerance",
+    "nominal": "⌀2.70",
+    "dimension_template": "⌀<>"
+   }
+  },
+  {
+   "quote": "⌀2.60",
+   "content": "⌀2.60",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     288.985241531,
+     151.9734216898,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "74",
+    "blocks": [
+     "DIM:CEA"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "CEA",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "2.60",
+    "dimension_measurement": 2.599999999975939,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#75",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "CEA",
+    "dimension_type": 3,
+    "tolerance": "±0.05",
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 2.599999999975939
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     300.1917805804,
+     148.0796162673,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "75",
+    "blocks": [
+     "DIM:CEA"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "CEA",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "⌀2.60",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#76",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "CEA",
+    "dimension_type": 3,
+    "dimension_part": "tolerance",
+    "nominal": "⌀2.60",
+    "dimension_template": "⌀<>"
+   }
+  },
+  {
+   "quote": "6.00",
+   "content": "6.00",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     342.8974008186,
+     155.9572524346,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "76",
+    "blocks": [
+     "DIM:CEB"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "CEB",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 6.0,
+    "dimension_measurement": 6.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#77",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "CEB",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 6.0
+   }
+  },
+  {
+   "quote": "90°",
+   "content": "90°",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     208.1127769181,
+     148.858245025,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "77",
+    "blocks": [
+     "DIM:D58"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "D58",
+    "dimension_template": "",
+    "dimension_type": 2,
+    "display_fragment": "90",
+    "dimension_measurement": 90.0,
+    "dimension_scale": 1,
+    "tolerance": "±1",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#78",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "D58",
+    "dimension_type": 2,
+    "tolerance": "±1",
+    "dimension_template": "",
+    "dimension_measurement": 90.0
+   }
+  },
+  {
+   "quote": "±1°",
+   "content": "±1°",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     216.8248648302,
+     148.858245025,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "78",
+    "blocks": [
+     "DIM:D58"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "D58",
+    "dimension_template": "",
+    "dimension_type": 2,
+    "display_fragment": "1",
+    "dimension_part": "tolerance",
+    "nominal": "90°",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#79",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "D58",
+    "dimension_type": 2,
+    "dimension_part": "tolerance",
+    "nominal": "90°",
+    "dimension_template": ""
+   }
+  },
+  {
+   "quote": "⌀2.60",
+   "content": "⌀2.60",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     118.2859437165,
+     188.1795055491,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "79",
+    "blocks": [
+     "DIM:DCF"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "DCF",
+    "dimension_template": "⌀<>",
+    "dimension_type": 0,
+    "geometry_length": 2.5999999999951964,
+    "display_fragment": "2.60",
+    "dimension_measurement": 2.5999999999951964,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#80",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "DCF",
+    "dimension_type": 0,
+    "tolerance": "±0.05",
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 2.5999999999951964
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     124.0719744746,
+     177.822378235,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "80",
+    "blocks": [
+     "DIM:DCF"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "DCF",
+    "dimension_template": "⌀<>",
+    "dimension_type": 0,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "⌀2.60",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#81",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "DCF",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "⌀2.60",
+    "dimension_template": "⌀<>"
+   }
+  },
+  {
+   "quote": "2.00",
+   "content": "2.00",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     107.6676994911,
+     177.9572470169,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "81",
+    "blocks": [
+     "DIM:DD0"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "DD0",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 1.9999999999360338,
+    "dimension_measurement": 1.9999999999360338,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#82",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "DD0",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 1.9999999999360338
+   }
+  },
+  {
+   "quote": "□165.8°",
+   "content": "□165.8°",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     96.3154240449,
+     151.0662017292,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "82",
+    "blocks": [
+     "DIM:E45"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "E45",
+    "dimension_template": "□<>",
+    "dimension_type": 2,
+    "display_fragment": "165.8",
+    "dimension_measurement": 165.8100000038546,
+    "dimension_scale": 1,
+    "tolerance": "±1.0",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#83",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "E45",
+    "dimension_type": 2,
+    "tolerance": "±1.0",
+    "dimension_template": "□<>",
+    "dimension_measurement": 165.8100000038546
+   }
+  },
+  {
+   "quote": "±1.0°",
+   "content": "±1.0°",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     112.227511957,
+     151.0662017292,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "83",
+    "blocks": [
+     "DIM:E45"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "E45",
+    "dimension_template": "□<>",
+    "dimension_type": 2,
+    "display_fragment": "1.0",
+    "dimension_part": "tolerance",
+    "nominal": "□165.8°",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#84",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "E45",
+    "dimension_type": 2,
+    "dimension_part": "tolerance",
+    "nominal": "□165.8°",
+    "dimension_template": "□<>"
+   }
+  },
+  {
+   "quote": "5.50",
+   "content": "5.50",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     230.6738674603,
+     138.7967224705,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "84",
+    "blocks": [
+     "DIM:E46"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "E46",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 5.5,
+    "dimension_measurement": 5.5,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#85",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "E46",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 5.5
+   }
+  },
+  {
+   "quote": "□8.50",
+   "content": "□8.50",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     181.8481951986,
+     135.7967224705,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "85",
+    "blocks": [
+     "DIM:E5B"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "E5B",
+    "dimension_template": "□<>",
+    "dimension_type": 0,
+    "geometry_length": 8.5,
+    "display_fragment": "8.50",
+    "dimension_measurement": 8.5,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#86",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "E5B",
+    "dimension_type": 0,
+    "tolerance": "±0.05",
+    "dimension_template": "□<>",
+    "dimension_measurement": 8.5
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     193.7119314623,
+     135.7967224705,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "86",
+    "blocks": [
+     "DIM:E5B"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "E5B",
+    "dimension_template": "□<>",
+    "dimension_type": 0,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "□8.50",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#87",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "E5B",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "□8.50",
+    "dimension_template": "□<>"
+   }
+  },
+  {
+   "quote": "14.00",
+   "content": "14.00",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     211.2660488995,
+     130.1291127715,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "87",
+    "blocks": [
+     "DIM:E5C"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "E5C",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 14.0,
+    "dimension_measurement": 14.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#88",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "E5C",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 14.0
+   }
+  },
+  {
+   "quote": "□5.00",
+   "content": "□5.00",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     342.6640945251,
+     167.321401219,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "88",
+    "blocks": [
+     "DIM:E71"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "E71",
+    "dimension_template": "□<>",
+    "dimension_type": 0,
+    "geometry_length": 5.0,
+    "display_fragment": "5.00",
+    "dimension_measurement": 5.0,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#89",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "E71",
+    "dimension_type": 0,
+    "tolerance": "±0.05",
+    "dimension_template": "□<>",
+    "dimension_measurement": 5.0
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     354.5278307888,
+     167.321401219,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "89",
+    "blocks": [
+     "DIM:E71"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "E71",
+    "dimension_template": "□<>",
+    "dimension_type": 0,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "□5.00",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#90",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "E71",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "□5.00",
+    "dimension_template": "□<>"
+   }
+  },
+  {
+   "quote": "Ⓟ22.85",
+   "content": "Ⓟ22.85",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     361.9468641469,
+     111.7446669878,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "90",
+    "blocks": [
+     "DIM:F29"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "F29",
+    "dimension_template": "Ⓟ<>",
+    "dimension_type": 0,
+    "geometry_length": 22.850000000000023,
+    "display_fragment": "22.85",
+    "dimension_measurement": 22.850000000000023,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.10",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#91",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "F29",
+    "dimension_type": 0,
+    "tolerance": "±0.10",
+    "dimension_template": "Ⓟ<>",
+    "dimension_measurement": 22.850000000000023
+   }
+  },
+  {
+   "quote": "±0.10",
+   "content": "±0.10",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     361.9468641469,
+     126.0084032515,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "91",
+    "blocks": [
+     "DIM:F29"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "F29",
+    "dimension_template": "Ⓟ<>",
+    "dimension_type": 0,
+    "display_fragment": "0.10",
+    "dimension_part": "tolerance",
+    "nominal": "Ⓟ22.85",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#92",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "F29",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "Ⓟ22.85",
+    "dimension_template": "Ⓟ<>"
+   }
+  },
+  {
+   "quote": "3.10",
+   "content": "3.10",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     315.8891990856,
+     134.7753219985,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "92",
+    "blocks": [
+     "DIM:F2A"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "F2A",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 3.1000000000000227,
+    "dimension_measurement": 3.1000000000000227,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#93",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "F2A",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 3.1000000000000227
+   }
+  },
+  {
+   "quote": "4.60",
+   "content": "4.60",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     177.4890371048,
+     155.911248486,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "93",
+    "blocks": [
+     "DIM:F2B"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "F2B",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 4.599999999999994,
+    "dimension_measurement": 4.599999999999994,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#94",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "F2B",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 4.599999999999994
+   }
+  },
+  {
+   "quote": "□1.18",
+   "content": "□1.18",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     100.9188051095,
+     232.9582963959,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "94",
+    "blocks": [
+     "DIM:F40"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "F40",
+    "dimension_template": "□<>(Axis center to hole)",
+    "dimension_type": 0,
+    "geometry_length": 1.1793531215127777,
+    "display_fragment": "1.18",
+    "dimension_measurement": 1.1793531215127777,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#95",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "F40",
+    "dimension_type": 0,
+    "tolerance": "±0.05",
+    "dimension_template": "□<>(Axis center to hole)",
+    "dimension_measurement": 1.1793531215127777
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     106.7048358677,
+     222.6011690818,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "95",
+    "blocks": [
+     "DIM:F40"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "F40",
+    "dimension_template": "□<>(Axis center to hole)",
+    "dimension_type": 0,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "□1.18",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#96",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "F40",
+    "dimension_type": 0,
+    "dimension_part": "tolerance",
+    "nominal": "□1.18",
+    "dimension_template": "□<>(Axis center to hole)"
+   }
+  },
+  {
+   "quote": "(Axis center to hole)",
+   "content": "(Axis center to hole)",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     111.3868259291,
+     214.2202998509,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "96",
+    "blocks": [
+     "DIM:F40"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "F40",
+    "dimension_template": "□<>(Axis center to hole)",
+    "dimension_type": 0,
+    "dimension_part": "template fragment",
+    "verification": "DXF dimension rendered fragment equals native template"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#97",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "F40",
+    "dimension_type": 0,
+    "dimension_part": "template fragment",
+    "dimension_template": "□<>(Axis center to hole)"
+   }
+  },
+  {
+   "quote": "6.10",
+   "content": "6.10",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     175.0000538515,
+     168.4057854042,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "97",
+    "blocks": [
+     "DIM:F41"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "F41",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 6.100000000000023,
+    "dimension_measurement": 6.100000000000023,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#98",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "F41",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 6.100000000000023
+   }
+  },
+  {
+   "quote": "7.50",
+   "content": "7.50",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     212.6541968449,
+     170.492767619,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "98",
+    "blocks": [
+     "DIM:F42"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "F42",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 7.5,
+    "dimension_measurement": 7.5,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#99",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "F42",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 7.5
+   }
+  },
+  {
+   "quote": "7.80",
+   "content": "7.80",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     191.8839739966,
+     170.696876283,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "99",
+    "blocks": [
+     "DIM:F43"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "F43",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 7.800000000000011,
+    "dimension_measurement": 7.800000000000011,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#100",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "F43",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 7.800000000000011
+   }
+  },
+  {
+   "quote": "⌀1.30",
+   "content": "⌀1.30",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     162.7931423491,
+     251.0647831198,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "100",
+    "blocks": [
+     "DIM:FBA"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "FBA",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "1.30",
+    "dimension_measurement": 1.299999999951117,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#101",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "FBA",
+    "dimension_type": 3,
+    "tolerance": "±0.05",
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 1.299999999951117
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     173.5088950281,
+     245.9735276108,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "101",
+    "blocks": [
+     "DIM:FBA"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "FBA",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "⌀1.30",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#102",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "FBA",
+    "dimension_type": 3,
+    "dimension_part": "tolerance",
+    "nominal": "⌀1.30",
+    "dimension_template": "⌀<>"
+   }
+  },
+  {
+   "quote": "2.10",
+   "content": "2.10",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     133.3060751891,
+     154.3858634357,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "102",
+    "blocks": [
+     "DIM:FBB"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "FBB",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 2.100000000017069,
+    "dimension_measurement": 2.100000000017069,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#103",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "FBB",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 2.100000000017069
+   }
+  },
+  {
+   "quote": "2-",
+   "content": "2-",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     326.0255650933,
+     134.8988195242,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "103",
+    "blocks": [
+     "DIM:1032"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "1032",
+    "dimension_template": "2-⌀<>",
+    "dimension_type": 3,
+    "dimension_part": "template fragment",
+    "verification": "DXF dimension rendered fragment equals native template"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#104",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "1032",
+    "dimension_type": 3,
+    "dimension_part": "template fragment",
+    "dimension_template": "2-⌀<>"
+   }
+  },
+  {
+   "quote": "⌀2.70",
+   "content": "⌀2.70",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     329.8445726529,
+     127.4863218286,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "104",
+    "blocks": [
+     "DIM:1032"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "1032",
+    "dimension_template": "2-⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "2.70",
+    "dimension_measurement": 2.699999999992744,
+    "dimension_scale": 1.0,
+    "tolerance": "±0.05",
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#105",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "1032",
+    "dimension_type": 3,
+    "tolerance": "±0.05",
+    "dimension_template": "2-⌀<>",
+    "dimension_measurement": 2.699999999992744
+   }
+  },
+  {
+   "quote": "±0.05",
+   "content": "±0.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     335.2781527286,
+     116.9400217335,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "105",
+    "blocks": [
+     "DIM:1032"
+    ],
+    "entity": "TEXT",
+    "dimension_handle": "1032",
+    "dimension_template": "2-⌀<>",
+    "dimension_type": 3,
+    "display_fragment": "0.05",
+    "dimension_part": "tolerance",
+    "nominal": "⌀2.70",
+    "verification": "DXF symmetric DIMTP/DIMTM and rendered tolerance"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#106",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "1032",
+    "dimension_type": 3,
+    "dimension_part": "tolerance",
+    "nominal": "⌀2.70",
+    "dimension_template": "2-⌀<>"
+   }
+  },
+  {
+   "quote": "REV\tDESCRIPTION OF CHANGE\tREV BY\tDATE\n\t\t\t",
+   "content": [
+    [
+     "REV",
+     "DESCRIPTION OF CHANGE",
+     "REV BY",
+     "DATE"
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "type": "table",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "1033",
+    "blocks": [],
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     320.0,
+     276.0,
+     0.0
+    ],
+    "declared_shape": [
+     2,
+     4
+    ],
+    "formatting_removed": true,
+    "verification": "DXF table cells and display block agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#107",
+   "category": "修订栏",
+   "structure": {
+    "rows": 2,
+    "columns": 4
+   }
+  },
+  {
+   "quote": "\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\tDESIGNED BY\t\t\tDRAWN BY\t\t\n\t\t\t\t\t\t\t\t\n\t\t\tCHECKED BY\t\t\tAPPROVED BY\t\t\nMODEL\t\t\t\t\t\t\t\t\nTHIRD ANGLE PROJECTION\t\t\tISSUED DATE\t\t\t\tSCALE\tUNIT\n\t\t\tJun-27-23\t\t\t\t1.000\tmm\n\t\t\tDRAWING FILE NAME\t\t\t\t\t\n\t\t\tHinge_R_Assy\t\t\t\t\t\n\t\t\tSIZE\tSHEET\t\t\tREVISION\tVERSION\n\t\t\tA3\t2\tOF\t2\t0\t0",
+   "content": [
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "DESIGNED BY",
+     "",
+     "",
+     "DRAWN BY",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "CHECKED BY",
+     "",
+     "",
+     "APPROVED BY",
+     "",
+     ""
+    ],
+    [
+     "MODEL",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "THIRD ANGLE PROJECTION",
+     "",
+     "",
+     "ISSUED DATE",
+     "",
+     "",
+     "",
+     "SCALE",
+     "UNIT"
+    ],
+    [
+     "",
+     "",
+     "",
+     "Jun-27-23",
+     "",
+     "",
+     "",
+     "1.000",
+     "mm"
+    ],
+    [
+     "",
+     "",
+     "",
+     "DRAWING FILE NAME",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "Hinge_R_Assy",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "SIZE",
+     "SHEET",
+     "",
+     "",
+     "REVISION",
+     "VERSION"
+    ],
+    [
+     "",
+     "",
+     "",
+     "A3",
+     "2",
+     "OF",
+     "2",
+     "0",
+     "0"
+    ]
+   ],
+   "type": "table",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "1034",
+    "blocks": [],
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     324.0,
+     60.0,
+     0.0
+    ],
+    "declared_shape": [
+     12,
+     9
+    ],
+    "formatting_removed": true,
+    "verification": "DXF table cells and display block agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#108",
+   "category": "标题栏",
+   "structure": {
+    "rows": 12,
+    "columns": 9
+   }
+  },
+  {
+   "quote": "UNLESS SPECIFIED\nTOLERANCE ARE:\t\t\n\t\t\n300 ABOVE :\t\t±0.20\n300    X    150 :\t\t±0.15\n150    X    50 :\t\t±0.10\n50    X    20 :\t\t±0.075\n20mm BELOW :\t\t±0.05\nANGLES :\t\t±1°\nFLATNESS :\t\t⏥0.20\nCONCENTRICITY :\t\t±0.05",
+   "content": [
+    [
+     "UNLESS SPECIFIED\nTOLERANCE ARE:",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "300 ABOVE :",
+     "",
+     "±0.20"
+    ],
+    [
+     "300    X    150 :",
+     "",
+     "±0.15"
+    ],
+    [
+     "150    X    50 :",
+     "",
+     "±0.10"
+    ],
+    [
+     "50    X    20 :",
+     "",
+     "±0.075"
+    ],
+    [
+     "20mm BELOW :",
+     "",
+     "±0.05"
+    ],
+    [
+     "ANGLES :",
+     "",
+     "±1°"
+    ],
+    [
+     "FLATNESS :",
+     "",
+     "⏥0.20"
+    ],
+    [
+     "CONCENTRICITY :",
+     "",
+     "±0.05"
+    ]
+   ],
+   "type": "table",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "104C",
+    "blocks": [],
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     302.0000000915,
+     51.0,
+     0.0
+    ],
+    "declared_shape": [
+     10,
+     3
+    ],
+    "formatting_removed": true,
+    "range_symbols": [
+     {
+      "row": 4,
+      "marks": [
+       {
+        "symbol": "≥",
+        "handle": "5F8",
+        "xy": [
+         305.4746715039,
+         40.708152711574996
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "5F5",
+        "xy": [
+         309.504260194,
+         40.60655628975
+        ]
+       }
+      ]
+     },
+     {
+      "row": 5,
+      "marks": [
+       {
+        "symbol": ">",
+        "handle": "5F7",
+        "xy": [
+         305.7192180597,
+         37.51921472675
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "5F4",
+        "xy": [
+         310.0495793076,
+         37.65687562935
+        ]
+       }
+      ]
+     },
+     {
+      "row": 6,
+      "marks": [
+       {
+        "symbol": ">",
+        "handle": "5F6",
+        "xy": [
+         305.7106496264,
+         34.55765467125
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "5F3",
+        "xy": [
+         309.9093031742,
+         34.642073269875
+        ]
+       }
+      ]
+     }
+    ],
+    "geometry_marks": [
+     {
+      "row": 3,
+      "column": 3,
+      "original": "0.20",
+      "handles": [
+       "1035",
+       "1036",
+       "1037"
+      ],
+      "display": "±0.20",
+      "xyz": [
+       316.8000000915,
+       44.0,
+       0.0
+      ]
+     },
+     {
+      "row": 4,
+      "column": 3,
+      "original": "0.15",
+      "handles": [
+       "1038",
+       "1039",
+       "103A"
+      ],
+      "display": "±0.15",
+      "xyz": [
+       316.8000000915,
+       41.0,
+       0.0
+      ]
+     },
+     {
+      "row": 5,
+      "column": 3,
+      "original": "0.10",
+      "handles": [
+       "103B",
+       "103C",
+       "103D"
+      ],
+      "display": "±0.10",
+      "xyz": [
+       316.8000000915,
+       38.0,
+       0.0
+      ]
+     },
+     {
+      "row": 6,
+      "column": 3,
+      "original": "0.075",
+      "handles": [
+       "103E",
+       "103F",
+       "1040"
+      ],
+      "display": "±0.075",
+      "xyz": [
+       316.8000000915,
+       35.0,
+       0.0
+      ]
+     },
+     {
+      "row": 7,
+      "column": 3,
+      "original": "0.05",
+      "handles": [
+       "1041",
+       "1042",
+       "1043"
+      ],
+      "display": "±0.05",
+      "xyz": [
+       316.8000000915,
+       32.0,
+       0.0
+      ]
+     },
+     {
+      "row": 8,
+      "column": 3,
+      "original": "1",
+      "handles": [
+       "1044",
+       "1045",
+       "1046",
+       "1047"
+      ],
+      "display": "±1°",
+      "xyz": [
+       316.8000000915,
+       29.0,
+       0.0
+      ]
+     },
+     {
+      "row": 9,
+      "column": 3,
+      "original": "0.20",
+      "handles": [
+       "1048"
+      ],
+      "display": "⏥0.20",
+      "xyz": [
+       316.8000000915,
+       26.0,
+       0.0
+      ]
+     },
+     {
+      "row": 10,
+      "column": 3,
+      "original": "0.05",
+      "handles": [
+       "1049",
+       "104A",
+       "104B"
+      ],
+      "display": "±0.05",
+      "xyz": [
+       316.8000000915,
+       23.0,
+       0.0
+      ]
+     }
+    ],
+    "verified_mark_layout": true,
+    "verification": "DXF text cells and independently located graphic marks; reading order only"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#109",
+   "category": "公差表",
+   "structure": {
+    "rows": 10,
+    "columns": 3,
+    "range_symbols": [
+     {
+      "row": 4,
+      "marks": [
+       {
+        "symbol": "≥",
+        "handle": "5F8",
+        "xy": [
+         305.4746715039,
+         40.708152711574996
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "5F5",
+        "xy": [
+         309.504260194,
+         40.60655628975
+        ]
+       }
+      ]
+     },
+     {
+      "row": 5,
+      "marks": [
+       {
+        "symbol": ">",
+        "handle": "5F7",
+        "xy": [
+         305.7192180597,
+         37.51921472675
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "5F4",
+        "xy": [
+         310.0495793076,
+         37.65687562935
+        ]
+       }
+      ]
+     },
+     {
+      "row": 6,
+      "marks": [
+       {
+        "symbol": ">",
+        "handle": "5F6",
+        "xy": [
+         305.7106496264,
+         34.55765467125
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "5F3",
+        "xy": [
+         309.9093031742,
+         34.642073269875
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "quote": "Base top view",
+   "content": "Base top view",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "13_5_hinge_r_assy_2.dxf",
+    "xyz": [
+     316.8467388745,
+     101.8378204084,
+     0.0
+    ],
+    "layer": "DETAIL",
+    "layout": "Model",
+    "handle": "104D",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "13_5_hinge_r_assy_2.dxf#110",
+   "category": "文字标注",
+   "structure": {}
+  }
+ ],
+ "unparsed": []
+}

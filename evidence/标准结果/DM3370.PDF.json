@@ -1,0 +1,7201 @@
+{
+ "file": "DM3370.PDF",
+ "items": [
+  {
+   "id": "DM3370.PDF#1",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     95.144,
+     4.272759999999948,
+     102.02378,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#2",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     256.3219,
+     4.272759999999948,
+     263.20168,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#3",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     417.2149,
+     4.272759999999948,
+     424.67316,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#4",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     578.3928,
+     4.272759999999948,
+     585.85106,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#5",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     739.8557999999999,
+     4.272759999999948,
+     746.7355799999999,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#6",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     54.957681199999996,
+     17.737701741100068,
+     160.9417023968,
+     26.737703541100018
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Top Copper (Scale 1:1.67)",
+   "content": "Top Copper (Scale 1:1.67)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#7",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     288.13362425566436,
+     17.142776894087774,
+     404.1167634353339,
+     26.142787694093272
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Signal Layer 1 (Scale 1:1.67)",
+   "content": "Signal Layer 1 (Scale 1:1.67)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#8",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     55.75151322453917,
+     604.5243229242366,
+     63.25152222454369
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "FABRICATION NOTES:",
+   "content": "FABRICATION NOTES:",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#9",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     73.00153392454956,
+     678.2794114302809,
+     80.50154292455409
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Fabricate per IPC-6011 & IPC-6012 CLASS 2",
+   "content": "Fabricate per IPC-6011 & IPC-6012 CLASS 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#10",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     6.1275,
+     83.18215999999995,
+     11.870980000000001,
+     93.51216
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#11",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     81.6265442745547,
+     633.6993579342542,
+     89.12655327455917
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Inspect per IPC-A-600 CLASS 2",
+   "content": "Inspect per IPC-A-600 CLASS 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#12",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     830.0173000000001,
+     83.18215999999995,
+     835.7607800000001,
+     93.51216
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#13",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     90.25155462455984,
+     594.5643109722306,
+     97.75156362456431
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Test per IPC-TM-650",
+   "content": "Test per IPC-TM-650",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#14",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     107.50157532457018,
+     615.3918359652431,
+     115.00158432457465
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* PCB has 6 copper layers",
+   "content": "* PCB has 6 copper layers",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#15",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     116.12658567457538,
+     748.5694957783226,
+     123.62659467457985
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* Copper thicknesses are finished and include base foil plus Cu",
+   "content": "* Copper thicknesses are finished and include base foil plus Cu",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#16",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     124.75159602458052,
+     608.2668274152388,
+     132.251605024585
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "plating on plated layers.",
+   "content": "plating on plated layers.",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#17",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     133.37660637458566,
+     631.824355684253,
+     140.87661537459013
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* PCB thickness: 63mil +/- 3mil",
+   "content": "* PCB thickness: 63mil +/- 3mil",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#18",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     142.00161672459086,
+     683.2894174422837,
+     149.50162572459533
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* Min. trace width/clearance: 0.089mm/0.1mm",
+   "content": "* Min. trace width/clearance: 0.089mm/0.1mm",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#19",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     150.62662707459606,
+     632.7993568542536,
+     158.12663607460053
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* Min. hole drill/ring: 8mil/16mil",
+   "content": "* Min. hole drill/ring: 8mil/16mil",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#20",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     159.2516374246012,
+     751.0519987573241,
+     166.75164642460567
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* Soldermask gang relief is allowed for pads in same footprint, if",
+   "content": "* Soldermask gang relief is allowed for pads in same footprint, if",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#21",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     167.87664777460634,
+     587.8593029262266,
+     175.3766567746108
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "footprint is NSMD.",
+   "content": "footprint is NSMD.",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#22",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     176.50165812461154,
+     707.7694468182984,
+     184.001667124616
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* Silkscreen, non-conductive epoxy ink, color: white",
+   "content": "* Silkscreen, non-conductive epoxy ink, color: white",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#23",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     185.12666847461674,
+     617.4543384402443,
+     192.6266774746212
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* Solder mask color: green",
+   "content": "* Solder mask color: green",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#24",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     193.75167882462188,
+     744.06199036932,
+     201.25168782462634
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* Remove slikscreen as needed to prevent ink on any exposed",
+   "content": "* Remove slikscreen as needed to prevent ink on any exposed",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#25",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     54.86205538087481,
+     203.10290955523408,
+     140.83008976807824,
+     212.10291315523443
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GND 1 (Scale 1:1.67)",
+   "content": "GND 1 (Scale 1:1.67)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#26",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     287.8947018167421,
+     202.41227642237612,
+     373.8627877847764,
+     211.41228542237974
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GND 2 (Scale 1:1.67)",
+   "content": "GND 2 (Scale 1:1.67)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#27",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     202.37668917462702,
+     547.5017544972025,
+     209.87669817463149
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "copper",
+   "content": "copper",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#28",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     211.00169952463222,
+     599.9493174342339,
+     218.50170852463668
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* Surface finish: ENIG",
+   "content": "* Surface finish: ENIG",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#29",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     219.6267098746374,
+     675.9319086132793,
+     227.12671887464188
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* Hole dimensions are finished size, +/-3mil",
+   "content": "* Hole dimensions are finished size, +/-3mil",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#30",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     6.1275,
+     223.00106,
+     11.870980000000001,
+     233.33105999999998
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#31",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     830.0173000000001,
+     223.00106,
+     835.7607800000001,
+     233.33105999999998
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#32",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     228.25172022464255,
+     680.5144141122821,
+     235.75172922464702
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* Linear board dimension tolerance: +/-10mil",
+   "content": "* Linear board dimension tolerance: +/-10mil",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#33",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     236.8767305746477,
+     752.7470007913251,
+     244.37673957465216
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* Bow, twist, warp not to exceed 0.75% of greatest diagonal span",
+   "content": "* Bow, twist, warp not to exceed 0.75% of greatest diagonal span",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#34",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     245.5017409246529,
+     738.1219832413166,
+     253.00174992465736
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* PCB shall be UL Recognized printed wiring board (ZPMV2),",
+   "content": "* PCB shall be UL Recognized printed wiring board (ZPMV2),",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#35",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     254.12675127465803,
+     646.5993734142619,
+     261.6267602746625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "minimum flammability rating 94V-0",
+   "content": "minimum flammability rating 94V-0",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#36",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     262.75176162466323,
+     756.5195053183274,
+     270.2517706246677
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* PCB shall be marked with fabricator company or trade name, UL",
+   "content": "* PCB shall be marked with fabricator company or trade name, UL",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#37",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     271.3767719746684,
+     724.0144663123081,
+     278.87678097467284
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "mark, and date code using legend ink on secondary side",
+   "content": "mark, and date code using legend ink on secondary side",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#38",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     280.00178232467357,
+     744.4369908193203,
+     287.50179132467804
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* All PCBs shall be electrically tested for opens and shorts per",
+   "content": "* All PCBs shall be electrically tested for opens and shorts per",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#39",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     288.6267926746787,
+     725.709468346309,
+     296.1268016746832
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "gerber. Test marking shall be marked on secondard side.",
+   "content": "gerber. Test marking shall be marked on secondard side.",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#40",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     305.87681337468905,
+     737.7469827913162,
+     313.3768223746935
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Fabricator shall panelize the PCB using mouse bites and tab",
+   "content": "Fabricator shall panelize the PCB using mouse bites and tab",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#41",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     314.50182372469425,
+     632.3718563412533,
+     322.0018327246987
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "routing. V-scoring not allowed.",
+   "content": "routing. V-scoring not allowed.",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#42",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     331.7518444247046,
+     753.3470015113256,
+     339.25185342470905
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Controlled impedance differential pairs shall be within +/-10% for",
+   "content": "Controlled impedance differential pairs shall be within +/-10% for",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#43",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     340.3768547747097,
+     745.0969916113207,
+     347.8768637747142
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "100ohm targets, and +/-10% for 90ohm targets. See Sheet 3 for",
+   "content": "100ohm targets, and +/-10% for 90ohm targets. See Sheet 3 for",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#44",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.5192245181875,
+     349.00186512471487,
+     753.9770022673259,
+     356.5018741247194
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "transmission line details and location of 90ohm differential pairs.",
+   "content": "transmission line details and location of 90ohm differential pairs.",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#45",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     6.1275,
+     362.81996,
+     11.870980000000001,
+     373.14995999999996
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#46",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     830.0173000000001,
+     362.81996,
+     835.7607800000001,
+     373.14995999999996
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#47",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     53.0852398701488,
+     387.0837738886578,
+     132.5462875467583,
+     396.0837792886589
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "PWR (Scale 1:1.67)",
+   "content": "PWR (Scale 1:1.67)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#48",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     279.5898319728496,
+     388.14056326383115,
+     398.5609271496781,
+     397.1405704638333
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Bottom Copper (Scale 1:1.67)",
+   "content": "Bottom Copper (Scale 1:1.67)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#49",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     6.127500000000055,
+     502.63886,
+     11.870980000000056,
+     512.9688600000001
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#50",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     830.0173000000001,
+     502.63886,
+     835.7607800000001,
+     512.9688600000001
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#51",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     487.85198291752687,
+     510.09195843269134,
+     544.725551165761,
+     519.0919692326968
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Title: DM3370",
+   "content": "Title: DM3370",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#52",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     488.027183127767,
+     528.9179810239026,
+     622.9609450481678,
+     536.7598904341875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Number:DXXXX Revision:R5M2E5",
+   "content": "Number:DXXXX Revision:R5M2E5",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#53",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     487.9831830749669,
+     546.9180026239134,
+     720.4198119987261,
+     554.449511661718
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Date:24/05/2023 Sheet:1 of 3 PROPRIETARY AND CONFIDENTIAL",
+   "content": "Date:24/05/2023 Sheet:1 of 3 PROPRIETARY AND CONFIDENTIAL",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#54",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     630.3769539473722,
+     559.3287175167609,
+     822.3801843510872,
+     564.5787238167641
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "THE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY",
+   "content": "THE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#55",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     487.8929829667269,
+     564.8341241232441,
+     817.1616780888841,
+     572.4180332239287
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Drawn by: David Malovrh OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR",
+   "content": "Drawn by: David Malovrh OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#56",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     630.3769539473722,
+     571.4037320067682,
+     801.968159856675,
+     576.6537383067713
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "AS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.",
+   "content": "AS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#57",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     95.144,
+     581.54836,
+     102.02378,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#58",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     256.3219,
+     581.54836,
+     263.20168,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#59",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     417.2149,
+     581.54836,
+     424.67316,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#60",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     578.3928,
+     581.54836,
+     585.85106,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#61",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     739.8557999999999,
+     581.54836,
+     746.7355799999999,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#62",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     521.1572672526041,
+     278.21685791015625,
+     746.086669921875,
+     288.7873942057292
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "*AllPCBsshallbeelectricallytestedforopensandshortsper",
+   "content": "*AllPCBsshallbeelectricallytestedforopensandshortsper",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#63",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     522.0060628255209,
+     305.27744547526044,
+     738.4475911458334,
+     313.73388671875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "FabricatorshallpanelizethePCBusingmousebitesandtab",
+   "content": "FabricatorshallpanelizethePCBusingmousebitesandtab",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#64",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     521.5816650390625,
+     348.4053141276042,
+     754.5746256510416,
+     357.2845458984375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "transmissionlinedetailsandlocationof90ohmdifferentialpairs.",
+   "content": "transmissionlinedetailsandlocationof90ohmdifferentialpairs.",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#65",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     662.9052327473959,
+     506.9635416666667,
+     792.3457845052084,
+     541.6349283854166
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "LUXonis",
+   "content": "LUXonis",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#66",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     488.4788411458333,
+     510.7689208984375,
+     505.4546305338542,
+     518.3797200520834
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Title:",
+   "content": "Title:",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#67",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     510.1230061848958,
+     509.9232991536458,
+     545.7721761067709,
+     518.8025309244791
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "DM3370",
+   "content": "DM3370",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#68",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     487.6300455729167,
+     528.5274658203125,
+     546.6209716796875,
+     536.98388671875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Number:DxXXX",
+   "content": "Number:DxXXX",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#69",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     561.0504150390625,
+     528.5274658203125,
+     624.2852783203125,
+     536.98388671875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Revision:R5M2E5",
+   "content": "Revision:R5M2E5",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#70",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     487.6300455729167,
+     546.2859700520834,
+     546.1965738932291,
+     554.7423909505209
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Date:24/05/2023",
+   "content": "Date:24/05/2023",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#71",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     558.9284261067709,
+     545.8631591796875,
+     611.1290283203125,
+     554.319580078125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Sheet:1of3",
+   "content": "Sheet:1of3",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#72",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     630.226806640625,
+     546.2859700520834,
+     721.04736328125,
+     553.0511067708334
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "PROPRIETARYAND CONFIDENTIAL",
+   "content": "PROPRIETARYAND CONFIDENTIAL",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#73",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     486.78125,
+     563.1988525390625,
+     574.6310628255209,
+     573.3465576171875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Drawn by:David Malovrh",
+   "content": "Drawn by:David Malovrh",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#74",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 1,
+    "bbox": [
+     630.226806640625,
+     564.89013671875,
+     819.0826822916666,
+     571.6552734375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTIONIN PART OR",
+   "content": "OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTIONIN PART OR",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#75",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     95.144,
+     4.272759999999948,
+     102.02378,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#76",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     256.3219,
+     4.272759999999948,
+     263.20168,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#77",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     417.2149,
+     4.272759999999948,
+     424.67316,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#78",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     578.3928,
+     4.272759999999948,
+     585.85106,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#79",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     739.8557999999999,
+     4.272759999999948,
+     746.7355799999999,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#80",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     58.509913,
+     44.61390300000005,
+     138.519913,
+     53.61390300000005
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Layer Stack Legend",
+   "content": "Layer Stack Legend",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#81",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     194.73821299999997,
+     56.46390300000007,
+     493.92121299999997,
+     65.46390300000007
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Layer Thickness Type Gerber Df Dk",
+   "content": "Layer Thickness Type Gerber Df Dk",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#82",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     194.73821299999997,
+     69.98980300000005,
+     251.88971299999997,
+     80.48980300000005
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Top Overlay",
+   "content": "Top Overlay",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#83",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     369.55571299999997,
+     69.98980300000005,
+     456.63521299999996,
+     80.48980300000005
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Legend GTO",
+   "content": "Legend GTO",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#84",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     6.1275,
+     83.18215999999995,
+     11.870980000000001,
+     93.51216
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#85",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     830.0173000000001,
+     83.18215999999995,
+     835.7607800000001,
+     93.51216
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#86",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     194.73821299999997,
+     89.31680300000005,
+     497.507713,
+     99.81680300000005
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Top Mask 0.59mil(0.015mm) Solder Mask GTS 3,8",
+   "content": "Top Mask 0.59mil(0.015mm) Solder Mask GTS 3,8",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#87",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     194.73821299999997,
+     108.46790300000004,
+     451.400213,
+     117.46790300000004
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Top Copper 1.38mil(0.035mm) Signal GTL",
+   "content": "Top Copper 1.38mil(0.035mm) Signal GTL",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#88",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     273.098213,
+     126.24580300000002,
+     503.345713,
+     136.74580300000002
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3.94mil(0.100mm) Dielectric 4,05",
+   "content": "3.94mil(0.100mm) Dielectric 4,05",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#89",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     194.73821299999997,
+     145.39690300000007,
+     445.910213,
+     154.39690300000007
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GND 1 0.71mil(0.018mm) Signal G1",
+   "content": "GND 1 0.71mil(0.018mm) Signal G1",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#90",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     273.098213,
+     158.92280300000004,
+     497.507713,
+     169.42280300000004
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "22.24mil(0.565mm) Dielectric 4,5",
+   "content": "22.24mil(0.565mm) Dielectric 4,5",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#91",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     194.73821299999997,
+     173.82190300000002,
+     445.910213,
+     182.82190300000002
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "PWR 0.71mil(0.018mm) Signal G2",
+   "content": "PWR 0.71mil(0.018mm) Signal G2",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#92",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     273.098213,
+     191.599803,
+     503.345713,
+     202.099803
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "5.00mil(0.127mm) Dielectric 4,25",
+   "content": "5.00mil(0.127mm) Dielectric 4,25",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#93",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     194.73821299999997,
+     210.750903,
+     445.910213,
+     219.750903
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Signal Layer 1 0.71mil(0.018mm) Signal G3",
+   "content": "Signal Layer 1 0.71mil(0.018mm) Signal G3",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#94",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     6.1275,
+     223.00106,
+     11.870980000000001,
+     233.33105999999998
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#95",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     273.098213,
+     224.27680299999997,
+     497.507713,
+     234.77680299999997
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "22.24mil(0.565mm) Dielectric 4,5",
+   "content": "22.24mil(0.565mm) Dielectric 4,5",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#96",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     830.0173000000001,
+     223.00106,
+     835.7607800000001,
+     233.33105999999998
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#97",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     194.73821299999997,
+     239.175903,
+     445.910213,
+     248.175903
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GND 2 0.71mil(0.018mm) Signal G4",
+   "content": "GND 2 0.71mil(0.018mm) Signal G4",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#98",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     273.098213,
+     256.953803,
+     503.345713,
+     267.453803
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3.94mil(0.100mm) Dielectric 4,05",
+   "content": "3.94mil(0.100mm) Dielectric 4,05",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#99",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     194.73821299999997,
+     276.10490300000004,
+     451.904213,
+     285.10490300000004
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Bottom Copper 1.38mil(0.035mm) Signal GBL",
+   "content": "Bottom Copper 1.38mil(0.035mm) Signal GBL",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#100",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     194.73821299999997,
+     293.88280299999997,
+     497.507713,
+     304.38280299999997
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Bottom Mask 0.59mil(0.015mm) Solder Mask GBS 3,8",
+   "content": "Bottom Mask 0.59mil(0.015mm) Solder Mask GBS 3,8",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#101",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     194.73821299999997,
+     313.209803,
+     267.04121299999997,
+     323.709803
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Bottom Overlay",
+   "content": "Bottom Overlay",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#102",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     369.55571299999997,
+     313.209803,
+     457.223213,
+     323.709803
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Legend GBO",
+   "content": "Legend GBO",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#103",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     58.509913,
+     326.654161,
+     98.991913,
+     335.654161
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Drill Table",
+   "content": "Drill Table",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#104",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     191.73821299999997,
+     327.17550300000005,
+     334.20821300000006,
+     336.17550300000005
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Total thickness: 64.13mil(1.629mm)",
+   "content": "Total thickness: 64.13mil(1.629mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#105",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     61.793413,
+     337.287561,
+     423.332413,
+     346.287561
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Symbol Count Hole Size Plated Hole Type Via / Pad Pad Shape",
+   "content": "Symbol Count Hole Size Plated Hole Type Via / Pad Pad Shape",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#106",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     98.370313,
+     349.854561,
+     408.824413,
+     358.854561
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "21 7.87mil(0.200mm) Plated Round (Mixed) (Mixed)",
+   "content": "21 7.87mil(0.200mm) Plated Round (Mixed) (Mixed)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#107",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     6.1275,
+     362.4214609999999,
+     408.824413,
+     373.14995999999996
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3 1739 8.00mil(0.203mm) Plated Round (Mixed) (Mixed)",
+   "content": "3 1739 8.00mil(0.203mm) Plated Round (Mixed) (Mixed)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#108",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     830.0173000000001,
+     362.81996,
+     835.7607800000001,
+     373.14995999999996
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#109",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     98.370313,
+     374.98836099999994,
+     348.736513,
+     383.98836099999994
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "16 10.00mil(0.254mm) Plated Round Via",
+   "content": "16 10.00mil(0.254mm) Plated Round Via",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#110",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     64.793413,
+     388.45526099999995,
+     348.736513,
+     397.45526099999995
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "A 6 11.81mil(0.300mm) Plated Round Via",
+   "content": "A 6 11.81mil(0.300mm) Plated Round Via",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#111",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     98.370313,
+     401.02226099999996,
+     415.349413,
+     410.02226099999996
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "6 19.69mil(0.500mm) Non-Plated Round Pad Rounded",
+   "content": "6 19.69mil(0.500mm) Non-Plated Round Pad Rounded",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#112",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     98.370313,
+     413.589161,
+     415.349413,
+     422.589161
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "2 19.69mil(0.500mm) Plated Slot Pad Rounded",
+   "content": "2 19.69mil(0.500mm) Plated Slot Pad Rounded",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#113",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     98.370313,
+     426.1560609999999,
+     415.349413,
+     435.1560609999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4 23.62mil(0.600mm) Plated Slot Pad Rounded",
+   "content": "4 23.62mil(0.600mm) Plated Slot Pad Rounded",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#114",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     98.370313,
+     438.7230609999999,
+     415.349413,
+     447.7230609999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4 27.56mil(0.700mm) Plated Slot Pad Rounded",
+   "content": "4 27.56mil(0.700mm) Plated Slot Pad Rounded",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#115",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     98.370313,
+     451.28996099999995,
+     415.349413,
+     460.28996099999995
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3 43.31mil(1.100mm) Non-Plated Round Pad Rounded",
+   "content": "3 43.31mil(1.100mm) Non-Plated Round Pad Rounded",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#116",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     98.370313,
+     463.856861,
+     415.349413,
+     472.856861
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "6 47.24mil(1.200mm) Plated Round Pad Rounded",
+   "content": "6 47.24mil(1.200mm) Plated Round Pad Rounded",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#117",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     98.370313,
+     476.42376099999996,
+     415.349413,
+     485.42376099999996
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1 62.99mil(1.600mm) Non-Plated Round Pad Rounded",
+   "content": "1 62.99mil(1.600mm) Non-Plated Round Pad Rounded",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#118",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     64.793413,
+     489.89076099999994,
+     415.349413,
+     498.89076099999994
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "D 2 108.27mil(2.750mm) Plated Round Pad Rounded",
+   "content": "D 2 108.27mil(2.750mm) Plated Round Pad Rounded",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#119",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     6.127500000000055,
+     502.457661,
+     415.349413,
+     512.9688600000001
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4 4 118.11mil(3.000mm) Plated Round Pad Rounded",
+   "content": "4 4 118.11mil(3.000mm) Plated Round Pad Rounded",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#120",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     830.0173000000001,
+     502.63886,
+     835.7607800000001,
+     512.9688600000001
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#121",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     487.8198,
+     510.1790000000001,
+     544.6934,
+     519.1790000000001
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Title: DM3370",
+   "content": "Title: DM3370",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#122",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     64.793413,
+     515.9245609999999,
+     415.349413,
+     524.9245609999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "C 2 169.29mil(4.300mm) Plated Round Pad Rounded",
+   "content": "C 2 169.29mil(4.300mm) Plated Round Pad Rounded",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#123",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     98.370313,
+     528.4915609999999,
+     622.9286,
+     537.4915609999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1 173.23mil(4.400mm) Plated Round Pad Rounded Number:DXXXX Revision:R5M2E5",
+   "content": "1 173.23mil(4.400mm) Plated Round Pad Rounded Number:DXXXX Revision:R5M2E5",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#124",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     98.370313,
+     539.408461,
+     140.868313,
+     548.408461
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1817 Total",
+   "content": "1817 Total",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#125",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     487.95099999999996,
+     547.0051000000001,
+     720.3874500000001,
+     554.5365000000002
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Date:24/05/2023 Sheet:2 of 3 PROPRIETARY AND CONFIDENTIAL",
+   "content": "Date:24/05/2023 Sheet:2 of 3 PROPRIETARY AND CONFIDENTIAL",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#126",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     630.3447000000001,
+     559.4157,
+     822.3477,
+     564.6657
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "THE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY",
+   "content": "THE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#127",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     487.8608,
+     564.9211000000001,
+     817.1292000000001,
+     572.5051000000001
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Drawn by: David Malovrh OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR",
+   "content": "Drawn by: David Malovrh OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#128",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     630.3447000000001,
+     571.4907000000001,
+     801.9357000000001,
+     576.7407000000001
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "AS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.",
+   "content": "AS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#129",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     95.144,
+     581.54836,
+     102.02378,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#130",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     256.3219,
+     581.54836,
+     263.20168,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#131",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     417.2149,
+     581.54836,
+     424.67316,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#132",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     578.3928,
+     581.54836,
+     585.85106,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#133",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     739.8557999999999,
+     581.54836,
+     746.7355799999999,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#134",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     193.5241902669271,
+     54.96685282389323,
+     219.41229248046875,
+     67.22869364420573
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Layer",
+   "content": "Layer",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#135",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     271.6129150390625,
+     54.12121073404948,
+     315.3256022135417,
+     66.80586751302083
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Thickness",
+   "content": "Thickness",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#136",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     367.9506022135417,
+     54.96685282389323,
+     391.7167561848958,
+     67.65151468912761
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Type",
+   "content": "Type",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#137",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     432.883056640625,
+     54.54403177897135,
+     495.6935628255208,
+     65.96022542317708
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Gerber Df Dk",
+   "content": "Gerber Df Dk",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#138",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     368.375,
+     68.49715677897136,
+     406.9949544270833,
+     81.60463968912761
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Legend",
+   "content": "Legend",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#139",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     432.4586588541667,
+     68.49715677897136,
+     458.3467610677083,
+     80.75899251302083
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GTO",
+   "content": "GTO",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#140",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     191.82661946614584,
+     87.52414957682292,
+     242.32963053385416,
+     100.63162231445312
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Top Mask",
+   "content": "Top Mask",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#141",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     272.46169026692706,
+     87.10132853190105,
+     358.1895345052083,
+     100.63162231445312
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "0.59mil(0.015mm)",
+   "content": "0.59mil(0.015mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#142",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     369.2237955729167,
+     87.9469706217448,
+     456.6492106119792,
+     99.3631591796875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Solder Mask GTS",
+   "content": "Solder Mask GTS",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#143",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     481.6885172526042,
+     88.36979166666667,
+     499.0887044270833,
+     100.20880126953125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3,8",
+   "content": "3,8",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#144",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     190.55342610677084,
+     105.70548502604167,
+     244.0272216796875,
+     120.08144124348958
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Top Copper",
+   "content": "Top Copper",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#145",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     271.6129150390625,
+     105.70548502604167,
+     347.1552327473958,
+     119.2357889811198
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1.38mil(0.035mm)",
+   "content": "1.38mil(0.035mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#146",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     368.375,
+     106.12831624348958,
+     396.8094889322917,
+     119.65861002604167
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Signal ",
+   "content": "Signal ",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#147",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     432.4586588541667,
+     106.12831624348958,
+     453.6784261067708,
+     118.39014689127605
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GTL",
+   "content": "GTL",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#148",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     272.88608805338544,
+     125.578125,
+     359.0382893880208,
+     136.99431355794272
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3.94mil(0.100mm)",
+   "content": "3.94mil(0.100mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#149",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     369.2237955729167,
+     125.15530395507812,
+     414.6340738932292,
+     136.99431355794272
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Dielectric",
+   "content": "Dielectric",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#150",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     482.1129150390625,
+     124.73248291015625,
+     505.8790283203125,
+     137.4171346028646
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4,05",
+   "content": "4,05",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#151",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     193.09979248046875,
+     144.18229166666666,
+     223.65625,
+     154.75283813476562
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GND1",
+   "content": "GND1",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#152",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     272.46169026692706,
+     143.75947062174478,
+     346.3064371744792,
+     155.1756591796875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "0.71mil(0.018mm)",
+   "content": "0.71mil(0.018mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#153",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     368.375,
+     142.913818359375,
+     397.23388671875,
+     156.44412231445312
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Signal ",
+   "content": "Signal ",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#154",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     432.4586588541667,
+     143.75947062174478,
+     447.7368977864583,
+     155.59848022460938
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "G1",
+   "content": "G1",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#155",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     273.31048583984375,
+     158.55823771158853,
+     366.2530110677083,
+     169.97442626953125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "22.24mil(0.565mm)",
+   "content": "22.24mil(0.565mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#156",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     367.5262044270833,
+     158.13541666666666,
+     414.2096761067708,
+     169.55160522460938
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Dielectric",
+   "content": "Dielectric",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#157",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     481.6885172526042,
+     157.28976440429688,
+     500.3618977864583,
+     170.39724731445312
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4,5",
+   "content": "4,5",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#158",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     192.25101725260416,
+     172.5113525390625,
+     217.29032389322916,
+     183.0819091796875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "PWR",
+   "content": "PWR",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#159",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     272.03729248046875,
+     171.2428995768229,
+     347.1552327473958,
+     184.35038248697916
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "0.71mil(0.018mm)",
+   "content": "0.71mil(0.018mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#160",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     367.9506022135417,
+     171.66571044921875,
+     397.23388671875,
+     185.1960245768229
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Signal ",
+   "content": "Signal ",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#161",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     432.4586588541667,
+     172.08854166666666,
+     447.7368977864583,
+     183.50472005208334
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "G2",
+   "content": "G2",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#162",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     272.88608805338544,
+     191.11551920572916,
+     359.0382893880208,
+     202.5317179361979
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "5.00mil(0.127mm)",
+   "content": "5.00mil(0.127mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#163",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     369.2237955729167,
+     190.69270833333334,
+     414.6340738932292,
+     202.10888671875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Dielectric",
+   "content": "Dielectric",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#164",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     481.6885172526042,
+     190.2698771158854,
+     505.8790283203125,
+     202.5317179361979
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4,25",
+   "content": "4,25",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#165",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     193.9485880533854,
+     209.296875,
+     252.93951416015625,
+     220.71305338541666
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Signal Layer 1",
+   "content": "Signal Layer 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#166",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     272.46169026692706,
+     209.71968587239584,
+     346.3064371744792,
+     220.71305338541666
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "0.71mil(0.018mm)",
+   "content": "0.71mil(0.018mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#167",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     368.375,
+     208.02840169270834,
+     396.8094889322917,
+     221.5587158203125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Signal ",
+   "content": "Signal ",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#168",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     432.4586588541667,
+     208.8740437825521,
+     448.1612955729167,
+     220.71305338541666
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "G3",
+   "content": "G3",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#169",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     272.88608805338544,
+     223.67281087239584,
+     365.82861328125,
+     235.0890096028646
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "22.24mil(0.565mm)",
+   "content": "22.24mil(0.565mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#170",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     368.7993977864583,
+     223.25,
+     414.6340738932292,
+     235.0890096028646
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Dielectric",
+   "content": "Dielectric",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#171",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     481.6885172526042,
+     222.40435791015625,
+     499.9375,
+     235.93465169270834
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4,5",
+   "content": "4,5",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#172",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     192.6753946940104,
+     238.04876708984375,
+     224.08064778645834,
+     248.61930338541666
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GND2",
+   "content": "GND2",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#173",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     272.46169026692706,
+     238.04876708984375,
+     346.7308349609375,
+     249.4649658203125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "0.71mil(0.018mm)",
+   "content": "0.71mil(0.018mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#174",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     368.7993977864583,
+     237.62593587239584,
+     396.3850911458333,
+     249.88777669270834
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Signal",
+   "content": "Signal",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#175",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     432.4586588541667,
+     237.203125,
+     447.7368977864583,
+     249.0421346028646
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "G4",
+   "content": "G4",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#176",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     272.46169026692706,
+     256.2301025390625,
+     358.6139322916667,
+     267.64630126953125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3.94mil(0.100mm)",
+   "content": "3.94mil(0.100mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#177",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     368.7993977864583,
+     254.9616495768229,
+     414.6340738932292,
+     267.64630126953125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Dielectric",
+   "content": "Dielectric",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#178",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     481.6885172526042,
+     255.38446044921875,
+     505.8790283203125,
+     268.06911214192706
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4,05",
+   "content": "4,05",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#179",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     190.97782389322916,
+     273.98862711588544,
+     257.1834716796875,
+     286.67327880859375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "BottomCopper",
+   "content": "BottomCopper",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#180",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     270.7641194661458,
+     273.1429850260417,
+     347.1552327473958,
+     286.67327880859375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1.38mil(0.035mm)",
+   "content": "1.38mil(0.035mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#181",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     368.375,
+     273.56581624348956,
+     396.8094889322917,
+     287.0961100260417
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Signal ",
+   "content": "Signal ",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#182",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     432.4586588541667,
+     273.98862711588544,
+     453.6784261067708,
+     286.25046793619794
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GBL",
+   "content": "GBL",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#183",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     192.6753946940104,
+     293.015625,
+     256.7590738932292,
+     303.16335042317706
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Bottom Mask",
+   "content": "Bottom Mask",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#184",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     272.88608805338544,
+     293.015625,
+     358.1895345052083,
+     304.4318033854167
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "0.59mil(0.015mm)",
+   "content": "0.59mil(0.015mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#185",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     368.7993977864583,
+     292.16998291015625,
+     457.92236328125,
+     304.85463460286456
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Solder Mask GBS",
+   "content": "Solder Mask GBS",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#186",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     481.2641194661458,
+     292.59279378255206,
+     499.5131022135417,
+     305.7002766927083
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3,8",
+   "content": "3,8",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#187",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     368.7993977864583,
+     312.0426025390625,
+     406.1461588541667,
+     323.88161214192706
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Legend",
+   "content": "Legend",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#188",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     432.883056640625,
+     311.6197916666667,
+     458.7711588541667,
+     323.88161214192706
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GBO",
+   "content": "GBO",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#189",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     60.26411437988281,
+     335.72064208984375,
+     95.48891194661458,
+     347.1368408203125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Symbol",
+   "content": "Symbol",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#190",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     97.18649291992188,
+     336.14345296223956,
+     124.3477783203125,
+     346.2911783854167
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Count",
+   "content": "Count",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#191",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     144.71875,
+     334.875,
+     187.5826619466146,
+     347.1368408203125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "HoleSize",
+   "content": "HoleSize",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#192",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     233.84173583984375,
+     334.45216878255206,
+     263.9737955729167,
+     347.5596516927083
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Plated",
+   "content": "Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#193",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     286.46673583984375,
+     335.72064208984375,
+     331.02821858723956,
+     346.7139892578125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Hole Type",
+   "content": "Hole Type",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#194",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     334.8477783203125,
+     336.5662841796875,
+     373.4677327473958,
+     345.445556640625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Via/Pad",
+   "content": "Via/Pad",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#195",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     376.4385172526042,
+     335.2978108723958,
+     425.2439371744792,
+     347.1368408203125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Pad Shape",
+   "content": "Pad Shape",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#196",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     97.18649291992188,
+     347.9824625651042,
+     109.4939473470052,
+     359.398681640625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "21",
+   "content": "21",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#197",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     146.41633097330728,
+     348.4053141276042,
+     221.1098836263021,
+     359.398681640625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "7.87mil(0.200mm)",
+   "content": "7.87mil(0.200mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#198",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     235.539306640625,
+     348.4053141276042,
+     263.9737955729167,
+     358.975830078125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Plated",
+   "content": "Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#199",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     286.89113362630206,
+     347.5596516927083,
+     316.5987955729167,
+     359.398681640625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Round",
+   "content": "Round",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#200",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     334.8477783203125,
+     347.1368408203125,
+     367.9506022135417,
+     359.8214925130208
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "(Mixed)",
+   "content": "(Mixed)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#201",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     378.5605061848958,
+     348.828125,
+     410.39013671875,
+     359.398681640625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "(Mixed)",
+   "content": "(Mixed)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#202",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     5.517136891682942,
+     362.3583984375,
+     13.15625,
+     372.5061442057292
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#203",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     97.18649291992188,
+     361.5127766927083,
+     119.67943318684895,
+     372.0833333333333
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1739",
+   "content": "1739",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#204",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     146.84072875976562,
+     361.0899658203125,
+     221.1098836263021,
+     372.0833333333333
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "8.00mil(0.203mm)",
+   "content": "8.00mil(0.203mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#205",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     235.539306640625,
+     361.0899658203125,
+     263.5493977864583,
+     371.6604817708333
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Plated",
+   "content": "Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#206",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     286.46673583984375,
+     359.8214925130208,
+     316.5987955729167,
+     372.5061442057292
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Round",
+   "content": "Round",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#207",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     335.6965738932292,
+     361.5127766927083,
+     367.101806640625,
+     372.0833333333333
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "(Mixed)",
+   "content": "(Mixed)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#208",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     378.1361083984375,
+     361.5127766927083,
+     409.9657389322917,
+     372.0833333333333
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "(Mixed)",
+   "content": "(Mixed)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#209",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     97.18649291992188,
+     373.7746175130208,
+     110.34274291992188,
+     384.3451741536458
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "16",
+   "content": "16",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#210",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     146.41633097330728,
+     372.928955078125,
+     226.2026163736979,
+     384.7679850260417
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "10.00mil(0.254mm)",
+   "content": "10.00mil(0.254mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#211",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     235.539306640625,
+     373.7746175130208,
+     263.5493977864583,
+     383.9223225911458
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Plated",
+   "content": "Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#212",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     287.31553141276044,
+     373.351806640625,
+     316.1743977864583,
+     383.9223225911458
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Round",
+   "content": "Round",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#213",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     333.99900309244794,
+     372.5061442057292,
+     350.9748128255208,
+     385.1907958984375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Via",
+   "content": "Via",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#214",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     97.18649291992188,
+     387.7277425130208,
+     105.67439778645833,
+     397.8754475911458
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "6",
+   "content": "6",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#215",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     146.84072875976562,
+     387.7277425130208,
+     225.35384114583334,
+     397.45263671875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "11.81mil(0.300mm)",
+   "content": "11.81mil(0.300mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#216",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     235.539306640625,
+     387.304931640625,
+     263.5493977864583,
+     397.45263671875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Plated",
+   "content": "Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#217",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     287.31553141276044,
+     387.304931640625,
+     316.1743977864583,
+     397.45263671875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Round",
+   "content": "Round",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#218",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     333.99900309244794,
+     386.0364583333333,
+     350.9748128255208,
+     398.7211100260417
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Via",
+   "content": "Via",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#219",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     97.6108907063802,
+     399.9895833333333,
+     105.25,
+     410.1372884114583
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "6",
+   "content": "6",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#220",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     146.84072875976562,
+     399.5667317708333,
+     225.7782185872396,
+     410.5601399739583
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "19.69mil(0.500mm)",
+   "content": "19.69mil(0.500mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#221",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     235.539306640625,
+     399.5667317708333,
+     283.0715738932292,
+     409.7144775390625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Non-Plated",
+   "content": "Non-Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#222",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     287.31553141276044,
+     399.5667317708333,
+     316.1743977864583,
+     410.1372884114583
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Round",
+   "content": "Round",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#223",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     334.4233805338542,
+     399.1439208984375,
+     353.5211588541667,
+     410.1372884114583
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Pad",
+   "content": "Pad",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#224",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     378.1361083984375,
+     399.5667317708333,
+     416.3316650390625,
+     409.7144775390625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Rounded",
+   "content": "Rounded",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#225",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     96.76209513346355,
+     412.2514241536458,
+     105.25,
+     423.2447916666667
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#226",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     146.84072875976562,
+     411.8285725911458,
+     225.7782185872396,
+     422.8219401041667
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "19.69mil(0.500mm)",
+   "content": "19.69mil(0.500mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#227",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     235.539306640625,
+     412.2514241536458,
+     263.5493977864583,
+     422.8219401041667
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Plated",
+   "content": "Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#228",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     287.31553141276044,
+     411.40576171875,
+     305.98891194661456,
+     422.8219401041667
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Slot",
+   "content": "Slot",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#229",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     334.4233805338542,
+     411.8285725911458,
+     353.5211588541667,
+     422.8219401041667
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Pad",
+   "content": "Pad",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#230",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     378.1361083984375,
+     412.2514241536458,
+     416.3316650390625,
+     422.3991292317708
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Rounded",
+   "content": "Rounded",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#231",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     97.18649291992188,
+     425.35888671875,
+     104.82560221354167,
+     435.5066324869792
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#232",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     146.41633097330728,
+     424.9360758463542,
+     225.7782185872396,
+     435.929443359375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "23.62mil(0.600mm)",
+   "content": "23.62mil(0.600mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#233",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     235.11492919921875,
+     424.9360758463542,
+     263.5493977864583,
+     435.5066324869792
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Plated",
+   "content": "Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#234",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     287.31553141276044,
+     424.5132649739583,
+     305.98891194661456,
+     435.5066324869792
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Slot",
+   "content": "Slot",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#235",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     334.4233805338542,
+     424.5132649739583,
+     353.5211588541667,
+     435.5066324869792
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Pad",
+   "content": "Pad",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#236",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     378.1361083984375,
+     424.9360758463542,
+     416.3316650390625,
+     435.0837809244792
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Rounded",
+   "content": "Rounded",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#237",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     96.76209513346355,
+     437.6207275390625,
+     105.25,
+     447.7684733072917
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#238",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     146.41633097330728,
+     437.6207275390625,
+     226.2026163736979,
+     448.6140950520833
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "27.56mil(0.700mm)",
+   "content": "27.56mil(0.700mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#239",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     235.539306640625,
+     437.6207275390625,
+     263.5493977864583,
+     447.7684733072917
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Plated",
+   "content": "Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#240",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     287.31553141276044,
+     437.1979166666667,
+     305.98891194661456,
+     448.1912841796875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Slot",
+   "content": "Slot",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#241",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     334.4233805338542,
+     436.7750651041667,
+     353.945556640625,
+     448.6140950520833
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Pad",
+   "content": "Pad",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#242",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     377.2873128255208,
+     436.3522542317708,
+     416.7560628255208,
+     448.6140950520833
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Rounded",
+   "content": "Rounded",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#243",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     96.76209513346355,
+     449.4597574869792,
+     105.25,
+     460.453125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#244",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     146.41633097330728,
+     449.882568359375,
+     226.2026163736979,
+     460.8759358723958
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "43.31mil(1.100mm)",
+   "content": "43.31mil(1.100mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#245",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     235.539306640625,
+     449.882568359375,
+     282.6471761067708,
+     460.0302734375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Non-Plated",
+   "content": "Non-Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#246",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     287.73992919921875,
+     450.7281901041667,
+     315.75,
+     459.6074625651042
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Round",
+   "content": "Round",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#247",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     334.8477783203125,
+     449.4597574869792,
+     353.5211588541667,
+     460.453125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Pad",
+   "content": "Pad",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#248",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     378.1361083984375,
+     449.882568359375,
+     416.3316650390625,
+     460.0302734375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Rounded",
+   "content": "Rounded",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#249",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     96.76209513346355,
+     462.5672200520833,
+     105.25,
+     473.1377766927083
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "6",
+   "content": "6",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#250",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     146.41633097330728,
+     462.5672200520833,
+     226.2026163736979,
+     473.5605875651042
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "47.24mil(1.200mm)",
+   "content": "47.24mil(1.200mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#251",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     235.11492919921875,
+     462.5672200520833,
+     263.5493977864583,
+     473.1377766927083
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Plated",
+   "content": "Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#252",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     287.31553141276044,
+     462.1444091796875,
+     316.1743977864583,
+     472.7149658203125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Round",
+   "content": "Round",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#253",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     334.8477783203125,
+     462.1444091796875,
+     353.5211588541667,
+     473.1377766927083
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Pad",
+   "content": "Pad",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#254",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     377.2873128255208,
+     461.2987467447917,
+     416.7560628255208,
+     473.5605875651042
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Rounded",
+   "content": "Rounded",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#255",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     97.18649291992188,
+     476.0975341796875,
+     104.40121459960938,
+     485.3996175130208
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#256",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     146.41633097330728,
+     475.2518717447917,
+     226.2026163736979,
+     486.2452392578125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "62.99mil(1.600mm)",
+   "content": "62.99mil(1.600mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#257",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     235.11492919921875,
+     475.2518717447917,
+     282.6471761067708,
+     484.976806640625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Non-Plated",
+   "content": "Non-Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#258",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     287.31553141276044,
+     475.2518717447917,
+     316.1743977864583,
+     485.8224283854167
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Round",
+   "content": "Round",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#259",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     335.2721761067708,
+     475.6747233072917,
+     353.0967610677083,
+     485.3996175130208
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Pad",
+   "content": "Pad",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#260",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     378.1361083984375,
+     475.2518717447917,
+     416.3316650390625,
+     485.3996175130208
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Rounded",
+   "content": "Rounded",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#261",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     96.76209513346355,
+     488.7821858723958,
+     105.25,
+     499.7755533854167
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#262",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     146.84072875976562,
+     487.9365234375,
+     230.8709716796875,
+     499.7755533854167
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "108.27mil(2.750mm)",
+   "content": "108.27mil(2.750mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#263",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     235.11492919921875,
+     488.7821858723958,
+     263.5493977864583,
+     498.929931640625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Plated",
+   "content": "Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#264",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     287.31553141276044,
+     488.359375,
+     316.1743977864583,
+     498.929931640625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Round",
+   "content": "Round",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#265",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     334.8477783203125,
+     488.7821858723958,
+     353.0967610677083,
+     498.507080078125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Pad",
+   "content": "Pad",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#266",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     378.1361083984375,
+     488.359375,
+     416.3316650390625,
+     498.507080078125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Rounded",
+   "content": "Rounded",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#267",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     5.517136891682942,
+     502.3125,
+     12.731854756673178,
+     511.6145833333333
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#268",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     96.76209513346355,
+     501.0440266927083,
+     105.25,
+     512.0373942057291
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#269",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     147.26512654622397,
+     501.8896484375,
+     230.02217610677084,
+     511.6145833333333
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "118.11mil(3.000mm)",
+   "content": "118.11mil(3.000mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#270",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     235.11492919921875,
+     501.4668375651042,
+     263.5493977864583,
+     511.6145833333333
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Plated",
+   "content": "Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#271",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     287.31553141276044,
+     501.0440266927083,
+     316.1743977864583,
+     511.6145833333333
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Round",
+   "content": "Round",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#272",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     333.99900309244794,
+     500.1983642578125,
+     353.5211588541667,
+     512.460205078125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Pad",
+   "content": "Pad",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#273",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     377.7117106119792,
+     500.6212158203125,
+     416.7560628255208,
+     512.0373942057291
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Rounded",
+   "content": "Rounded",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#274",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     333.99900309244794,
+     513.7286783854166,
+     353.5211588541667,
+     525.5677083333334
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Pad",
+   "content": "Pad",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#275",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     377.7117106119792,
+     513.3058675130209,
+     416.7560628255208,
+     524.7220458984375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Rounded",
+   "content": "Rounded",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#276",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     487.2056477864583,
+     509.9232991536458,
+     506.7278238932292,
+     518.8025309244791
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Title:",
+   "content": "Title:",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#277",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     510.1230061848958,
+     509.9232991536458,
+     545.7721761067709,
+     518.8025309244791
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "DM3370",
+   "content": "DM3370",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#278",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     96.76209513346355,
+     514.5743408203125,
+     105.25,
+     525.5677083333334
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#279",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     147.26512654622397,
+     514.5743408203125,
+     230.44657389322916,
+     525.5677083333334
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "169.29mil(4.300mm)",
+   "content": "169.29mil(4.300mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#280",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     234.6905314127604,
+     514.5743408203125,
+     263.5493977864583,
+     525.1448567708334
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Plated",
+   "content": "Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#281",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     287.31553141276044,
+     514.5743408203125,
+     316.1743977864583,
+     525.1448567708334
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Round",
+   "content": "Round",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#282",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     742.6915690104166,
+     514.1514892578125,
+     787.2530110677084,
+     530.6415608723959
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "onis",
+   "content": "onis",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#283",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     97.18649291992188,
+     527.6818033854166,
+     104.82560221354167,
+     537.8295491536459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#284",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     146.84072875976562,
+     527.2589925130209,
+     230.44657389322916,
+     538.2523600260416
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "173.23mil(4.400mm)",
+   "content": "173.23mil(4.400mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#285",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     235.11492919921875,
+     527.2589925130209,
+     263.5493977864583,
+     537.8295491536459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Plated",
+   "content": "Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#286",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     287.31553141276044,
+     527.2589925130209,
+     316.1743977864583,
+     537.8295491536459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Round",
+   "content": "Round",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#287",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     334.4233805338542,
+     526.8361409505209,
+     353.5211588541667,
+     537.8295491536459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Pad",
+   "content": "Pad",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#288",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     377.7117106119792,
+     526.413330078125,
+     416.7560628255208,
+     537.8295491536459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Rounded",
+   "content": "Rounded",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#289",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     487.2056477864583,
+     527.6818033854166,
+     547.0453694661459,
+     537.4066975911459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Number: DXXXX",
+   "content": "Number: DXXXX",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#290",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     560.6260172526041,
+     527.6818033854166,
+     624.2852783203125,
+     537.4066975911459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Revision:R5M2E5",
+   "content": "Revision:R5M2E5",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#291",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     487.2056477864583,
+     545.8631591796875,
+     546.6209716796875,
+     555.5880533854166
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Date:24/05/2023",
+   "content": "Date:24/05/2023",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#292",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     558.9284261067709,
+     545.4403076171875,
+     611.5534261067709,
+     555.5880533854166
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Sheet:2 of 3",
+   "content": "Sheet:2 of 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#293",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     629.8024088541666,
+     545.8631591796875,
+     720.6229654947916,
+     553.4739583333334
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "PROPRIETARYANDCONFIDENTIAL",
+   "content": "PROPRIETARYANDCONFIDENTIAL",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#294",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     487.2056477864583,
+     562.7760416666666,
+     574.6310628255209,
+     573.7694091796875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Drawnby:DavidMalovrh",
+   "content": "Drawnby:DavidMalovrh",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#295",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     630.226806640625,
+     564.89013671875,
+     818.6582845052084,
+     571.6552734375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTIONIN PART OR",
+   "content": "OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTIONIN PART OR",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#296",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 2,
+    "bbox": [
+     57.666666666666664,
+     334.3333333333333,
+     427.3333333333333,
+     549.6666666666666
+    ],
+    "unit": "pt",
+    "symbol_images": [
+     {
+      "row": 2,
+      "column": 1,
+      "bbox": [
+       59.0,
+       348.0,
+       94.33333333333333,
+       359.6666666666667
+      ],
+      "png": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAjCAIAAADzFAhkAAAC40lEQVR4nO3ZP0gyYRzA8d/Ze9cfI+4aHHLoLZPeISOCtggiDiEaCnEQSogIxYKCJIeoCHRwcLOaWoRQkcIhaKghQ4goSAyCTiwJKRqK05CUDANdenvtHZ4T3pfH5zPePbd8ee65e+6oy8tLIFDJkK8kSD6pyOyThOSThOT7b/Ld3d319/e/vb1B1ahkvmAwyDBMKBSCqlGxfPl8PhgMGgyGnZ0dqBqI+bLZ7Pz8/Pn5eT6fLx0Jh8MtLS3j4+PRaPTh4aF08PX19fDwcHl5GTD1A+0ymUx2dnYmCEI6nR4YGBgcHNzd3dXpdPX19cPDw9vb2+3t7UdHR6enp83NzXK5HDCFOPsYhllbW2MYxufzaTSaQCBwcXGh1WoBYHR01O/3h8Nhnue9Xu/Ly4vL5QJMUch73kKhMDU1xfO8wWD4bszKykpTU5PVagVMoT86KIqy2Wybm5upVKrsgKurq+PjY5PJBPiS9OTlOK6hocHtdpc9a7fbVSpVTU0N4As93/7+vl6vHxkZWVxcLDtgY2NDoVDo9fpIJAKYQln7RFG02+2CIDgcDo1G8/fBBwcHDodjbGzMYrHQNA14Qck3NDSUy+V6e3tVKlVbW5tSqezp6flyk4qiGIvFEkWCIEQike7u7q2tLcALSr5sNlvqcnt7m0gkTk5OJiYmpqenP4+Zm5u7vr7u6+v7WVSqXFtbC3hBeW2uq6v7VQRFMzMzHR0dAJDJZDwej9lspiiqs7NTrVbPzs4C1hB3HZ+JosiybDqdtlgsyWTy/v5+dXWVZdmbmxvAXQU+GaRSqff398nJya6urr29vcfHx4WFBblc/t37IE4qkO/5+XlpaYnneZvN1tjYuL6+TtO0x+N5enoC3FUgXyaTMRqNpSUPAGiadjqdra2t8XgccIe+5/2y9sHvCoWCKIocxwHWKjD72D/alXbE2Lcjv4qkIn/aJCH5JCH5JCH5JCH5JCH5JCH5CPhnPgChGhSuLVYhcwAAAABJRU5ErkJggg==",
+      "rejected_ocr": []
+     },
+     {
+      "row": 3,
+      "column": 1,
+      "bbox": [
+       59.0,
+       361.0,
+       94.33333333333333,
+       372.3333333333333
+      ],
+      "png": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAiCAIAAAA4SNvBAAABsklEQVR4nO2aPY6CUBCAh/VpAYWFSLKFJ6CRxMrYm1h4ARujB7DxDFZSYeMVvAMJN1BaSyEaC0KiCP5E3GRJbCBZdRI3+3a+isnMo/gCw/BAsCwLiFf5eHklQfqw0NWHguGWw2q12m63jGWcJwzDarUqSRLwC1bfZDJZr9elUimdcl231Wr1+33gF6w+RVEajUa73U6nxuNxuVwGrqHeh4L0vffmjaKo1+spipKEruvKspxZudlsbNs2TRMA4jg+n8/T6RT+ub4wDA+HQ7fbTcIoilRVzawcDoeO4+TzeQDY7Xa6rgN3vPLoYIxpmvZj2ec3ybHneblcDriDeh8K0oeC9KEgfShIHwrS997BJY7jIAgGg0ES+r7f6XSazWa60jAM27aTHZfL5XI8HoE7ntYny/JoNLoPcbPZLAiCzMr9fq9pWr1eB4Db7cbl3Pe0PkEQarXaPTRNM3mvSFMoFCqVyiMD9t+Fet+v7vedTifHcebzeTrled71egWuweorFouLxWK5XKZTvu+LoghcI9B3XgzU+1CQPhSkDwXpQ0H6UJA+FKQPBelDwTJ/TyHgMb4ADQ+F2M14uiMAAAAASUVORK5CYII=",
+      "rejected_ocr": [
+       "+"
+      ]
+     },
+     {
+      "row": 4,
+      "column": 1,
+      "bbox": [
+       59.0,
+       373.6666666666667,
+       94.33333333333333,
+       385.3333333333333
+      ],
+      "png": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAjCAIAAADzFAhkAAACoUlEQVR4nO2Zv2vyQByHL/XVQnRscXGw4BCjQzeRbg4dhFNBKHTpcIK1Q6ciuDsUndUKtu5CIoqik9jaTdDFQYRm6A9o0f4BETR9h/CK8FrF3MsrPe/ZTL5H5MPDJZ+E6fV6gKKVHc0rKTQ+XKh9/ze+yWQSi8U+Pz/XWtXv96+vrwFx/Fp3AcMwDw8PzWYzGAwihPb29pbPS5KUzWZbrZbFYgHEsbZ9Op0uGo1yHKcoit/vTyaT35koSVI0GkUI2Ww2lmXj8TggDi17H4Tw4+Pj+Pi4VCotDHEWHMdx9XrdaDQ6nU6e5wFxMNqe+4rFYr1ez+VyAIDRaHR3d1epVPx+v8fjKRQK7Xb77Ozs9PSUZVlZlr1ebyqVIjI+jXdeCOHLy0u32wUA7O/vx2Ix1cTLy0vVuFAoxLIsAEAQBIfDQWR22u1TBazVare3t0tmyFYP67kPQvj6+trpdJbMkK0eVnx6vf78/Pzm5ua7AVmW8/n8xcUFIBes1gEhfHp6ajQaC8+m02mr1UqwerjxTadTRVHUW8TfmEymyWQCiAYrPkEQDg8P3W73wrMIoeFwuHxz3N745FVbm16vD4fDSzbHrY5PEASn02m32+cPKooy/xNC+Pb2RrCAO/9KPUmSrq6uXC5XIpEYjUZbIuAOvnrSn4bL87woil9fX4FAYBYi2QJqaR1ql0in0waDIZvNzjdcdWDWgn0+H0Lo8fFxZT/ZIvsEQTg4OMjn87N3KrOGqzJrwaqJg8Hg+fmZSAHXtm88Hh8dHe3u7iKE5o37DtVEURTNZnO1WgVbHp+iKJlMBiG0Mrh53t/fy+VyJBIBZKH9jQuFfmnDhX6oxILGhwWNDwsaHxY0PixofJTNwZycnGzw8j8d5v7+ftP/AfxcfgPkv04cnh6UAwAAAABJRU5ErkJggg==",
+      "rejected_ocr": []
+     },
+     {
+      "row": 5,
+      "column": 1,
+      "bbox": [
+       59.0,
+       386.6666666666667,
+       94.33333333333333,
+       398.3333333333333
+      ],
+      "png": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAjCAIAAADzFAhkAAABqklEQVR4nO3ZTasBURjA8ce4JJSlkihlKUppsrD0GWx9INtJVj6BnbIxxNh4mykpTUmDEiVS3o7OdBe3dNfz3Lq3e57f8qmZxb/TnOkcV7fbBeKU5PhJQvmwaPWhUD4UyodC+f5APsYY5xzE8wP5GGPValXXdRDPB/4Vq9Wq1+s9Ho90Ou3xeEAk2NVn2/ZgMLher+PxeLPZgGCw+fb7/Xq9LpVK5/O53+/btg0iweYbjUaxWKxYLEYiEU3TTqcTiASV73K5GIaRz+fD4bAsy5ZlTSYTEAkq32w28/v9iURCkqRCoRAIBFRVvd1uIAznO+/z+VRV9X6/1+t1AHi9Xl6vdz6fm6aZyWRADM7zLZdLxli5XPb5fF+TaDSqKEqn00mlUm63GwTgMB/nXNO0XC6XTCbfw2Aw2Gq1hsPhdruNx+MgAIffPsuyTNPMZrPfh6FQSJblw+HQbrcF+YNxkm86nVYqlcVi0Ww2d7vde24Yhq7rnPNGo1Gr1Y7HI/x3LrrrwKADKxTKh0L5UCgfCuVDoXwolA+F8qFQPhTKh0L5UCgfCuUj8Gs+AQxNqGbLri9CAAAAAElFTkSuQmCC",
+      "rejected_ocr": [
+       "A"
+      ]
+     },
+     {
+      "row": 6,
+      "column": 1,
+      "bbox": [
+       59.0,
+       399.6666666666667,
+       94.33333333333333,
+       410.6666666666667
+      ],
+      "png": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAhCAIAAAC+3KlvAAACUUlEQVR4nO2Zu4rqUBSGl5qjGNAUKaYTLe28gPEFfAAFQbAQMdaKNgoWYiFYpPCC4CW9nb6AhYUp0mptYWmjEWKMUTLMBGSYOXNgkgwcknxVIDspPlb2+veKbbPZgIVa7KqftLD0acWqvv9GnyAINE3LsgymAdHrRaIoViqV7XZ7PB6r1arNZgMToE/1iaJYLpdRFF0sFizLUhRlkhq06+iu0+ngOD6ZTMxj0K6jOwR52wowDDOPQdtPY7MkSfF4HEEQu/1N/e12i0ajw+FQcfeE47h0On06nRwOBwA8Hg+Px7NcLsHk+gBgNpuNRqN+v+/z+WRZ9nq9f20UkiQJggAALMs2m02KogiCAGOhpvNmMhmn01kqlWia9vv93y378w7DMK1Wq9/vh8NhMBwqg0sqlQKAQqHwb4MMw9RqtW63a0h3mnJf6t1gNptNJpP5fB7H8U8LRqPRZDKhKMqo7rR23peXF0mS9vv95XL5evdwOACA0+kE46KmdSis1+t6vd7r9UKh0Hdr5vP5YDCYTqeBQACMCPJ77gAgmUwCAEmSRjWI/J47Mxj88ccriiJBEC6XS8nDt9stkUi02+1P0U8UxVwut9vtlDgtSRKKoqvVCoyFmr2P5/n7/a5cn8/narUai8U+TlmUk5zb7W40GoplJQaiKArGQn3reMJxXLFYfBr8ego2MDpMXLAPM4Lr9Woed/pUnwLHcSRJ8jwfDAZN4k7PYT2GYePxOBKJmMedntVnTqw/bZqw9GnC0qcJS58mLH2asPRpwtKnCUsfaOEVvEAWdCux6Q4AAAAASUVORK5CYII=",
+      "rejected_ocr": [
+       "☆"
+      ]
+     },
+     {
+      "row": 7,
+      "column": 1,
+      "bbox": [
+       59.0,
+       412.0,
+       94.33333333333333,
+       423.3333333333333
+      ],
+      "png": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAiCAIAAAA4SNvBAAAA2ElEQVR4nO3YzamEMBiF4WQUOxAbcWU/7gUbsARX1mNDboL4g6hTw+dh7mUy77M/EF5CFvHjODo89Xq8BPlU3D4J+SSpdbCua13XRVGYVtd17fs+DIP78XzLsoQQmqYxrUIIfd+76KRPNmlalqVpMk1TkiQuOrx9EvJJyCchn4R8EvJJyCchn4R8EvJJyCchn4R8EvJJyPe3/33nec7z3LataXUcx7ZtLjrmfHmed12XZZlpdd+3995Fx5zPe19V1WcO8314+yTkk5BPQj4J+STkk5AP7t+8Afm3MBt6S9a7AAAAAElFTkSuQmCC",
+      "rejected_ocr": [
+       "口"
+      ]
+     },
+     {
+      "row": 8,
+      "column": 1,
+      "bbox": [
+       59.0,
+       424.6666666666667,
+       94.33333333333333,
+       436.0
+      ],
+      "png": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAiCAIAAAA4SNvBAAADL0lEQVR4nO3ZPUjjYBjA8SfNFQlvMVSRWqWKQkCpDh2qIHQIQtEOIl0qOAlCa1OwfmGpH4hOog6iLYgo6NBFOhSRgA66SBc3C+pgVQqidDPBFG3qcRdOvNsuKdyR5L8nw4+8n8EuLy9BT24G2U/q6XxK07++/4nv4+MDtFQ5+Y6Ojjo6OjKZDGimsvGxLLuyshIOhxmG0Y7gt7K8hWXZ5eXl7e1tiqLq6uoYhonFYm1tbaD2vpXXDgBomgYAjQj+NZ8oiuPj442NjQbDj4H/8PBwcXGxu7tLUdTLy8vGxkYkEpEE/X6/2+0mSRIA3t7eisViNBoFdSVn7ru9vU2n0wRBIIQsFsv6+jpFUTzPj4yMnJ2dzc3NiaJI0/Tk5CRJkggho9F4cnKSy+VAdWEyDm2vr6+hUMhqtS4uLmaz2fv7e4PBsLW11d7ePjExEQqFEEI+n4/n+c7OTqPR6Pf7W1paZmdnMQwDdSWH76sgQRCHh4fNzc1Wq3VtbQ3DMEEQhoeHAeDq6ioSiaRSKbXayef7FLRYLNXV1el0Oh6P19TUSBPi9fV1IBBgGCaZTNrtdrXaKeIDgHw+7/F4CoVCfX394+Pj2NjY0NAQADidzlKp1NTUdHNzs7+/73A4QKXJ3zZzHBcOh/v6+gYGBqqqqs7PzyU7AEgmk2az2ev1Op3Og4MDURRBpcnk4zguEAi0trYWCoVUKiUIwtTUlMTE8/zo6GhlZeXq6qrH43l6epLWYlBjcgbvp93MzMzz83MulyuVSpubmzabbXp6OhgMNjQ0+Hw+juMcDgeO4wzD1NbWLi0t4TgOGud7f3/v7e01m81dXV0YhuXz+Z6eHpfLJQhCMBi8u7vr7u6W1opEIpHNZk0mU7FYPD4+ttlsOzs7oPHBi2GYy+Vyu90mkwkhhON4NBrNZDIEQcRiMa/XK9mxLBuPxysqKhBCJEn29/fb7XZQXYpWXqnT09OFhYWvJ9w/TsEqrgxXBvTvdwTasSvbhRX9S3BwcDCRSGjErmx88FNQFMX5+fm9vT2N2JVn7tNy+p82Rel8itL5FKXzKUrnU5TOpyidT1E6nx78s74DLqVkxRFL7A8AAAAASUVORK5CYII=",
+      "rejected_ocr": []
+     },
+     {
+      "row": 9,
+      "column": 1,
+      "bbox": [
+       59.0,
+       437.3333333333333,
+       94.33333333333333,
+       448.0
+      ],
+      "png": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAgCAIAAAB1gHrKAAAChElEQVR4nO3Zv2viYBjA8TeaQYlCKVjBH5NocQoURYR2EjFuviKC6ObWLjWdi7p1E/0P3OwSnQoOgr9QcJDQIghdqiIUiiKGtI215Lg7uOG4u5qk3PA2nzE8z/I14dWINZtNoJJLI3tTpeZTSr37FMHBJ5lMJk9PT6+vrwRBWCwWs9kMvgCl+QRBaDabDMMsl0ubzabT6Xief3h4cLvd0WjU6/VqNCjf4JiSk5dl2Vwu53Q6IYQ+n0+r1f68LghCo9FgGGaz2VxdXVksFoAo+flYls1ms5eXlx6P548DoijWarVKpVIoFFAtKPPJur29zf7wt3bfPxkMgxAmEolMJvP4+AhQJCefKIrFYpGm6aOjow+HI5FIMBgsl8sARXLy3d3dCYJwcnKy43wsFut0OqvVCiBHTj6GYSCEux+pe3t7x8fHNzc3ADmS84mi2O12Q6GQpK1QKNRutwFyJOd7fn7GcdxgMEjaMplM6/UaIEdyvu12i+OSv2zjOP729gaQIzkfQRA8z7+/v0va4jjOaDQC5EjOh+O4w+EYDoeStgaDweHhIUCOnJMXQsgwzO7z2+22VqtBCAFy5OQLBAKj0Wg+n+843+v1Dg4OXC4XQI6cfDqdLh6P5/N5juM+HJ5Op6VSKZVKARTJ/M2bTCZJkry4uPh3wel0StN0Op32+/0ARTLzYRh2enpKkuTZ2Vm9XhcE4bcBjuOur6/Pz8/T6XQ4HAaIUvS+TxTFfr9frVbv7+8pirLb7Xq9nuf58XjcarX8fn80GnW73QBdivL9MpvN6vX6YrF4eXkhCMJqtVIUtb+/D1D3Ofm+LJT/iPgP1HyKqPkUUfMpouZTRM2niJoPKPENW5zwGIe3AwoAAAAASUVORK5CYII=",
+      "rejected_ocr": [
+       "O"
+      ]
+     },
+     {
+      "row": 10,
+      "column": 1,
+      "bbox": [
+       59.0,
+       449.3333333333333,
+       94.33333333333333,
+       460.6666666666667
+      ],
+      "png": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAiCAIAAAA4SNvBAAACgUlEQVR4nO3ZMUgyUQDA8adJcSKR4NXmLYc3CqJSUHC0tgS6yEWng1yCQ5G5NDi1GIQQ1XoQRYqIi3LQesMNDQcFDXdB3mKhDpLaIHjxfYLD98k33HP4eL7fdHfv3fLnce+Osz0/PwPMKrvlOzGcDxZefVBwPig433+Tr9/vHx8fm6YJ5sYs8z08PMiyrCgKmBszyzcYDG5vb5PJ5M3NzfwswJnlK5VKgUAgHo+32+2npycwH2aT7/v7WxRFQRAcDocgCNfX12A+wOYzTbPT6VxdXfn9foZhAAA7OzvNZrNcLn99fQHU2Sx88z4+Pqqq2mq1DMN4f39fWFhwuVxnZ2fBYHA8QRTFYrHY6XQIgvB6vRRFLS8v7+7u+nw+gBaHhXtUVa1Wq4IgcBxHUdTKysofE+K/mabZarUajYYsy3d3dwzD4Hy/nJycrK2t3d/fb29v/91uwmazra6uGoZRqVQKhcLm5iZAjsVn3/7+Ps/ziUTCMIx/TFMU5ejo6Pz8HMl2UFtHLBYTBCGRSLy8vEydIElSNpu9uLhYX18HiILaeaPR6MbGxuXl5dTRQqGQTqdDoRBAF+yLy+LiIsuyU4fC4TBAHWw+TdNomp6c9nq9yTFN07quA6RB5TNNU9f1cb7X19eDgwOWZXO53MfHxzifpmkAaVD5Pj8/l5aWut1uJpNJpVJbW1uSJLnd7kgkks/nSZJ8e3sDSIPKp6qq3W7f29tjGKZer3Mc5/F4Dg8Pq9XqcDjkeX4wGLTbbYAuqHwEQQSDwVqtlkwmnU7n5DpJkqenp6VSye/3j0YjgC4r37zYBP7XAQXng4LzQcH5oOB8UHA+KDgfFJwPCs4HYPwAgJvpRFbdQI8AAAAASUVORK5CYII=",
+      "rejected_ocr": []
+     },
+     {
+      "row": 11,
+      "column": 1,
+      "bbox": [
+       59.0,
+       462.0,
+       94.33333333333333,
+       473.6666666666667
+      ],
+      "png": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAjCAIAAADzFAhkAAACaklEQVR4nO2ZvWvqUBiH39QY6BGUUm0mIaLook6xUHDI5iYWbMGlIJkc3R06OTkWhA7+Ay6Fzn4g6JCphYKQ2FonTYsYitKG+NEhEC71wuV64PaSnmdKfi9nyJNz3pMPqt1uA2FX9nYeSSD6cCGzDwuiDwuiDwsabzhcXl5KkuR0OrdLuq6Lonh2dgb2BVefy+W6uLhIpVLbpWq1yjAM2BpcfRRFIYQODg62SwzDUBQFtob0vn87+zabTa1WOzw8NE+fn5/9fr+qqre3t16v1wxns1kul5vP53d3d+v12hxlGMb5+Tn8cH2vr6/1et1qdm63OxgM9nq9VqvF87wZNhoNQRCi0Wi/3x8OhwDw8fHR6XSIPnA4HAihYrFomtI0bTabKYoSCoWsUJKkyWQSj8dPT08dDgcATKdTSZLAduBuHeVyeTAYMAwTiUSscH9//+rq6u3tLZPJiKII9gVX39HRUTKZTKfTv4a1Wg0AKpWKz+cDW0N2XiyIvm9dvKqqyrLc7XY5jisUCmZYKpUA4PHx0faLF1dfPp8fjUaKooxGIyuUZTmbzfI8f3JyArZmF326rt/c3JjHmqYJgrBarR4eHqxwuVwmEomXl5dGo4EQAoDFYmEYBtiOv9aHEIrFYk9PT+bp/f09RVE8z3u9XisMBAIsy15fXy8WC47jAGC9Xh8fH4PtoDB/FVUqlXA4/OXB5Y8l20B2XiyIvm/decfjcbPZNF8zvvD+/s6yLNga3N63XC41Tdvb+80s3mw2Ho+HpnHv0P8M7rXRNG195vuBkN6HBdGHBdGHBdGHBdGHBdGHBdFHgG/jE1pj3Gx6CdE7AAAAAElFTkSuQmCC",
+      "rejected_ocr": []
+     },
+     {
+      "row": 12,
+      "column": 1,
+      "bbox": [
+       59.0,
+       475.0,
+       94.33333333333333,
+       487.0
+      ],
+      "png": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAkCAIAAADuETjcAAABc0lEQVR4nO3ZPY6CQBTA8TebiQfwEEztEayglZIDyA28hJ0QgomWJMQTWBHsbI0VFXAJC5pnsjYmm91leWN2l/f+PYT8MsB8qOv1CtLQ3gZfKQkfNRl9f4YPEdu2BU5Z40PEzWazWCyOxyOwSVu5CyJGUXQ6ndI0Xa1WAOB5HjBI27Iry3K3202n0+12G4YhE0Ft1w4AjDF8BLVdu0d8BLV1O1aC+hV2fAT1i+yYCA7hW6/X5/P5W7tnweVyebvdfN8H5tPmrusOh0MQBH3sHjmOM5/P0zSF0fVjvslkkmVZHMc9VxeIGMfx5XLJ8xxG15CXt/8XDd/tiqLY7/f9R+v4/7x9BHHsdqR5n/lSkIMdddVhPhFkYmdhzWs+CPKxs7PjYp4EXdflYwcAytZJW1VVYRjOZrOmaZjY2dxtNsYkSVLXNR87m6OPZ3LSRkr4SAkfKeEjJXykhI+U8JESPlJKKUW7A+tUWZa//Qz/OHl5gdIdZ0H0Akh511YAAAAASUVORK5CYII=",
+      "rejected_ocr": []
+     },
+     {
+      "row": 13,
+      "column": 1,
+      "bbox": [
+       59.0,
+       488.3333333333333,
+       94.33333333333333,
+       499.6666666666667
+      ],
+      "png": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAiCAIAAAA4SNvBAAABn0lEQVR4nO3Yr8vCQBjA8Wfn6xR/BINnMLkwEIvZgWnJYDUP/wWT/4l5wSirgmAQxChaBMswCSLiiXph0/CCvPmevbzw3vNpG1z53u64nTGfz4GoYsojCeXDoq8PhfKhUD6UL4Uxj8dDCPF6vb4fU6lUJpPJ5/OMaTcZKvmEEMvl0vf9y+Vi2zbnXEp5OBxyuZzjON1ut1QqgR5U8nHOO53OarXa7XaDwcCyLAB4Pp9BEPi+v1gshsNhrVYDDSguN8aYaZqGYXzeZLPZXq/neV4YhqPRSAgBGkh4t3Jd17bt9Xq92WxAAwnnKxaLjUZDSkn5lGaDMc45AJxOJ9DAbx01jB/b4j+WcL44jo/HIwBUq1XQQML5rtfrdrstFArNZhM0kGS+OI6n0+l+v2+32/V6HTSgcmwGgCiKpJSf/zYAuN/vk8lkPB63Wq1+v2+aJmjAULhtDsNwNpsFQXC73SzLqlQqURSdz+dyuey6ruM46XQa9KCSj3xod0eSLMqHQvlQKB8K5UOhfCiUD4XyoVA+FMqHQvlQKB8K5SPwZ95EOIZ8A65aQAAAAABJRU5ErkJggg==",
+      "rejected_ocr": [
+       "D"
+      ]
+     },
+     {
+      "row": 14,
+      "column": 1,
+      "bbox": [
+       59.0,
+       501.0,
+       94.33333333333333,
+       512.6666666666666
+      ],
+      "png": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAjCAIAAADzFAhkAAACZElEQVR4nO2aP8uqUByAj9Wplrb6AE0NfYloqaYIJGqLilxqyGyJaK2h/AR9hOgTNLQ2NLUVBC1BXDs5BGqKvtzrfeUl5VIaXDieZ1L5uTz+/hyPUrvdDhDcEnB9J4Ho8wrJPk+EXNwjCIJhGOaxruvxeDwYDNrDFEURRTEQ+PuEotFoLBYDPtd3u91yuZwlQpblVCo1n88hhD/DEELlclmSJPO6YRiyLG82G+BzfZqmxWKx9XptnqqqynEcy7I8z1sGEUKNRqNYLLbbbYqizISlaRpgh9feByGcTqeBQIBlWVVVLXfZbNZyhzEfGB3wh8HL5eIfd2706bouSZKZaE8GAQClUsnRnSiKsiwD7HhbXyKRSKfTvV7PbpDn+U6nY3eHEOr3+/l8HmAH5eKlTVXVXq8HAJjNZk8D1w7erdBN74MQzmYzAIA9B33lzv3osAyyLKsoimOMIAh4u/M0eSGEw+Fwu90ul0vHgMlkomkawzC4uvOkDyHEMEy1Wq1UKo4B4/E4mUxyHPfvAvejvleaGny5RfpL3+sDAeJu8G19kiTRNO3oThAEe6maBg3DqNfrADve1ne/3x+Ph+PauNVq7fd7xxX1YDA4Ho8AO9wUbygUsrtrNpuZTGaxWDiWKvwDwI4PbBmgb3edTiccDuPd7D6gT9f1X98cDgfLnZmS1rjodrvn89kMu16v1ga1r995RVEsFAqRSMQ8lWW5UCiMRqOnclZVtVarnU6nUOj3jqyu6+FweLVaAbxws2VAsCBf2jxB9HmC6PME0ecJos8TRJ8niD5PEH2E/wdl/a1CAO/zBdn8S7e6aR1EAAAAAElFTkSuQmCC",
+      "rejected_ocr": []
+     },
+     {
+      "row": 15,
+      "column": 1,
+      "bbox": [
+       59.0,
+       514.0,
+       94.33333333333333,
+       525.6666666666666
+      ],
+      "png": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAjCAIAAADzFAhkAAABnklEQVR4nO3Yv4vCMBTA8Wc9hSIauEJuF0QcO3USqaP/hrP/hIOLk4v/heAmbkr3FnQRJ3EQ8cciASWt8bi6eTflcdxB3mcqpFm+vAbSzGw2A6LL0t5JKB8WTR8K5UOhfCiU7x/ku91u1+v1+ZykwAxvmM2Hw2E8Hi+XS855oVCQUnLOpZSu63qeBwbQz7dYLPr9vuu6vV6vWCwCgFJqPp8Ph8NKpQJm0My32+0Gg4HjOO12+9nu6yCwLN/3j8djHMdgBp2zTyk1nU63263v+4yxl9VGo8E5BzPoTJ8QIgxD27bL5fL31Y8UmEFn+oQQp9Mpn8+XSiUwm06+x+OhlMqkwGw6+WzbZoxJKS+XC5hNJx9jrFarCSHW6/WPL9zvdzCDTr5sNttqtRzHmUwm+/3+ZXW1WgVBoJQCA2he2qrVaqfTOZ/P3W43DMPnuMVxHARBFEWe51mWEbfpDOZn/WazGY1GURQlSfKeqtfrzWYzl8uBGVD5iBGf2O+hfCiUD4XyoVA+FMqHQvlQKB8K5UOhfCiUD4XyoVA+An/mE10ylHZV5EJjAAAAAElFTkSuQmCC",
+      "rejected_ocr": [
+       "C"
+      ]
+     },
+     {
+      "row": 16,
+      "column": 1,
+      "bbox": [
+       59.0,
+       527.0,
+       94.33333333333333,
+       538.3333333333334
+      ],
+      "png": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAiCAIAAAA4SNvBAAAB10lEQVR4nO3Yr8vCQBjA8edEhWNVRBHMGgQFs0ajweSPsCCCQUEGY/sPDoaKYBExa1IU/AM0WNSixSYKJptBg8re8MIb3vdFXnaDF87n07bdlS/Hdjey3W4BWeWwPBNhPl64+rhgPi6Yjwvm44L5uGA+Lk5r0+r1utvtdjr/NP12u/n9/mw2C8KxmG+9XlNKY7HYXwbPZrNIJAIiItYObcfjMZfLDYdDr9f7euRqtdJ1fTKZUEpBOBbffcFgMJPJtFqt18OezydjTFEUIdtxfTpKpdJisXi9eEejkSRJqVQKBGU9nyRJ1WqVMWaa5q8DLpdLu93WNI0QAoLi2rik0+nH4zGdTn992ul0kslkOBwGcXHlczgcuq43m83r9frt0X6/H4/HlUoFhMa7bY5Go/F4vNfrfbtvGEaxWPR4PCA0G04dtVptMBicTqevO/P5/HA45PN5EJ0N+Xw+X6FQaDQan5f3+90wDFVVXS4XiM6eM68sy5vNZrlcAkC/3w8EAolEAt6APfkopYqiMMbO53O321VVVeDNig2Htp9M05RlmRASCoU0TYP3YNsPK0KIoii73a5cLsPbsG31vSf8XcoF83HBfFwwHxfMxwXzccF8XDAfgn/zAfwbjSiJ9gZ3AAAAAElFTkSuQmCC",
+      "rejected_ocr": [
+       "V"
+      ]
+     }
+    ]
+   },
+   "type": "table",
+   "quote": "Symbol\tCount\tHoleSize\tPlated\tHole Type\tVia/Pad\tPad Shape\n\t21\t7.87mil(0.200mm)\tPlated\tRound\t(Mixed)\t(Mixed)\n\t1739\t8.00mil(0.203mm)\tPlated\tRound\t(Mixed)\t(Mixed)\n\t16\t10.00mil(0.254mm)\tPlated\tRound\tVia\t\n\t6\t11.81mil(0.300mm)\tPlated\tRound\tVia\t\n\t6\t19.69mil(0.500mm)\tNon-Plated\tRound\tPad\tRounded\n\t2\t19.69mil(0.500mm)\tPlated\tSlot\tPad\tRounded\n\t4\t23.62mil(0.600mm)\tPlated\tSlot\tPad\tRounded\n\t4\t27.56mil(0.700mm)\tPlated\tSlot\tPad\tRounded\n\t3\t43.31mil(1.100mm)\tNon-Plated\tRound\tPad\tRounded\n\t6\t47.24mil(1.200mm)\tPlated\tRound\tPad\tRounded\n\t1\t62.99mil(1.600mm)\tNon-Plated\tRound\tPad\tRounded\n\t2\t108.27mil(2.750mm)\tPlated\tRound\tPad\tRounded\n\t4\t118.11mil(3.000mm)\tPlated\tRound\tPad\tRounded\n\t2\t169.29mil(4.300mm)\tPlated\tRound\tPad\tRounded\n\t1\t173.23mil(4.400mm)\tPlated\tRound\tPad\tRounded\n\t1817 Total\t\t\t\t\t",
+   "content": [
+    [
+     "Symbol",
+     "Count",
+     "HoleSize",
+     "Plated",
+     "Hole Type",
+     "Via/Pad",
+     "Pad Shape"
+    ],
+    [
+     "",
+     "21",
+     "7.87mil(0.200mm)",
+     "Plated",
+     "Round",
+     "(Mixed)",
+     "(Mixed)"
+    ],
+    [
+     "",
+     "1739",
+     "8.00mil(0.203mm)",
+     "Plated",
+     "Round",
+     "(Mixed)",
+     "(Mixed)"
+    ],
+    [
+     "",
+     "16",
+     "10.00mil(0.254mm)",
+     "Plated",
+     "Round",
+     "Via",
+     ""
+    ],
+    [
+     "",
+     "6",
+     "11.81mil(0.300mm)",
+     "Plated",
+     "Round",
+     "Via",
+     ""
+    ],
+    [
+     "",
+     "6",
+     "19.69mil(0.500mm)",
+     "Non-Plated",
+     "Round",
+     "Pad",
+     "Rounded"
+    ],
+    [
+     "",
+     "2",
+     "19.69mil(0.500mm)",
+     "Plated",
+     "Slot",
+     "Pad",
+     "Rounded"
+    ],
+    [
+     "",
+     "4",
+     "23.62mil(0.600mm)",
+     "Plated",
+     "Slot",
+     "Pad",
+     "Rounded"
+    ],
+    [
+     "",
+     "4",
+     "27.56mil(0.700mm)",
+     "Plated",
+     "Slot",
+     "Pad",
+     "Rounded"
+    ],
+    [
+     "",
+     "3",
+     "43.31mil(1.100mm)",
+     "Non-Plated",
+     "Round",
+     "Pad",
+     "Rounded"
+    ],
+    [
+     "",
+     "6",
+     "47.24mil(1.200mm)",
+     "Plated",
+     "Round",
+     "Pad",
+     "Rounded"
+    ],
+    [
+     "",
+     "1",
+     "62.99mil(1.600mm)",
+     "Non-Plated",
+     "Round",
+     "Pad",
+     "Rounded"
+    ],
+    [
+     "",
+     "2",
+     "108.27mil(2.750mm)",
+     "Plated",
+     "Round",
+     "Pad",
+     "Rounded"
+    ],
+    [
+     "",
+     "4",
+     "118.11mil(3.000mm)",
+     "Plated",
+     "Round",
+     "Pad",
+     "Rounded"
+    ],
+    [
+     "",
+     "2",
+     "169.29mil(4.300mm)",
+     "Plated",
+     "Round",
+     "Pad",
+     "Rounded"
+    ],
+    [
+     "",
+     "1",
+     "173.23mil(4.400mm)",
+     "Plated",
+     "Round",
+     "Pad",
+     "Rounded"
+    ],
+    [
+     "",
+     "1817 Total",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#297",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     95.144,
+     4.272759999999948,
+     102.02378,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#298",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     256.3219,
+     4.272759999999948,
+     263.20168,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#299",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     417.2149,
+     4.272759999999948,
+     424.67316,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#300",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     578.3928,
+     4.272759999999948,
+     585.85106,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#301",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     739.8557999999999,
+     4.272759999999948,
+     746.7355799999999,
+     14.60275999999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#302",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     197.5863,
+     50.80359999999996,
+     325.7463,
+     59.80359999999996
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "100 OHM (+/-10%) DIFF PAIRS",
+   "content": "100 OHM (+/-10%) DIFF PAIRS",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#303",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     594.7011,
+     49.335699999999974,
+     717.8571000000001,
+     58.335699999999974
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "90 OHM (+/-10%) DIFF PAIRS",
+   "content": "90 OHM (+/-10%) DIFF PAIRS",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#304",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     6.1275,
+     83.18215999999995,
+     11.870980000000001,
+     93.51216
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#305",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     830.0173000000001,
+     83.18215999999995,
+     835.7607800000001,
+     93.51216
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#306",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     6.1275,
+     223.00106,
+     11.870980000000001,
+     233.33105999999998
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#307",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     830.0173000000001,
+     223.00106,
+     835.7607800000001,
+     233.33105999999998
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#308",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     6.1275,
+     362.81996,
+     11.870980000000001,
+     373.14995999999996
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#309",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     830.0173000000001,
+     362.81996,
+     835.7607800000001,
+     373.14995999999996
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#310",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     24.846174,
+     461.32962299999997,
+     161.81717399999997,
+     470.32962299999997
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Transmission Line Structure Table",
+   "content": "Transmission Line Structure Table",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#311",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     26.629674,
+     473.287123,
+     412.60307400000005,
+     480.787123
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Target Impedance Trace layer Reference layers Lower Trace Width Upper Trace Width Gap",
+   "content": "Target Impedance Trace layer Reference layers Lower Trace Width Upper Trace Width Gap",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#312",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     26.629674,
+     485.655023,
+     470.93057400000004,
+     494.655023
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "100 Top Copper GND 1 3.98mil(0.101mm) 3.98mil(0.101mm) 5.00mil(0.127mm)",
+   "content": "100 Top Copper GND 1 3.98mil(0.101mm) 3.98mil(0.101mm) 5.00mil(0.127mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#313",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     26.629674,
+     499.57192299999997,
+     470.93057400000004,
+     508.57192299999997
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "90 Top Copper GND 1 5.51mil(0.140mm) 5.51mil(0.140mm) 5.00mil(0.127mm)",
+   "content": "90 Top Copper GND 1 5.51mil(0.140mm) 5.51mil(0.140mm) 5.00mil(0.127mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#314",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     6.127500000000055,
+     502.63886,
+     11.870980000000056,
+     512.9688600000001
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#315",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     830.0173000000001,
+     502.63886,
+     835.7607800000001,
+     512.9688600000001
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#316",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     26.629674,
+     513.488823,
+     394.840374,
+     522.488823
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "50 Top Copper GND 1 5.55mil(0.141mm) 5.55mil(0.141mm)",
+   "content": "50 Top Copper GND 1 5.55mil(0.141mm) 5.55mil(0.141mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#317",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     487.902,
+     510.24900000000014,
+     544.7756,
+     519.2490000000001
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Title: DM3370",
+   "content": "Title: DM3370",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#318",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     26.629674,
+     527.405723,
+     623.0106999999999,
+     536.9169
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "90 PWR GND 1,Signal Layer 1 4.02mil(0.102mm) 4.02mil(0.102mm) 4.09mil(0.104mm) Number:DXXXX Revision:R5M2E5",
+   "content": "90 PWR GND 1,Signal Layer 1 4.02mil(0.102mm) 4.02mil(0.102mm) 4.09mil(0.104mm) Number:DXXXX Revision:R5M2E5",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#319",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     26.629674,
+     541.322723,
+     470.93057400000004,
+     550.322723
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "100 Bottom Copper GND 2 3.98mil(0.101mm) 3.98mil(0.101mm) 5.00mil(0.127mm)",
+   "content": "100 Bottom Copper GND 2 3.98mil(0.101mm) 3.98mil(0.101mm) 5.00mil(0.127mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#320",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     488.03319999999997,
+     547.0751,
+     720.4696500000001,
+     554.6065000000002
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Date:24/05/2023 Sheet:3 of 3 PROPRIETARY AND CONFIDENTIAL",
+   "content": "Date:24/05/2023 Sheet:3 of 3 PROPRIETARY AND CONFIDENTIAL",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#321",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     26.629674,
+     555.2396229999999,
+     470.93057400000004,
+     564.2396229999999
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "90 Bottom Copper GND 2 5.51mil(0.140mm) 5.51mil(0.140mm) 5.00mil(0.127mm)",
+   "content": "90 Bottom Copper GND 2 5.51mil(0.140mm) 5.51mil(0.140mm) 5.00mil(0.127mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#322",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     630.4269000000002,
+     559.4857000000002,
+     822.4299000000001,
+     564.7357000000002
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "THE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY",
+   "content": "THE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#323",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     487.943,
+     564.9911000000002,
+     817.2114000000001,
+     572.5751
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Drawn by: David Malovrh OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR",
+   "content": "Drawn by: David Malovrh OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#324",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     630.4269000000002,
+     571.5607000000002,
+     802.0179000000002,
+     576.8107000000002
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "AS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.",
+   "content": "AS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#325",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     95.144,
+     581.54836,
+     102.02378,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#326",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     256.3219,
+     581.54836,
+     263.20168,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#327",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     417.2149,
+     581.54836,
+     424.67316,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#328",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     578.3928,
+     581.54836,
+     585.85106,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#329",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     739.8557999999999,
+     581.54836,
+     746.7355799999999,
+     591.87836
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#330",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     18.0,
+     18.0,
+     823.89,
+     577.276
+    ],
+    "unit": "pt"
+   },
+   "type": "table",
+   "quote": "100 OHM (+/-10%) DIFF PAIRS 90 OHM (+/-10%) DIFF PAIRS\nTransmission Line Structure Table\nTarget Impedance Trace layer Reference layers Lower Trace Width Upper Trace Width Gap\n100 Top Copper GND 1 3.98mil(0.101mm) 3.98mil(0.101mm) 5.00mil(0.127mm)\n90 Top Copper GND 1 5.51mil(0.140mm) 5.51mil(0.140mm) 5.00mil(0.127mm)\n50 Top Copper GND 1 5.55mil(0.141mm) 5.55mil(0.141mm) Title: DM3370\n90 PWR GND 1,Signal Layer 1 4.02mil(0.102mm) 4.02mil(0.102mm) 4.09mil(0.104mm) Number:DXXXX Revision:R5M2E5\n100 Bottom Copper GND 2 3.98mil(0.101mm) 3.98mil(0.101mm) 5.00mil(0.127mm)\nDate:24/05/2023 Sheet:3 of 3 PROPRIETARY AND CONFIDENTIAL\n90 Bottom Copper GND 2 5.51mil(0.140mm) 5.51mil(0.140mm) 5.00mil(0.127mm)\nTHE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY\nDrawn by: David Malovrh OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR\nAS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.\t\t\n\tTitle: DM3370\tPROPRIETARY AND CONFIDENTIAL\nTHE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY\nOF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR\nAS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.\n\tNumber:DXXXX Revision:R5M2E5\nDate:24/05/2023 Sheet:3 of 3\nDrawn by: David Malovrh\t",
+   "content": [
+    [
+     "100 OHM (+/-10%) DIFF PAIRS 90 OHM (+/-10%) DIFF PAIRS\nTransmission Line Structure Table\nTarget Impedance Trace layer Reference layers Lower Trace Width Upper Trace Width Gap\n100 Top Copper GND 1 3.98mil(0.101mm) 3.98mil(0.101mm) 5.00mil(0.127mm)\n90 Top Copper GND 1 5.51mil(0.140mm) 5.51mil(0.140mm) 5.00mil(0.127mm)\n50 Top Copper GND 1 5.55mil(0.141mm) 5.55mil(0.141mm) Title: DM3370\n90 PWR GND 1,Signal Layer 1 4.02mil(0.102mm) 4.02mil(0.102mm) 4.09mil(0.104mm) Number:DXXXX Revision:R5M2E5\n100 Bottom Copper GND 2 3.98mil(0.101mm) 3.98mil(0.101mm) 5.00mil(0.127mm)\nDate:24/05/2023 Sheet:3 of 3 PROPRIETARY AND CONFIDENTIAL\n90 Bottom Copper GND 2 5.51mil(0.140mm) 5.51mil(0.140mm) 5.00mil(0.127mm)\nTHE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY\nDrawn by: David Malovrh OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR\nAS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED.",
+     null,
+     null
+    ],
+    [
+     null,
+     "Title: DM3370",
+     "PROPRIETARY AND CONFIDENTIAL\nTHE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY\nOF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR\nAS A WHOLE WITHOUT THE WRITTEN PERMISSION IS PROHIBITED."
+    ],
+    [
+     null,
+     "Number:DXXXX Revision:R5M2E5\nDate:24/05/2023 Sheet:3 of 3\nDrawn by: David Malovrh",
+     null
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#331",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     24.846173999999998,
+     470.624123,
+     472.742174,
+     566.318123
+    ],
+    "unit": "pt"
+   },
+   "type": "table",
+   "quote": "Target Impedance\tTrace layer\tReference layers\tLower Trace Width\tUpper Trace Width\tGap\n100\tTop Copper\tGND 1\t3.98mil(0.101mm)\t3.98mil(0.101mm)\t5.00mil(0.127mm)\n90\tTop Copper\tGND 1\t5.51mil(0.140mm)\t5.51mil(0.140mm)\t5.00mil(0.127mm)\n50\tTop Copper\tGND 1\t5.55mil(0.141mm)\t5.55mil(0.141mm)\t\n90\tPWR\tGND 1,Signal Layer 1\t4.02mil(0.102mm)\t4.02mil(0.102mm)\t4.09mil(0.104mm)\n100\tBottom Copper\tGND 2\t3.98mil(0.101mm)\t3.98mil(0.101mm)\t5.00mil(0.127mm)\n90\tBottom Copper\tGND 2\t5.51mil(0.140mm)\t5.51mil(0.140mm)\t5.00mil(0.127mm)",
+   "content": [
+    [
+     "Target Impedance",
+     "Trace layer",
+     "Reference layers",
+     "Lower Trace Width",
+     "Upper Trace Width",
+     "Gap"
+    ],
+    [
+     "100",
+     "Top Copper",
+     "GND 1",
+     "3.98mil(0.101mm)",
+     "3.98mil(0.101mm)",
+     "5.00mil(0.127mm)"
+    ],
+    [
+     "90",
+     "Top Copper",
+     "GND 1",
+     "5.51mil(0.140mm)",
+     "5.51mil(0.140mm)",
+     "5.00mil(0.127mm)"
+    ],
+    [
+     "50",
+     "Top Copper",
+     "GND 1",
+     "5.55mil(0.141mm)",
+     "5.55mil(0.141mm)",
+     ""
+    ],
+    [
+     "90",
+     "PWR",
+     "GND 1,Signal Layer 1",
+     "4.02mil(0.102mm)",
+     "4.02mil(0.102mm)",
+     "4.09mil(0.104mm)"
+    ],
+    [
+     "100",
+     "Bottom Copper",
+     "GND 2",
+     "3.98mil(0.101mm)",
+     "3.98mil(0.101mm)",
+     "5.00mil(0.127mm)"
+    ],
+    [
+     "90",
+     "Bottom Copper",
+     "GND 2",
+     "5.51mil(0.140mm)",
+     "5.51mil(0.140mm)",
+     "5.00mil(0.127mm)"
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#332",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     52.625,
+     92.59801228841145,
+     68.75201416015625,
+     107.81960042317708
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GND",
+   "content": "GND",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#333",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     487.2056477864583,
+     110.35652669270833,
+     500.3618977864583,
+     123.46400960286458
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GND",
+   "content": "GND",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#334",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     25.463709513346355,
+     471.8693033854167,
+     129.86491902669272,
+     481.5941975911458
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Target ImpedanceTrace layer",
+   "content": "Target ImpedanceTrace layer",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#335",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     153.63105265299478,
+     471.4464925130208,
+     213.0463663736979,
+     482.8626708984375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Reference layers",
+   "content": "Reference layers",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#336",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     244.87601725260416,
+     471.8693033854167,
+     310.6572672526042,
+     481.5941975911458
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Lower Trace Width",
+   "content": "Lower Trace Width",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#337",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     320.84275309244794,
+     471.4464925130208,
+     386.6239827473958,
+     482.4398600260417
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Upper Trace Width",
+   "content": "Upper Trace Width",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#338",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     396.3850911458333,
+     470.600830078125,
+     415.0584716796875,
+     483.7083333333333
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Gap",
+   "content": "Gap",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#339",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     25.463709513346355,
+     484.1311442057292,
+     43.2883046468099,
+     495.12451171875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "100",
+   "content": "100",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#340",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     89.12298583984375,
+     482.8626708984375,
+     140.8991902669271,
+     497.2386067708333
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Top Copper",
+   "content": "Top Copper",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#341",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     154.4798380533854,
+     484.1311442057292,
+     184.1875,
+     494.7017008463542
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GND 1",
+   "content": "GND 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#342",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     245.3003946940104,
+     484.553955078125,
+     471.07861328125,
+     495.5473225911458
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3.98mil(0.101mm)|3.98mil(0.101mm)|5.00mil(0.127mm)",
+   "content": "3.98mil(0.101mm)|3.98mil(0.101mm)|5.00mil(0.127mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#343",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     25.03931427001953,
+     498.507080078125,
+     38.19556427001953,
+     509.5004475911458
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "90",
+   "content": "90",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#344",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     90.3961690266927,
+     498.0842692057292,
+     140.47480265299478,
+     509.5004475911458
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Top Copper",
+   "content": "Top Copper",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#345",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     154.0554402669271,
+     497.6614583333333,
+     184.1875,
+     509.5004475911458
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GND 1",
+   "content": "GND 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#346",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     245.3003946940104,
+     498.507080078125,
+     471.07861328125,
+     509.5004475911458
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "5.51mil(0.140mm)|5.51mil(0.140mm)|5.00mil(0.127mm)",
+   "content": "5.51mil(0.140mm)|5.51mil(0.140mm)|5.00mil(0.127mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#347",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     662.9052327473959,
+     506.9635416666667,
+     792.3457845052084,
+     541.6349283854166
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "LUXonis",
+   "content": "LUXonis",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#348",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     25.463709513346355,
+     512.460205078125,
+     38.19556427001953,
+     523.4535725911459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "50",
+   "content": "50",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#349",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     90.82056681315105,
+     512.460205078125,
+     140.05040486653647,
+     523.8764241536459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Top Copper",
+   "content": "Top Copper",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#350",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     154.4798380533854,
+     512.460205078125,
+     183.76310221354166,
+     523.03076171875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GND 1",
+   "content": "GND 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#351",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     244.87601725260416,
+     512.0373942057291,
+     394.6875,
+     523.8764241536459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "5.55mil(0.141mm)|5.55mil(0.141mm)",
+   "content": "5.55mil(0.141mm)|5.55mil(0.141mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#352",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     487.6300455729167,
+     509.9232991536458,
+     506.7278238932292,
+     518.8025309244791
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Title:",
+   "content": "Title:",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#353",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     510.1230061848958,
+     509.9232991536458,
+     545.7721761067709,
+     518.8025309244791
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "DM3370",
+   "content": "DM3370",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#354",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     25.03931427001953,
+     526.413330078125,
+     38.19556427001953,
+     537.4066975911459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "90",
+   "content": "90",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#355",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     89.12298583984375,
+     525.1448567708334,
+     113.73790486653645,
+     538.2523600260416
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "PWR",
+   "content": "PWR",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#356",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     154.4798380533854,
+     525.5677083333334,
+     396.8094889322917,
+     537.8295491536459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GND 1,Signal Layer 1|4.02mil(0.102mm)|4.02mil(0.102mm)",
+   "content": "GND 1,Signal Layer 1|4.02mil(0.102mm)|4.02mil(0.102mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#357",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     395.960693359375,
+     526.413330078125,
+     471.07861328125,
+     537.4066975911459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4.09mil(0.104mm)",
+   "content": "4.09mil(0.104mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#358",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     487.2056477864583,
+     527.2589925130209,
+     546.1965738932291,
+     536.98388671875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Number:DXXXX",
+   "content": "Number:DXXXX",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#359",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     560.6260172526041,
+     528.1046142578125,
+     623.4364827473959,
+     536.5610758463541
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Revision:R5M2E5",
+   "content": "Revision:R5M2E5",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#360",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     25.463709513346355,
+     539.9436442057291,
+     42.863911946614586,
+     551.3598225911459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "100",
+   "content": "100",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#361",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     89.54738362630208,
+     539.0979817708334,
+     153.20665486653647,
+     551.7826741536459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Bottom Copper",
+   "content": "Bottom Copper",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#362",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     154.0554402669271,
+     540.366455078125,
+     184.1875,
+     550.5142008463541
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GND 2",
+   "content": "GND 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#363",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     245.3003946940104,
+     540.366455078125,
+     471.07861328125,
+     551.3598225911459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3.98mil(0.101mm)|3.98mil(0.101mm)|5.00mil(0.127mm)",
+   "content": "3.98mil(0.101mm)|3.98mil(0.101mm)|5.00mil(0.127mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#364",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     487.2056477864583,
+     545.8631591796875,
+     546.6209716796875,
+     555.5880533854166
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Date:24/05/2023",
+   "content": "Date:24/05/2023",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#365",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     559.3528238932291,
+     546.2859700520834,
+     611.1290283203125,
+     554.7423909505209
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Sheet:3of3",
+   "content": "Sheet:3of3",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#366",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     630.226806640625,
+     546.2859700520834,
+     720.6229654947916,
+     553.4739583333334
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "PROPRIETARYAND CONFIDENTIAL",
+   "content": "PROPRIETARYAND CONFIDENTIAL",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#367",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     24.614919026692707,
+     553.4739583333334,
+     38.61995951334635,
+     565.7357991536459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "90",
+   "content": "90",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#368",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     90.3961690266927,
+     553.8967692057291,
+     151.9334716796875,
+     564.0444742838541
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Bottom Copper",
+   "content": "Bottom Copper",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#369",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     154.4798380533854,
+     554.319580078125,
+     184.1875,
+     564.4673258463541
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GND 2",
+   "content": "GND 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#370",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     245.72479248046875,
+     554.7423909505209,
+     470.6542561848958,
+     564.4673258463541
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "5.51mil(0.140mm)|5.51mil(0.140mm)|5.00mil(0.127mm)",
+   "content": "5.51mil(0.140mm)|5.51mil(0.140mm)|5.00mil(0.127mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#371",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     487.6300455729167,
+     564.4673258463541,
+     574.2066650390625,
+     572.9237467447916
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Drawn by:David Malovrh",
+   "content": "Drawn by:David Malovrh",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#372",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     630.6512044270834,
+     564.89013671875,
+     818.6582845052084,
+     571.6552734375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR",
+   "content": "OF LUXONIS HOLDING CORPORATION. ANY REPRODUCTION IN PART OR",
+   "status": "confirmed"
+  },
+  {
+   "id": "DM3370.PDF#373",
+   "source": {
+    "file": "DM3370.PDF",
+    "page": 3,
+    "bbox": [
+     24.0,
+     470.0,
+     473.6666666666667,
+     567.0
+    ],
+    "unit": "pt"
+   },
+   "type": "table",
+   "quote": "Target Impedance\tTrace layer\tReference layers\tLower Trace Width\tUpper Trace Width\tGap\n100\tTop Copper\tGND 1\t3.98mil(0.101mm)\t3.98mil(0.101mm)\t5.00mil(0.127mm)\n90\tTop Copper\tGND 1\t5.51mil(0.140mm)\t5.51mil(0.140mm)\t5.00mil(0.127mm)\n50\tTop Copper\tGND 1\t5.55mil(0.141mm)\t5.55mil(0.141mm)\t\n90\tPWR\tGND 1,Signal Layer 1\t4.02mil(0.102mm)\t4.02mil(0.102mm)\t4.09mil(0.104mm)\n100\tBottom Copper\tGND 2\t3.98mil(0.101mm)\t3.98mil(0.101mm)\t5.00mil(0.127mm)\n90\tBottom Copper\tGND 2\t5.51mil(0.140mm)\t5.51mil(0.140mm)\t5.00mil(0.127mm)",
+   "content": [
+    [
+     "Target Impedance",
+     "Trace layer",
+     "Reference layers",
+     "Lower Trace Width",
+     "Upper Trace Width",
+     "Gap"
+    ],
+    [
+     "100",
+     "Top Copper",
+     "GND 1",
+     "3.98mil(0.101mm)",
+     "3.98mil(0.101mm)",
+     "5.00mil(0.127mm)"
+    ],
+    [
+     "90",
+     "Top Copper",
+     "GND 1",
+     "5.51mil(0.140mm)",
+     "5.51mil(0.140mm)",
+     "5.00mil(0.127mm)"
+    ],
+    [
+     "50",
+     "Top Copper",
+     "GND 1",
+     "5.55mil(0.141mm)",
+     "5.55mil(0.141mm)",
+     ""
+    ],
+    [
+     "90",
+     "PWR",
+     "GND 1,Signal Layer 1",
+     "4.02mil(0.102mm)",
+     "4.02mil(0.102mm)",
+     "4.09mil(0.104mm)"
+    ],
+    [
+     "100",
+     "Bottom Copper",
+     "GND 2",
+     "3.98mil(0.101mm)",
+     "3.98mil(0.101mm)",
+     "5.00mil(0.127mm)"
+    ],
+    [
+     "90",
+     "Bottom Copper",
+     "GND 2",
+     "5.51mil(0.140mm)",
+     "5.51mil(0.140mm)",
+     "5.00mil(0.127mm)"
+    ]
+   ],
+   "status": "confirmed"
+  }
+ ]
+}

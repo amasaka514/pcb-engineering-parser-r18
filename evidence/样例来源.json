@@ -1,0 +1,178 @@
+[
+ {
+  "name": "fw_main_pcb_generic_2_w_fan_1.dxf",
+  "source": "https://github.com/FrameworkComputer/Framework-Laptop-13/blob/9680262347b80efe2314673bf1f26eb955165fca/Mainboard/2D/fw_main_pcb_generic_2_w_fan_1.dxf",
+  "sha256": "93b89556c196e01a43c0a10f08969ca9d2019e5dffbc38bd3d21b84c3a0d6746",
+  "license": "Framework Computer Inc / CC BY 4.0",
+  "change": "原件",
+  "path": "核对样例/01 主板/fw_main_pcb_generic_2_w_fan_1.dxf"
+ },
+ {
+  "name": "fw_main_pcb_generic_2_w_fan_2.dxf",
+  "source": "https://github.com/FrameworkComputer/Framework-Laptop-13/blob/9680262347b80efe2314673bf1f26eb955165fca/Mainboard/2D/fw_main_pcb_generic_2_w_fan_2.dxf",
+  "sha256": "2436237657776472de96504aaaa52ed37f084a6ec7814eb8fabdef665cea4950",
+  "license": "Framework Computer Inc / CC BY 4.0",
+  "change": "原件",
+  "path": "核对样例/02 主板/fw_main_pcb_generic_2_w_fan_2.dxf"
+ },
+ {
+  "name": "fw_main_pcb_generic_2_w_fan_3.dxf",
+  "source": "https://github.com/FrameworkComputer/Framework-Laptop-13/blob/9680262347b80efe2314673bf1f26eb955165fca/Mainboard/2D/fw_main_pcb_generic_2_w_fan_3.dxf",
+  "sha256": "4630c3fd86d6667b9c80f52d4c1e4253f9b5f4e6da818a5ffe614ba5f814dc8a",
+  "license": "Framework Computer Inc / CC BY 4.0",
+  "change": "原件",
+  "path": "核对样例/03 主板/fw_main_pcb_generic_2_w_fan_3.dxf"
+ },
+ {
+  "name": "fw_main_pcb_generic_2_w_fan_4.dxf",
+  "source": "https://github.com/FrameworkComputer/Framework-Laptop-13/blob/9680262347b80efe2314673bf1f26eb955165fca/Mainboard/2D/fw_main_pcb_generic_2_w_fan_4.dxf",
+  "sha256": "0233bb83038f1a609e2f4109abf5ebdeb8b934145580971e567867640fbf42cc",
+  "license": "Framework Computer Inc / CC BY 4.0",
+  "change": "原件",
+  "path": "核对样例/04 主板/fw_main_pcb_generic_2_w_fan_4.dxf"
+ },
+ {
+  "name": "13_5_hinge_l_assy_1.dxf",
+  "source": "https://github.com/FrameworkComputer/Framework-Laptop-13/blob/9680262347b80efe2314673bf1f26eb955165fca/Hinges/13_5_hinge_l_assy_1.dxf",
+  "sha256": "4ff52aede7ddf67285e647fccd980761ea2e678d7b5de4902f18e08eff0545af",
+  "license": "Framework Computer Inc / CC BY 4.0",
+  "change": "原件",
+  "path": "核对样例/05 铰链/13_5_hinge_l_assy_1.dxf"
+ },
+ {
+  "name": "13_5_hinge_l_assy_2.dxf",
+  "source": "https://github.com/FrameworkComputer/Framework-Laptop-13/blob/9680262347b80efe2314673bf1f26eb955165fca/Hinges/13_5_hinge_l_assy_2.dxf",
+  "sha256": "870f85357e0e9052c864b099d02bd6c8ce4df5841ebaee8a8f36e4eb7e9e894e",
+  "license": "Framework Computer Inc / CC BY 4.0",
+  "change": "原件",
+  "path": "核对样例/06 铰链/13_5_hinge_l_assy_2.dxf"
+ },
+ {
+  "name": "13_5_hinge_r_assy_1.dxf",
+  "source": "https://github.com/FrameworkComputer/Framework-Laptop-13/blob/9680262347b80efe2314673bf1f26eb955165fca/Hinges/13_5_hinge_r_assy_1.dxf",
+  "sha256": "0f024cfba62cb69b8f72b813c6c656fa4f333d3093c9b606aae5ddaeebb93bb2",
+  "license": "Framework Computer Inc / CC BY 4.0",
+  "change": "原件",
+  "path": "核对样例/07 铰链/13_5_hinge_r_assy_1.dxf"
+ },
+ {
+  "name": "13_5_hinge_r_assy_2.dxf",
+  "source": "https://github.com/FrameworkComputer/Framework-Laptop-13/blob/9680262347b80efe2314673bf1f26eb955165fca/Hinges/13_5_hinge_r_assy_2.dxf",
+  "sha256": "bc1ab41b32a31549cd18cb8b88e50e6f122f496da06bd35d0c66b802a9b2cddd",
+  "license": "Framework Computer Inc / CC BY 4.0",
+  "change": "原件",
+  "path": "核对样例/08 铰链/13_5_hinge_r_assy_2.dxf"
+ },
+ {
+  "name": "BW2098POE.PDF",
+  "source": "https://raw.githubusercontent.com/luxonis/oak-hardware/0df22b26389f14305365ea69a5eaf1f9565bb56a/BW2098POE_PoE_Board/Docs/Fabrication%20Drawing%20PDF/Production.PDF",
+  "sha256": "594dcadecbfdae9325a00fb78473c3f9560834f112b8bf8dd588b3beac892154",
+  "license": "Luxonis / MIT",
+  "change": "原件",
+  "path": "核对样例/09 PDF BW2098POE/BW2098POE.PDF"
+ },
+ {
+  "name": "BW2098POE.PcbDoc",
+  "source": "https://github.com/luxonis/oak-hardware/blob/0df22b26389f14305365ea69a5eaf1f9565bb56a/BW2098POE_PoE_Board/PCB/BW2098POE.PcbDoc",
+  "sha256": "49097336fc827473304fe042ff44ed2d94d92e1fc6aef4221ec2c3be98dbd9b4",
+  "license": "Luxonis / MIT",
+  "change": "原件",
+  "path": "核对样例/10 PcbDoc BW2098POE/BW2098POE.PcbDoc"
+ },
+ {
+  "name": "DM3370.PDF",
+  "source": "https://raw.githubusercontent.com/luxonis/oak-hardware/0df22b26389f14305365ea69a5eaf1f9565bb56a/DM3370_RAE/Docs/Fabrication%20Drawing%20PDF/Production.PDF",
+  "sha256": "93f3810e3c8ea66459778dbbd405054e88fa81abbe6d3e0e9fe44eca9712a926",
+  "license": "Luxonis / MIT",
+  "change": "原件",
+  "path": "核对样例/11 PDF DM3370/DM3370.PDF"
+ },
+ {
+  "name": "NG6013-模拟扫描.pdf",
+  "source": "原件/NG6013.PDF",
+  "sha256": "c83ca70e344ccbf134b26b60eb18f2ab2cc5fe762d8d49a256334399381eddc7",
+  "license": "Luxonis / MIT",
+  "change": "216 dpi 整页光栅化",
+  "path": "核对样例/12 pdf NG6013-模拟扫描/NG6013-模拟扫描.pdf"
+ },
+ {
+  "name": "NG6013.PDF",
+  "source": "https://raw.githubusercontent.com/luxonis/oak-hardware/0df22b26389f14305365ea69a5eaf1f9565bb56a/NG6013_M8_programming_board/Docs/Fabrication%20Drawing%20PDF/Production.PDF",
+  "sha256": "3eb61450b4b164a35886b99c1252c957b1c3af9fdb877c262fd2962ebcfc66c3",
+  "license": "Luxonis / MIT",
+  "change": "原件",
+  "path": "核对样例/13 PDF NG6013/NG6013.PDF"
+ },
+ {
+  "name": "NG6013.PcbDoc",
+  "source": "https://github.com/luxonis/oak-hardware/blob/0df22b26389f14305365ea69a5eaf1f9565bb56a/NG6013_M8_programming_board/PCB/NG6013.PcbDoc",
+  "sha256": "c1d6d663277e1d1137470faa6fccfbce52bcb1421d1d2a429d76f48cb02a3b2d",
+  "license": "Luxonis / MIT",
+  "change": "原件",
+  "path": "核对样例/14 PcbDoc NG6013/NG6013.PcbDoc"
+ },
+ {
+  "name": "fw_13_5_inch_display_1.dxf",
+  "source": "https://github.com/FrameworkComputer/Framework-Laptop-13/blob/9680262347b80efe2314673bf1f26eb955165fca/Display/fw_13_5_inch_display_1.dxf",
+  "sha256": "ea2c41e3139f83e87536bc8a5b5aecac8ae9c475e102075a139505f930780fd6",
+  "license": "Framework Computer Inc / CC BY 4.0",
+  "change": "原件",
+  "path": "核对样例/15 显示屏/fw_13_5_inch_display_1.dxf"
+ },
+ {
+  "name": "fw_13_5_inch_display_2.dxf",
+  "source": "https://github.com/FrameworkComputer/Framework-Laptop-13/blob/9680262347b80efe2314673bf1f26eb955165fca/Display/fw_13_5_inch_display_2.dxf",
+  "sha256": "88f91a25aadc3fb78e1eb84945a20e4d63328b4792288ed3f0b0b6fb32739cdc",
+  "license": "Framework Computer Inc / CC BY 4.0",
+  "change": "原件",
+  "path": "核对样例/16 显示屏/fw_13_5_inch_display_2.dxf"
+ },
+ {
+  "name": "fw_13_5_inch_display_3.dxf",
+  "source": "https://github.com/FrameworkComputer/Framework-Laptop-13/blob/9680262347b80efe2314673bf1f26eb955165fca/Display/fw_13_5_inch_display_3.dxf",
+  "sha256": "2153e7bd18491bb636fbf64a2733d0d2c4bce826715619c4980a6b37d7185af5",
+  "license": "Framework Computer Inc / CC BY 4.0",
+  "change": "原件",
+  "path": "核对样例/17 显示屏/fw_13_5_inch_display_3.dxf"
+ },
+ {
+  "name": "fw_13_5inch_battery.dxf",
+  "source": "https://github.com/FrameworkComputer/Framework-Laptop-13/blob/9680262347b80efe2314673bf1f26eb955165fca/Battery/fw_13_5inch_battery.dxf",
+  "sha256": "932cd386dd7fa8ac9a1a0a60cf238a4fd31db936d6f4d0cf9dc3b810bce41fa8",
+  "license": "Framework Computer Inc / CC BY 4.0",
+  "change": "原件",
+  "path": "核对样例/18 电池/fw_13_5inch_battery.dxf"
+ },
+ {
+  "name": "BW2098POE_scan.pdf",
+  "license": "Luxonis / MIT",
+  "source": "BW2098POE.PDF",
+  "sha256": "4e7553e9e12e8daae547002ea57b2e0ab2ab956a2c31b7b89a7d12a3e420d917",
+  "change": "216 dpi 光栅化模拟扫描",
+  "path": "核对样例/19 模拟扫描 BW2098POE/BW2098POE_scan.pdf"
+ },
+ {
+  "name": "DM3370_scan.pdf",
+  "license": "Luxonis / MIT",
+  "source": "DM3370.PDF",
+  "sha256": "50b7d4d1aa23fa872f2f82ae82af58d1d41da35acb56f3b85d9065988893cbef",
+  "change": "216 dpi 光栅化模拟扫描",
+  "path": "核对样例/20 模拟扫描 DM3370/DM3370_scan.pdf"
+ },
+ {
+  "name": "BW2098POE.PrjPcb",
+  "source": "https://github.com/luxonis/oak-hardware/blob/0df22b26389f14305365ea69a5eaf1f9565bb56a/BW2098POE_PoE_Board/PCB/BW2098POE.PrjPcb",
+  "license": "Luxonis / MIT",
+  "sha256": "7542cc2cf47f8990f6d3017ddd1df1bcfb2d38055937377c2e236dc840d8df2b",
+  "change": "配套项目文件，不单独计数",
+  "path": "核对样例/10 PcbDoc BW2098POE/BW2098POE.PrjPcb"
+ },
+ {
+  "name": "NG6013.PrjPcb",
+  "source": "https://github.com/luxonis/oak-hardware/blob/0df22b26389f14305365ea69a5eaf1f9565bb56a/NG6013_M8_programming_board/PCB/NG6013.PrjPcb",
+  "license": "Luxonis / MIT",
+  "sha256": "6e7cc67c209c42d7ea29a09677043cd37e19ceb0023c9f3601be6f26589cd4b1",
+  "change": "配套项目文件，不单独计数",
+  "path": "核对样例/14 PcbDoc NG6013/NG6013.PrjPcb"
+ }
+]

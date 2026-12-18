@@ -1,0 +1,4771 @@
+{
+ "files": [
+  {
+   "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+   "sha256": "2436237657776472de96504aaaa52ed37f084a6ec7814eb8fabdef665cea4950",
+   "count": 135
+  }
+ ],
+ "items": [
+  {
+   "quote": "A",
+   "content": "A",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     53.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "59C",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#1",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "7",
+   "content": "7",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     20.9215246637,
+     59.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "59D",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#2",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "6",
+   "content": "6",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     20.9215246637,
+     112.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "59E",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#3",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "5",
+   "content": "5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     20.9215246637,
+     165.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "59F",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#4",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "C",
+   "content": "C",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     161.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5A0",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#5",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "B",
+   "content": "B",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     107.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5A1",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#6",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "D",
+   "content": "D",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     215.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5A2",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#7",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "1",
+   "content": "1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     20.9215246637,
+     377.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5A3",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#8",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "4",
+   "content": "4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     20.9215246637,
+     218.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5A4",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#9",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "3",
+   "content": "3",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     20.9215246637,
+     271.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5A5",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#10",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "2",
+   "content": "2",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     20.9215246637,
+     324.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5A6",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#11",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "A",
+   "content": "A",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     53.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5A7",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#12",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "C",
+   "content": "C",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     161.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5A8",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#13",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "B",
+   "content": "B",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     107.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5A9",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#14",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "D",
+   "content": "D",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     215.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5AA",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#15",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "E",
+   "content": "E",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     269.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5AB",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#16",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "F",
+   "content": "F",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     323.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5AC",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#17",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "G",
+   "content": "G",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     377.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5AD",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#18",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "H",
+   "content": "H",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     431.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5AE",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#19",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "I",
+   "content": "I",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     485.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5AF",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#20",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "E",
+   "content": "E",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     269.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5B0",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#21",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "F",
+   "content": "F",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     323.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5B1",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#22",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "G",
+   "content": "G",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     377.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5B2",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#23",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "H",
+   "content": "H",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     431.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5B3",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#24",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "I",
+   "content": "I",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     485.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5B4",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#25",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "J",
+   "content": "J",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     539.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5B5",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#26",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "7",
+   "content": "7",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     566.9215246637,
+     59.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5B6",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#27",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "6",
+   "content": "6",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     566.9215246637,
+     112.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5B7",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#28",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "5",
+   "content": "5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     566.9215246637,
+     165.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5B8",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#29",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "1",
+   "content": "1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     566.9215246637,
+     377.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5B9",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#30",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "4",
+   "content": "4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     566.9215246637,
+     218.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5BA",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#31",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "3",
+   "content": "3",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     566.9215246637,
+     271.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5BB",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#32",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "2",
+   "content": "2",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     566.9215246637,
+     324.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5BC",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#33",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "J",
+   "content": "J",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     539.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5BD",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#34",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "1",
+   "content": "1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     298.1088530716,
+     293.5137108532,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "34",
+    "blocks": [
+     "DIM:5C4"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "5C4",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 1.0,
+    "dimension_measurement": 1.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#35",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "5C4",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 1.0
+   }
+  },
+  {
+   "quote": "R5",
+   "content": "R5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     424.6999745363,
+     278.0870727406,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "35",
+    "blocks": [
+     "DIM:5C5"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "5C5",
+    "dimension_template": "R<>",
+    "dimension_type": 4,
+    "dimension_measurement": 4.999999999964215,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#36",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "5C5",
+    "dimension_type": 4,
+    "dimension_template": "R<>",
+    "dimension_measurement": 4.999999999964215
+   }
+  },
+  {
+   "quote": "⌀4.4",
+   "content": "⌀4.4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     320.6206015767,
+     273.942560767,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "36",
+    "blocks": [
+     "DIM:630"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "630",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": " 4.4",
+    "dimension_measurement": 4.39999999996716,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#37",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "630",
+    "dimension_type": 3,
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 4.39999999996716
+   }
+  },
+  {
+   "quote": "2",
+   "content": "2",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     37.0557822689,
+     192.4742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "37",
+    "blocks": [
+     "DIM:631"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "631",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -2.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#38",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "631",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -2.0
+   }
+  },
+  {
+   "quote": "0",
+   "content": "0",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.7062344649,
+     194.4742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "38",
+    "blocks": [
+     "DIM:632"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "632",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 0.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#39",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "632",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 0.0
+   }
+  },
+  {
+   "quote": "14",
+   "content": "14",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.490756612,
+     180.4742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "39",
+    "blocks": [
+     "DIM:633"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "633",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -14.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#40",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "633",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -14.0
+   }
+  },
+  {
+   "quote": "17.4",
+   "content": "17.4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.490756612,
+     177.0742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "40",
+    "blocks": [
+     "DIM:634"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "634",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -17.400000000000006,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#41",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "634",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -17.400000000000006
+   }
+  },
+  {
+   "quote": "11.28",
+   "content": "11.28",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.490756612,
+     205.7492753166,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "41",
+    "blocks": [
+     "DIM:635"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "635",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 11.275000000299997,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#42",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "635",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 11.275000000299997
+   }
+  },
+  {
+   "quote": "20.68",
+   "content": "20.68",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.490756612,
+     215.1492753166,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "42",
+    "blocks": [
+     "DIM:636"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "636",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 20.675000000300003,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#43",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "636",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 20.675000000300003
+   }
+  },
+  {
+   "quote": "24.75",
+   "content": "24.75",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.490756612,
+     219.2242753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "43",
+    "blocks": [
+     "DIM:637"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "637",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 24.75,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#44",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "637",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 24.75
+   }
+  },
+  {
+   "quote": "47.85",
+   "content": "47.85",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.490756612,
+     242.3242753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "44",
+    "blocks": [
+     "DIM:638"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "638",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 47.849999999999994,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#45",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "638",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 47.849999999999994
+   }
+  },
+  {
+   "quote": "61.28",
+   "content": "61.28",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.490756612,
+     255.7492753166,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "45",
+    "blocks": [
+     "DIM:639"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "639",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 61.2750000003,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#46",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "639",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 61.2750000003
+   }
+  },
+  {
+   "quote": "51.88",
+   "content": "51.88",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.7091672802,
+     246.3492753166,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "46",
+    "blocks": [
+     "DIM:63A"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "63A",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 51.87500000029999,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#47",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "63A",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 51.87500000029999
+   }
+  },
+  {
+   "quote": "0",
+   "content": "0",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.7091672802,
+     194.4742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "47",
+    "blocks": [
+     "DIM:63B"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "63B",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 0.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#48",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "63B",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 0.0
+   }
+  },
+  {
+   "quote": "77.83",
+   "content": "77.83",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.7091672802,
+     272.3042753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "48",
+    "blocks": [
+     "DIM:63C"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "63C",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 77.82999999999998,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#49",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "63C",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 77.82999999999998
+   }
+  },
+  {
+   "quote": "77.83",
+   "content": "77.83",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     284.907166189,
+     272.3042753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "49",
+    "blocks": [
+     "DIM:63D"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "63D",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 77.82999999999998,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#50",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "63D",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 77.82999999999998
+   }
+  },
+  {
+   "quote": "0",
+   "content": "0",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     286.8286303909,
+     194.4742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "50",
+    "blocks": [
+     "DIM:63E"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "63E",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 0.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#51",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "63E",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 0.0
+   }
+  },
+  {
+   "quote": "75.1",
+   "content": "75.1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     284.907166189,
+     269.5742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "51",
+    "blocks": [
+     "DIM:63F"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "63F",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 75.09999999999997,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#52",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "63F",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 75.09999999999997
+   }
+  },
+  {
+   "quote": "47.75",
+   "content": "47.75",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     284.907166189,
+     242.2242753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "52",
+    "blocks": [
+     "DIM:640"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "640",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 47.75,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#53",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "640",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 47.75
+   }
+  },
+  {
+   "quote": "34.95",
+   "content": "34.95",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     284.907166189,
+     229.4217690349,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "53",
+    "blocks": [
+     "DIM:641"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "641",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 34.947493718599986,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#54",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "641",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 34.947493718599986
+   }
+  },
+  {
+   "quote": "28.45",
+   "content": "28.45",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     284.907166189,
+     222.9242753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "54",
+    "blocks": [
+     "DIM:642"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "642",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 28.44999999999999,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#55",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "642",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 28.44999999999999
+   }
+  },
+  {
+   "quote": "24.65",
+   "content": "24.65",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     284.907166189,
+     219.1242753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "55",
+    "blocks": [
+     "DIM:643"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "643",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 24.649999999999977,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#56",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "643",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 24.649999999999977
+   }
+  },
+  {
+   "quote": "27",
+   "content": "27",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     287.4152283282,
+     167.4742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "56",
+    "blocks": [
+     "DIM:644"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "644",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -27.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#57",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "644",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -27.0
+   }
+  },
+  {
+   "quote": "108.4",
+   "content": "108.4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     272.8716168203,
+     286.8116116189,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "57",
+    "blocks": [
+     "DIM:645"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "645",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 108.4,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#58",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "645",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 108.4
+   }
+  },
+  {
+   "quote": "0",
+   "content": "0",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     164.4716168203,
+     275.0594076647,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "58",
+    "blocks": [
+     "DIM:646"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "646",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 0.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#59",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "646",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 0.0
+   }
+  },
+  {
+   "quote": "107.5",
+   "content": "107.5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     271.9716168203,
+     275.0247954686,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "59",
+    "blocks": [
+     "DIM:647"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "647",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 107.50000000000003,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#60",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "647",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 107.50000000000003
+   }
+  },
+  {
+   "quote": "107.5",
+   "content": "107.5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     56.9716168203,
+     275.0247954686,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "60",
+    "blocks": [
+     "DIM:648"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "648",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -107.5,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#61",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "648",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -107.5
+   }
+  },
+  {
+   "quote": "117.9",
+   "content": "117.9",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     46.5716168203,
+     275.0663301039,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "61",
+    "blocks": [
+     "DIM:649"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "649",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -117.9,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#62",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "649",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -117.9
+   }
+  },
+  {
+   "quote": "108.4",
+   "content": "108.4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     56.0716168203,
+     119.4534098256,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "62",
+    "blocks": [
+     "DIM:64A"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "64A",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -108.4,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#63",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "64A",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -108.4
+   }
+  },
+  {
+   "quote": "0",
+   "content": "0",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     164.4716168203,
+     156.6827172954,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "63",
+    "blocks": [
+     "DIM:64B"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "64B",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 0.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#64",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "64B",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 0.0
+   }
+  },
+  {
+   "quote": "113.45",
+   "content": "113.45",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     51.0216168203,
+     150.8803957699,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "64",
+    "blocks": [
+     "DIM:64C"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "64C",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -113.45,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#65",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "64C",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -113.45
+   }
+  },
+  {
+   "quote": "115.4",
+   "content": "115.4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     49.0716168203,
+     163.9356192023,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "65",
+    "blocks": [
+     "DIM:64D"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "64D",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -115.4,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#66",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "64D",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -115.4
+   }
+  },
+  {
+   "quote": "26.2",
+   "content": "26.2",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     190.6716168203,
+     156.6827172954,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "66",
+    "blocks": [
+     "DIM:64E"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "64E",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 26.19999999999999,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#67",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "64E",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 26.19999999999999
+   }
+  },
+  {
+   "quote": "30.8",
+   "content": "30.8",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     195.2716168203,
+     133.0126211135,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "67",
+    "blocks": [
+     "DIM:64F"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "64F",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 30.80000000000001,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#68",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "64F",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 30.80000000000001
+   }
+  },
+  {
+   "quote": "115.4",
+   "content": "115.4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     279.8716168203,
+     110.79068082,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "68",
+    "blocks": [
+     "DIM:650"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "650",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 115.4,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#69",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "650",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 115.4
+   }
+  },
+  {
+   "quote": "113.9",
+   "content": "113.9",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     278.3716168203,
+     124.5099848945,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "69",
+    "blocks": [
+     "DIM:651"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "651",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 113.9,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#70",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "651",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 113.9
+   }
+  },
+  {
+   "quote": "113.45",
+   "content": "113.45",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     277.9216168203,
+     139.2726460317,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "70",
+    "blocks": [
+     "DIM:652"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "652",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 113.45000000000002,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#71",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "652",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 113.45000000000002
+   }
+  },
+  {
+   "quote": "⌀2.6",
+   "content": "⌀2.6",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     311.2598544831,
+     265.8256156696,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "71",
+    "blocks": [
+     "DIM:6BD"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "6BD",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": " 2.6",
+    "dimension_measurement": 2.6000000000476162,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#72",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "6BD",
+    "dimension_type": 3,
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 2.6000000000476162
+   }
+  },
+  {
+   "quote": "4.6",
+   "content": "4.6",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     391.0826516387,
+     157.3657540916,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "72",
+    "blocks": [
+     "DIM:6BE"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "6BE",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 4.600000000000023,
+    "dimension_measurement": 4.600000000000023,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#73",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "6BE",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 4.600000000000023
+   }
+  },
+  {
+   "quote": "⌀4.4",
+   "content": "⌀4.4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     322.9284421004,
+     194.4270285576,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "73",
+    "blocks": [
+     "DIM:729"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "729",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": " 4.4",
+    "dimension_measurement": 4.399999999972874,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#74",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "729",
+    "dimension_type": 3,
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 4.399999999972874
+   }
+  },
+  {
+   "quote": "2.9",
+   "content": "2.9",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     538.5923302814,
+     279.0082501909,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "74",
+    "blocks": [
+     "DIM:72A"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "72A",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 2.8999999999999773,
+    "dimension_measurement": 2.8999999999999773,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#75",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "72A",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 2.8999999999999773
+   }
+  },
+  {
+   "quote": "2.6",
+   "content": "2.6",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     548.5952937469,
+     271.9989379159,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "75",
+    "blocks": [
+     "DIM:72B"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "72B",
+    "dimension_template": "",
+    "dimension_type": 0,
+    "geometry_length": 2.6000000000000227,
+    "dimension_measurement": 2.6000000000000227,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#76",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "72B",
+    "dimension_type": 0,
+    "dimension_template": "",
+    "dimension_measurement": 2.6000000000000227
+   }
+  },
+  {
+   "quote": "R1.3",
+   "content": "R1.3",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     528.9619325126,
+     275.4638599883,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "76",
+    "blocks": [
+     "DIM:72C"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "72C",
+    "dimension_template": "R<>",
+    "dimension_type": 4,
+    "dimension_measurement": 1.3000000000231686,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#77",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "72C",
+    "dimension_type": 4,
+    "dimension_template": "R<>",
+    "dimension_measurement": 1.3000000000231686
+   }
+  },
+  {
+   "quote": "⌀4.4",
+   "content": "⌀4.4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     531.0023116938,
+     262.6636276645,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "77",
+    "blocks": [
+     "DIM:797"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "797",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": " 4.4",
+    "dimension_measurement": 4.399999999999563,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#78",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "797",
+    "dimension_type": 3,
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 4.399999999999563
+   }
+  },
+  {
+   "quote": "⌀4.4",
+   "content": "⌀4.4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     528.0168179833,
+     194.4563065396,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "78",
+    "blocks": [
+     "DIM:802"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "802",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": " 4.4",
+    "dimension_measurement": 4.400000000046244,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#79",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "802",
+    "dimension_type": 3,
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 4.400000000046244
+   }
+  },
+  {
+   "quote": "75.5",
+   "content": "75.5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     38.6904175395,
+     269.9742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "79",
+    "blocks": [
+     "DIM:803"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "803",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 75.5,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#80",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "803",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 75.5
+   }
+  },
+  {
+   "quote": "0",
+   "content": "0",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.7014345706,
+     194.4742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "80",
+    "blocks": [
+     "DIM:804"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "804",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 0.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#81",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "804",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 0.0
+   }
+  },
+  {
+   "quote": "67.05",
+   "content": "67.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.2666200774,
+     261.5242753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "81",
+    "blocks": [
+     "DIM:805"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "805",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 67.05000000000001,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#82",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "805",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 67.05000000000001
+   }
+  },
+  {
+   "quote": "3.05",
+   "content": "3.05",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     35.7010678987,
+     197.5242753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "82",
+    "blocks": [
+     "DIM:806"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "806",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 3.049999999999983,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#83",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "806",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 3.049999999999983
+   }
+  },
+  {
+   "quote": "114.8",
+   "content": "114.8",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     49.6716168203,
+     274.9331151627,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "83",
+    "blocks": [
+     "DIM:807"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "807",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -114.8,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#84",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "807",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -114.8
+   }
+  },
+  {
+   "quote": "0",
+   "content": "0",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     164.4716168203,
+     275.0652235688,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "84",
+    "blocks": [
+     "DIM:808"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "808",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 0.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#85",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "808",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 0.0
+   }
+  },
+  {
+   "quote": "111.15",
+   "content": "111.15",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     53.3216168203,
+     290.159826063,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "85",
+    "blocks": [
+     "DIM:809"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "809",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -111.15,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#86",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "809",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -111.15
+   }
+  },
+  {
+   "quote": "112.3",
+   "content": "112.3",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     52.1716168203,
+     274.9331151627,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "86",
+    "blocks": [
+     "DIM:80A"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "80A",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -112.3,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#87",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "80A",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -112.3
+   }
+  },
+  {
+   "quote": "0",
+   "content": "0",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     164.4716168203,
+     156.6815324126,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "87",
+    "blocks": [
+     "DIM:80B"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "80B",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 0.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#88",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "80B",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 0.0
+   }
+  },
+  {
+   "quote": "77.75",
+   "content": "77.75",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     86.7216168203,
+     152.9386482119,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "88",
+    "blocks": [
+     "DIM:80C"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "80C",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -77.75,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#89",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "80C",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -77.75
+   }
+  },
+  {
+   "quote": "111.15",
+   "content": "111.15",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     53.3216168203,
+     135.4374601367,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "89",
+    "blocks": [
+     "DIM:80D"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "80D",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -111.15,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#90",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "80D",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -111.15
+   }
+  },
+  {
+   "quote": "5",
+   "content": "5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     169.4716168203,
+     148.3926208522,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "90",
+    "blocks": [
+     "DIM:80E"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "80E",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 5.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#91",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "80E",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 5.0
+   }
+  },
+  {
+   "quote": "78.75",
+   "content": "78.75",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     243.2216168203,
+     152.9386482119,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "91",
+    "blocks": [
+     "DIM:80F"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "80F",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 78.75,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#92",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "80F",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 78.75
+   }
+  },
+  {
+   "quote": "105.4",
+   "content": "105.4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     269.8716168203,
+     152.9386482119,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "92",
+    "blocks": [
+     "DIM:810"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "810",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 105.4,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#93",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "810",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 105.4
+   }
+  },
+  {
+   "quote": "78.75",
+   "content": "78.75",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     243.2216168203,
+     152.9386482119,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "93",
+    "blocks": [
+     "DIM:811"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "811",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 78.75,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#94",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "811",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 78.75
+   }
+  },
+  {
+   "quote": "111",
+   "content": "111",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     275.4716168203,
+     152.9386482119,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "94",
+    "blocks": [
+     "DIM:812"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "812",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 111.00000000000003,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#95",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "812",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 111.00000000000003
+   }
+  },
+  {
+   "quote": "113.9",
+   "content": "113.9",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     278.3716168203,
+     310.5787806319,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "95",
+    "blocks": [
+     "DIM:813"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "813",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 113.9,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#96",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "813",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 113.9
+   }
+  },
+  {
+   "quote": "0",
+   "content": "0",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     164.4716168203,
+     275.061020608,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "96",
+    "blocks": [
+     "DIM:814"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "814",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 0.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#97",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "814",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 0.0
+   }
+  },
+  {
+   "quote": "110.5",
+   "content": "110.5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     274.9716168203,
+     299.1143530004,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "97",
+    "blocks": [
+     "DIM:815"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "815",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 110.50000000000003,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#98",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "815",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 110.50000000000003
+   }
+  },
+  {
+   "quote": "111",
+   "content": "111",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     275.4716168203,
+     310.6511364812,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "98",
+    "blocks": [
+     "DIM:816"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "816",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 111.00000000000003,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#99",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "816",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 111.00000000000003
+   }
+  },
+  {
+   "quote": "⌀3.3",
+   "content": "⌀3.3",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     458.2405633184,
+     216.073249891,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "99",
+    "blocks": [
+     "DIM:881"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "881",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": " 3.3",
+    "dimension_measurement": 3.3000000000034952,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#100",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "881",
+    "dimension_type": 3,
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 3.3000000000034952
+   }
+  },
+  {
+   "quote": "⌀3.3",
+   "content": "⌀3.3",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     508.8421619462,
+     252.063419585,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "100",
+    "blocks": [
+     "DIM:8EC"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "8EC",
+    "dimension_template": "⌀<>",
+    "dimension_type": 3,
+    "display_fragment": " 3.3",
+    "dimension_measurement": 3.3000000000458485,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#101",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8EC",
+    "dimension_type": 3,
+    "dimension_template": "⌀<>",
+    "dimension_measurement": 3.3000000000458485
+   }
+  },
+  {
+   "quote": "R33",
+   "content": "R33",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     486.8281217,
+     218.4328382129,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "101",
+    "blocks": [
+     "DIM:8ED"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "8ED",
+    "dimension_template": "R<>",
+    "dimension_type": 4,
+    "dimension_measurement": 32.9999999999607,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#102",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8ED",
+    "dimension_type": 4,
+    "dimension_template": "R<>",
+    "dimension_measurement": 32.9999999999607
+   }
+  },
+  {
+   "quote": "R1.95",
+   "content": "R1.95",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     501.7396746444,
+     201.4117893243,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "102",
+    "blocks": [
+     "DIM:8EE"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "8EE",
+    "dimension_template": "R<>",
+    "dimension_type": 4,
+    "dimension_measurement": 1.949999999956147,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#103",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8EE",
+    "dimension_type": 4,
+    "dimension_template": "R<>",
+    "dimension_measurement": 1.949999999956147
+   }
+  },
+  {
+   "quote": "R2.25",
+   "content": "R2.25",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     460.9899059527,
+     208.6564847726,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "103",
+    "blocks": [
+     "DIM:8EF"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "8EF",
+    "dimension_template": "R<>",
+    "dimension_type": 4,
+    "dimension_measurement": 2.2500000000575953,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#104",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8EF",
+    "dimension_type": 4,
+    "dimension_template": "R<>",
+    "dimension_measurement": 2.2500000000575953
+   }
+  },
+  {
+   "quote": "R1",
+   "content": "R1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     452.6331828166,
+     221.8446902279,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "104",
+    "blocks": [
+     "DIM:8F0"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "8F0",
+    "dimension_template": "R<>",
+    "dimension_type": 4,
+    "dimension_measurement": 0.9999999999862318,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#105",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8F0",
+    "dimension_type": 4,
+    "dimension_template": "R<>",
+    "dimension_measurement": 0.9999999999862318
+   }
+  },
+  {
+   "quote": "89.5",
+   "content": "89.5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     74.9716168203,
+     276.5847872501,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "105",
+    "blocks": [
+     "DIM:8F1"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "8F1",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -89.5,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#106",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8F1",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -89.5
+   }
+  },
+  {
+   "quote": "0",
+   "content": "0",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     164.4716168203,
+     275.0773870979,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "106",
+    "blocks": [
+     "DIM:8F2"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "8F2",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 0.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#107",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8F2",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 0.0
+   }
+  },
+  {
+   "quote": "82.9",
+   "content": "82.9",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     81.5716168203,
+     276.5847872501,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "107",
+    "blocks": [
+     "DIM:8F3"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "8F3",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -82.9,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#108",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8F3",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -82.9
+   }
+  },
+  {
+   "quote": "86",
+   "content": "86",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     78.4716168203,
+     276.5847872501,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "108",
+    "blocks": [
+     "DIM:8F4"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "8F4",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -86.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#109",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8F4",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -86.0
+   }
+  },
+  {
+   "quote": "23.5",
+   "content": "23.5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     140.9716168203,
+     309.8493529521,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "109",
+    "blocks": [
+     "DIM:8F5"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "8F5",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -23.5,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#110",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8F5",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -23.5
+   }
+  },
+  {
+   "quote": "25.5",
+   "content": "25.5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     138.9716168203,
+     277.6719781644,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "110",
+    "blocks": [
+     "DIM:8F6"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "8F6",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -25.5,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#111",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8F6",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -25.5
+   }
+  },
+  {
+   "quote": "76.41",
+   "content": "76.41",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     88.0641871464,
+     276.5847872501,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "111",
+    "blocks": [
+     "DIM:8F7"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "8F7",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -76.4074296739,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#112",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8F7",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -76.4074296739
+   }
+  },
+  {
+   "quote": "31.64",
+   "content": "31.64",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     132.8330898656,
+     276.5847872501,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "112",
+    "blocks": [
+     "DIM:8F8"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "8F8",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -31.638526954700012,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#113",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8F8",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -31.638526954700012
+   }
+  },
+  {
+   "quote": "74.48",
+   "content": "74.48",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     89.987943302,
+     291.0938300475,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "113",
+    "blocks": [
+     "DIM:8F9"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "8F9",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -74.4836735183,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#114",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8F9",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -74.4836735183
+   }
+  },
+  {
+   "quote": "24.46",
+   "content": "24.46",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     140.0119800321,
+     294.3180842491,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "114",
+    "blocks": [
+     "DIM:8FA"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "8FA",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -24.459636788199987,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#115",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8FA",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -24.459636788199987
+   }
+  },
+  {
+   "quote": "117.9",
+   "content": "117.9",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     46.5716168203,
+     275.0649988989,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "115",
+    "blocks": [
+     "DIM:8FB"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "8FB",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -117.9,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#116",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8FB",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -117.9
+   }
+  },
+  {
+   "quote": "0",
+   "content": "0",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     164.4716168203,
+     275.0649988989,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "116",
+    "blocks": [
+     "DIM:8FC"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "8FC",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 0.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#117",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8FC",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 0.0
+   }
+  },
+  {
+   "quote": "56.5",
+   "content": "56.5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     107.9716168203,
+     275.0649988989,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "117",
+    "blocks": [
+     "DIM:8FD"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "8FD",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -56.5,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#118",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8FD",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -56.5
+   }
+  },
+  {
+   "quote": "11.28",
+   "content": "11.28",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.4988007491,
+     205.7492753166,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "118",
+    "blocks": [
+     "DIM:8FE"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "8FE",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 11.275000000299997,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#119",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8FE",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 11.275000000299997
+   }
+  },
+  {
+   "quote": "0",
+   "content": "0",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.7064739257,
+     194.4742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "119",
+    "blocks": [
+     "DIM:8FF"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "8FF",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 0.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#120",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "8FF",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 0.0
+   }
+  },
+  {
+   "quote": "33.33",
+   "content": "33.33",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.4988007491,
+     227.8042753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "120",
+    "blocks": [
+     "DIM:900"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "900",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 33.329999999999984,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#121",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "900",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 33.329999999999984
+   }
+  },
+  {
+   "quote": "2",
+   "content": "2",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     290.252927912,
+     192.4742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "121",
+    "blocks": [
+     "DIM:901"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "901",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": -2.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#122",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "901",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": -2.0
+   }
+  },
+  {
+   "quote": "0",
+   "content": "0",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     286.7973230924,
+     194.4742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "122",
+    "blocks": [
+     "DIM:902"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "902",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 0.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#123",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "902",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 0.0
+   }
+  },
+  {
+   "quote": "4.15",
+   "content": "4.15",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     286.7973230924,
+     198.6242753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "123",
+    "blocks": [
+     "DIM:903"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "903",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 4.149999999999977,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#124",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "903",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 4.149999999999977
+   }
+  },
+  {
+   "quote": "71.85",
+   "content": "71.85",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     286.7973230924,
+     266.3242753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "124",
+    "blocks": [
+     "DIM:904"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "904",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 71.84999999999997,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#125",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "904",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 71.84999999999997
+   }
+  },
+  {
+   "quote": "67",
+   "content": "67",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     286.7973230924,
+     261.4742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "125",
+    "blocks": [
+     "DIM:905"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "905",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 67.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#126",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "905",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 67.0
+   }
+  },
+  {
+   "quote": "115.4",
+   "content": "115.4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     279.8716168203,
+     110.7840811022,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "126",
+    "blocks": [
+     "DIM:906"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "906",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 115.4,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#127",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "906",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 115.4
+   }
+  },
+  {
+   "quote": "0",
+   "content": "0",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     164.4716168203,
+     156.6805130455,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "127",
+    "blocks": [
+     "DIM:907"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "907",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 0.0,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#128",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "907",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 0.0
+   }
+  },
+  {
+   "quote": "28.5",
+   "content": "28.5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     192.9716168203,
+     143.6263787692,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "128",
+    "blocks": [
+     "DIM:908"
+    ],
+    "entity": "MTEXT",
+    "dimension_handle": "908",
+    "dimension_template": "",
+    "dimension_type": 6,
+    "dimension_measurement": 28.5,
+    "dimension_scale": 1.0,
+    "verification": "DXF dimension template, displayed digits and measurement agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#129",
+   "category": "尺寸标注",
+   "structure": {
+    "dimension_handle": "908",
+    "dimension_type": 6,
+    "dimension_template": "",
+    "dimension_measurement": 28.5
+   }
+  },
+  {
+   "quote": "REV\tDESCRIPTION OF CHANGE\tREV BY\tDATE\n\t\t\t",
+   "content": [
+    [
+     "REV",
+     "DESCRIPTION OF CHANGE",
+     "REV BY",
+     "DATE"
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "type": "table",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "909",
+    "blocks": [],
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     450.9215246637,
+     397.3094170404,
+     0.0
+    ],
+    "declared_shape": [
+     2,
+     4
+    ],
+    "formatting_removed": true,
+    "verification": "DXF table cells and display block agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#130",
+   "category": "修订栏",
+   "structure": {
+    "rows": 2,
+    "columns": 4
+   }
+  },
+  {
+   "quote": "\t\t\t\t\t\t\t\t\nPART NUMBER\t\t\tDESCRIPTION\t\t\tSPECIFICATION\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\tDESIGNED BY\t\t\tDRAWN BY\t\t\n\t\t\t\t\t\t\t\t\n\t\t\tCHECKED BY\t\t\tAPPROVED BY\t\t\nMODEL\t\t\t\t\t\t\t\t\nTHIRD ANGLE PROJECTION\t\t\tISSUED DATE\t\t\t\tSCALE\tUNIT\n\t\t\tFeb-20-23\t\t\t\t1.000\tmm\n\t\t\tDRAWING FILE NAME\t\t\t\t\t\n\t\t\tFW_MAIN_PCB_GENERIC_2\t\t\t\t\t\n\t\t\tSIZE\tSHEET\t\t\tREVISION\tVERSION\n\t\t\tA2\t2\tOF\t4\t0\t2",
+   "content": [
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "PART NUMBER",
+     "",
+     "",
+     "DESCRIPTION",
+     "",
+     "",
+     "SPECIFICATION",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "DESIGNED BY",
+     "",
+     "",
+     "DRAWN BY",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "CHECKED BY",
+     "",
+     "",
+     "APPROVED BY",
+     "",
+     ""
+    ],
+    [
+     "MODEL",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "THIRD ANGLE PROJECTION",
+     "",
+     "",
+     "ISSUED DATE",
+     "",
+     "",
+     "",
+     "SCALE",
+     "UNIT"
+    ],
+    [
+     "",
+     "",
+     "",
+     "Feb-20-23",
+     "",
+     "",
+     "",
+     "1.000",
+     "mm"
+    ],
+    [
+     "",
+     "",
+     "",
+     "DRAWING FILE NAME",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "FW_MAIN_PCB_GENERIC_2",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "SIZE",
+     "SHEET",
+     "",
+     "",
+     "REVISION",
+     "VERSION"
+    ],
+    [
+     "",
+     "",
+     "",
+     "A2",
+     "2",
+     "OF",
+     "4",
+     "0",
+     "2"
+    ]
+   ],
+   "type": "table",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "90A",
+    "blocks": [],
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     456.9215246637,
+     97.3094170404,
+     0.0
+    ],
+    "declared_shape": [
+     14,
+     9
+    ],
+    "formatting_removed": true,
+    "verification": "DXF table cells and display block agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#131",
+   "category": "标题栏",
+   "structure": {
+    "rows": 14,
+    "columns": 9
+   }
+  },
+  {
+   "quote": "UNLESS SPECIFIED\nTOLERANCE ARE:\t\t\n\t\t\n300 ABOVE :\t\t±0.20\n300   X   150 :\t\t±0.15\n150    X    50 :\t\t±0.10\n50    X    20 :\t\t±0.075\n20mm BELOW :\t\t±0.05\nANGLES :\t\t±1°\nFLATNESS :\t\t⏥0.20\nCONCENTRICITY :\t\t±0.05",
+   "content": [
+    [
+     "UNLESS SPECIFIED\nTOLERANCE ARE:",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "300 ABOVE :",
+     "",
+     "±0.20"
+    ],
+    [
+     "300   X   150 :",
+     "",
+     "±0.15"
+    ],
+    [
+     "150    X    50 :",
+     "",
+     "±0.10"
+    ],
+    [
+     "50    X    20 :",
+     "",
+     "±0.075"
+    ],
+    [
+     "20mm BELOW :",
+     "",
+     "±0.05"
+    ],
+    [
+     "ANGLES :",
+     "",
+     "±1°"
+    ],
+    [
+     "FLATNESS :",
+     "",
+     "⏥0.20"
+    ],
+    [
+     "CONCENTRICITY :",
+     "",
+     "±0.05"
+    ]
+   ],
+   "type": "table",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "922",
+    "blocks": [],
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     422.9215247051,
+     71.8094170404,
+     0.0
+    ],
+    "declared_shape": [
+     10,
+     3
+    ],
+    "formatting_removed": true,
+    "range_symbols": [
+     {
+      "row": 4,
+      "marks": [
+       {
+        "symbol": "≥",
+        "handle": "5C3",
+        "xy": [
+         429.2254914567,
+         57.69167955655
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "5C0",
+        "xy": [
+         434.8578812543,
+         57.59310676515
+        ]
+       }
+      ]
+     },
+     {
+      "row": 5,
+      "marks": [
+       {
+        "symbol": ">",
+        "handle": "5C2",
+        "xy": [
+         429.4023884513,
+         53.042599821625004
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "5BF",
+        "xy": [
+         436.0053216255,
+         53.082479098925006
+        ]
+       }
+      ]
+     },
+     {
+      "row": 6,
+      "marks": [
+       {
+        "symbol": ">",
+        "handle": "5C1",
+        "xy": [
+         428.5631117018,
+         48.655471358225
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "5BE",
+        "xy": [
+         435.5192070727,
+         48.69370091645
+        ]
+       }
+      ]
+     }
+    ],
+    "geometry_marks": [
+     {
+      "row": 3,
+      "column": 3,
+      "original": "0.20",
+      "handles": [
+       "90B",
+       "90C",
+       "90D"
+      ],
+      "display": "±0.20",
+      "xyz": [
+       445.7215247051,
+       62.80941704040001,
+       0.0
+      ]
+     },
+     {
+      "row": 4,
+      "column": 3,
+      "original": "0.15",
+      "handles": [
+       "90E",
+       "90F",
+       "910"
+      ],
+      "display": "±0.15",
+      "xyz": [
+       445.7215247051,
+       58.30941704040001,
+       0.0
+      ]
+     },
+     {
+      "row": 5,
+      "column": 3,
+      "original": "0.10",
+      "handles": [
+       "911",
+       "912",
+       "913"
+      ],
+      "display": "±0.10",
+      "xyz": [
+       445.7215247051,
+       53.80941704040001,
+       0.0
+      ]
+     },
+     {
+      "row": 6,
+      "column": 3,
+      "original": "0.075",
+      "handles": [
+       "914",
+       "915",
+       "916"
+      ],
+      "display": "±0.075",
+      "xyz": [
+       445.7215247051,
+       49.30941704040001,
+       0.0
+      ]
+     },
+     {
+      "row": 7,
+      "column": 3,
+      "original": "0.05",
+      "handles": [
+       "917",
+       "918",
+       "919"
+      ],
+      "display": "±0.05",
+      "xyz": [
+       445.7215247051,
+       44.80941704040001,
+       0.0
+      ]
+     },
+     {
+      "row": 8,
+      "column": 3,
+      "original": "1",
+      "handles": [
+       "91A",
+       "91B",
+       "91C",
+       "91D"
+      ],
+      "display": "±1°",
+      "xyz": [
+       445.7215247051,
+       40.30941704040001,
+       0.0
+      ]
+     },
+     {
+      "row": 9,
+      "column": 3,
+      "original": "0.20",
+      "handles": [
+       "91E"
+      ],
+      "display": "⏥0.20",
+      "xyz": [
+       445.7215247051,
+       35.80941704040001,
+       0.0
+      ]
+     },
+     {
+      "row": 10,
+      "column": 3,
+      "original": "0.05",
+      "handles": [
+       "91F",
+       "920",
+       "921"
+      ],
+      "display": "±0.05",
+      "xyz": [
+       445.7215247051,
+       31.309417040400007,
+       0.0
+      ]
+     }
+    ],
+    "verified_mark_layout": true,
+    "verification": "DXF text cells and independently located graphic marks; reading order only"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#132",
+   "category": "公差表",
+   "structure": {
+    "rows": 10,
+    "columns": 3,
+    "range_symbols": [
+     {
+      "row": 4,
+      "marks": [
+       {
+        "symbol": "≥",
+        "handle": "5C3",
+        "xy": [
+         429.2254914567,
+         57.69167955655
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "5C0",
+        "xy": [
+         434.8578812543,
+         57.59310676515
+        ]
+       }
+      ]
+     },
+     {
+      "row": 5,
+      "marks": [
+       {
+        "symbol": ">",
+        "handle": "5C2",
+        "xy": [
+         429.4023884513,
+         53.042599821625004
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "5BF",
+        "xy": [
+         436.0053216255,
+         53.082479098925006
+        ]
+       }
+      ]
+     },
+     {
+      "row": 6,
+      "marks": [
+       {
+        "symbol": ">",
+        "handle": "5C1",
+        "xy": [
+         428.5631117018,
+         48.655471358225
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "5BE",
+        "xy": [
+         435.5192070727,
+         48.69370091645
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "quote": "OUTLINE",
+   "content": "OUTLINE",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     69.5822300404,
+     346.7932502609,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "923",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#133",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "TOP VIEW",
+   "content": "TOP VIEW",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     153.305554094,
+     134.1381549579,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "924",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#134",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "BOTTOM VIEW",
+   "content": "BOTTOM VIEW",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     429.4070681755,
+     140.344788208,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "925",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#135",
+   "category": "文字标注",
+   "structure": {}
+  }
+ ],
+ "unparsed": []
+}

@@ -1,0 +1,1269 @@
+{
+ "file": "fw_13_5_inch_display_3.dxf",
+ "items": [
+  {
+   "id": "fw_13_5_inch_display_3.dxf#1",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     51.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "38F",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#2",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     16.248153084,
+     63.6151747859,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "390",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "10",
+   "content": "10",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#3",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     103.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "391",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#4",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     155.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "392",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#5",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     20.3423019432,
+     117.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "393",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "9",
+   "content": "9",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#6",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     20.3423019432,
+     171.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "394",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "8",
+   "content": "8",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#7",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     207.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "395",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#8",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     259.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "396",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#9",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     311.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "397",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "F",
+   "content": "F",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#10",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     363.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "398",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "G",
+   "content": "G",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#11",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     20.3423019432,
+     279.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "399",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "6",
+   "content": "6",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#12",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     20.3423019432,
+     225.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "39A",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "7",
+   "content": "7",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#13",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     20.3423019432,
+     333.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "39B",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "5",
+   "content": "5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#14",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     20.3423019432,
+     387.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "39C",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#15",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     20.3423019432,
+     441.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "39D",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#16",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     20.3423019432,
+     495.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "39E",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#17",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     20.3423019432,
+     549.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "39F",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#18",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     51.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3A0",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#19",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     103.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3A1",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#20",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     155.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3A2",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#21",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     207.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3A3",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#22",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     259.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3A4",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#23",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     311.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3A5",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "F",
+   "content": "F",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#24",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     363.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3A6",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "G",
+   "content": "G",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#25",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     415.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3A7",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "H",
+   "content": "H",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#26",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     467.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3A8",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "I",
+   "content": "I",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#27",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     519.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3A9",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "J",
+   "content": "J",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#28",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     571.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3AA",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "K",
+   "content": "K",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#29",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     623.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3AB",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "L",
+   "content": "L",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#30",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     675.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3AC",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "M",
+   "content": "M",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#31",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     727.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3AD",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "N",
+   "content": "N",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#32",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     779.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3AE",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "O",
+   "content": "O",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#33",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     809.484052603,
+     63.3021286723,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3AF",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "10",
+   "content": "10",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#34",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     811.3423019432,
+     117.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3B0",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "9",
+   "content": "9",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#35",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     811.3423019432,
+     171.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3B1",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "8",
+   "content": "8",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#36",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     811.3423019432,
+     279.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3B2",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "6",
+   "content": "6",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#37",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     811.3423019432,
+     225.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3B3",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "7",
+   "content": "7",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#38",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     811.3423019432,
+     333.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3B4",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "5",
+   "content": "5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#39",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     811.3423019432,
+     387.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3B5",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#40",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     811.3423019432,
+     441.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3B6",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#41",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     811.3423019432,
+     495.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3B7",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#42",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     811.3423019432,
+     549.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3B8",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#43",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     415.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3B9",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "H",
+   "content": "H",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#44",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     467.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3BA",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "I",
+   "content": "I",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#45",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     519.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3BB",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "J",
+   "content": "J",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#46",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     571.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3BC",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "K",
+   "content": "K",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#47",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     623.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3BD",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "L",
+   "content": "L",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#48",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     675.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3BE",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "M",
+   "content": "M",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#49",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     727.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3BF",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "N",
+   "content": "N",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#50",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     779.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3C0",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "O",
+   "content": "O",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#51",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3C8",
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     701.3423019432,
+     100.3849028401,
+     0.0
+    ]
+   },
+   "type": "table",
+   "quote": "\t\t\t\t\t\t\t\t\nPART NUMBER\t\t\tDESCRIPTION\t\t\tSPECIFICATION\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\tDESIGNED BY\t\t\tDRAWN BY\t\t\n\t\t\t\t\t\t\t\t\n\t\t\tCHECKED BY\t\t\tAPPROVED BY\t\t\nMODEL\t\t\t\t\t\t\t\t\nTHIRD ANGLE PROJECTION\t\t\tISSUED DATE\t\t\t\tSCALE\tUNIT\n\t\t\tFeb-02-23\t\t\t\tx\tmm\n\t\t\tDRAWING FILE NAME\t\t\t\t\t\n\t\t\tFW_13_5INCH_DISPLAY\t\t\t\t\t\n\t\t\tSIZE\tSHEET\t\t\tREVISION\tVERSION\n\t\t\tA1\t3\tOF\t3\t0\t0",
+   "content": [
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "PART NUMBER",
+     "",
+     "",
+     "DESCRIPTION",
+     "",
+     "",
+     "SPECIFICATION",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "DESIGNED BY",
+     "",
+     "",
+     "DRAWN BY",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "CHECKED BY",
+     "",
+     "",
+     "APPROVED BY",
+     "",
+     ""
+    ],
+    [
+     "MODEL",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "THIRD ANGLE PROJECTION",
+     "",
+     "",
+     "ISSUED DATE",
+     "",
+     "",
+     "",
+     "SCALE",
+     "UNIT"
+    ],
+    [
+     "",
+     "",
+     "",
+     "Feb-02-23",
+     "",
+     "",
+     "",
+     "x",
+     "mm"
+    ],
+    [
+     "",
+     "",
+     "",
+     "DRAWING FILE NAME",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "FW_13_5INCH_DISPLAY",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "SIZE",
+     "SHEET",
+     "",
+     "",
+     "REVISION",
+     "VERSION"
+    ],
+    [
+     "",
+     "",
+     "",
+     "A1",
+     "3",
+     "OF",
+     "3",
+     "0",
+     "0"
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#52",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3C9",
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     695.3423019432,
+     566.8849028401,
+     0.0
+    ]
+   },
+   "type": "table",
+   "quote": "REV\tDESCRIPTION OF CHANGE\tREV BY\tDATE\n\t\t\t",
+   "content": [
+    [
+     "REV",
+     "DESCRIPTION OF CHANGE",
+     "REV BY",
+     "DATE"
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#53",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3E1",
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     667.3423021778,
+     74.8849028401,
+     0.0
+    ]
+   },
+   "type": "table",
+   "quote": "UNLESS SPECIFIED\nTOLERANCE ARE:\t\t\n\t\t\n300 ABOVE :\t\t±0.20\n300   X   150 :\t\t±0.15\n150    X    50 :\t\t±0.10\n50    X    20 :\t\t±0.075\n20mm BELOW :\t\t±0.05\nANGLES :\t\t±1°\nFLATNESS :\t\t⏥0.20\nCONCENTRICITY :\t\t±0.05",
+   "content": [
+    [
+     "UNLESS SPECIFIED\nTOLERANCE ARE:",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "300 ABOVE :",
+     "",
+     "±0.20"
+    ],
+    [
+     "300   X   150 :",
+     "",
+     "±0.15"
+    ],
+    [
+     "150    X    50 :",
+     "",
+     "±0.10"
+    ],
+    [
+     "50    X    20 :",
+     "",
+     "±0.075"
+    ],
+    [
+     "20mm BELOW :",
+     "",
+     "±0.05"
+    ],
+    [
+     "ANGLES :",
+     "",
+     "±1°"
+    ],
+    [
+     "FLATNESS :",
+     "",
+     "⏥0.20"
+    ],
+    [
+     "CONCENTRICITY :",
+     "",
+     "±0.05"
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#54",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     33.4476330415,
+     221.3319324693,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "412",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "NOTE:\n1.INTERPRET DIMENSIONS PER ANSI Y14.5M-1982\n2.MATERIAL: TEFLON /COAXIAL CABLE WITH FPC\n3.CONTACT PLATING : SEE THE NOTE.\n4.NEED TO MEET THE REQUEST OF HALOGEN FREE AND IEC 60950-1 & IEC 62368-1.\nNEED TO FLAME RETARD CLASS: UL94-V0 OR UPGRADE\n5.NO CRACK AND BREAK ON FPC AFTER BENDING.\nBENDING CONDITION: 10 TIMES, RADIUS 0.2mm WITH 180 DEGREE BENDING.\n6.NO VIA HOLE AND TEST POINT ON FPC BENDING AREA.\n7.FPC MUSH BE 100% ELECTRICALLY TESTED.\n8.SOLDER PAD NOT ALLOW PEEL OFF DURING SOLDERING PROCESS.\nSOLDER TEMPERATURE: 260°C, TIME: 5 SECONDS\n9.IMPEDANCE (Rac): 85 ~ 110 ohm\n10.RESISTANCE (Rdc): 85 ~ 110 ohm\n11. ARE PROCESS CONTROL DIMENSION\nARE CRITICAL CONTROL DIMENSION\nALL DIMENSIONS ARE INCLUDE ID FINISH AND ALL PROCESS WHICH DEFINED BY FRAMEWORK.\n12.NO SHOW DIMENSION AREA ACCORDING TO 3D file, \nTHE TOLERANCE IS 0.05 mm.\nCENTER TOLERANCE ARE: THE TOLERANCE IS 0.05 mm\nNO SHOW RADIUS AREA ACCORDING TO 3D file,\nTHE TOLERANCE ARE 0.1 mm.\n13.THIS DRAWING STATES ONLY ADDITIONAL REQUIREMENTS\nFOR ASSEMBLY. ALL PARTS IN THIS ASSEMBLY MUST\nCONFIRM TO REQUIREMENTS STATED IN THEIR APPLICABLE\nPART OR SUBASSEMBLY DRAWINGS.\n14.ASSEMBLY SHALL CONFIRM TO ITEM LIST.\nALL PARTS NEED TO MEET THE REQUEST OF HALOGEN FREE\n15.PARTS MUST BE PACKAGED SO AS TO PREVENT DAMAGE IN SHOPMENT AND HANDLNG.\n16.ISOMETRIC VIEWS FOR REFERENCE ONLY.\n17.GND PIN SHOULD BE CONTACT WITH CONDUCTIVE TAPE.",
+   "content": "NOTE:\n1.INTERPRET DIMENSIONS PER ANSI Y14.5M-1982\n2.MATERIAL: TEFLON /COAXIAL CABLE WITH FPC\n3.CONTACT PLATING : SEE THE NOTE.\n4.NEED TO MEET THE REQUEST OF HALOGEN FREE AND IEC 60950-1 & IEC 62368-1.\nNEED TO FLAME RETARD CLASS: UL94-V0 OR UPGRADE\n5.NO CRACK AND BREAK ON FPC AFTER BENDING.\nBENDING CONDITION: 10 TIMES, RADIUS 0.2mm WITH 180 DEGREE BENDING.\n6.NO VIA HOLE AND TEST POINT ON FPC BENDING AREA.\n7.FPC MUSH BE 100% ELECTRICALLY TESTED.\n8.SOLDER PAD NOT ALLOW PEEL OFF DURING SOLDERING PROCESS.\nSOLDER TEMPERATURE: 260°C, TIME: 5 SECONDS\n9.IMPEDANCE (Rac): 85 ~ 110 ohm\n10.RESISTANCE (Rdc): 85 ~ 110 ohm\n11. ARE PROCESS CONTROL DIMENSION\nARE CRITICAL CONTROL DIMENSION\nALL DIMENSIONS ARE INCLUDE ID FINISH AND ALL PROCESS WHICH DEFINED BY FRAMEWORK.\n12.NO SHOW DIMENSION AREA ACCORDING TO 3D file, \nTHE TOLERANCE IS 0.05 mm.\nCENTER TOLERANCE ARE: THE TOLERANCE IS 0.05 mm\nNO SHOW RADIUS AREA ACCORDING TO 3D file,\nTHE TOLERANCE ARE 0.1 mm.\n13.THIS DRAWING STATES ONLY ADDITIONAL REQUIREMENTS\nFOR ASSEMBLY. ALL PARTS IN THIS ASSEMBLY MUST\nCONFIRM TO REQUIREMENTS STATED IN THEIR APPLICABLE\nPART OR SUBASSEMBLY DRAWINGS.\n14.ASSEMBLY SHALL CONFIRM TO ITEM LIST.\nALL PARTS NEED TO MEET THE REQUEST OF HALOGEN FREE\n15.PARTS MUST BE PACKAGED SO AS TO PREVENT DAMAGE IN SHOPMENT AND HANDLNG.\n16.ISOMETRIC VIEWS FOR REFERENCE ONLY.\n17.GND PIN SHOULD BE CONTACT WITH CONDUCTIVE TAPE.",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_13_5_inch_display_3.dxf#55",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     42.0820972304,
+     547.4857491849,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "413",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "EDP CABLE",
+   "content": "EDP CABLE",
+   "status": "confirmed"
+  }
+ ]
+}

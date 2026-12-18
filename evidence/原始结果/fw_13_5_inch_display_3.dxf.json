@@ -1,0 +1,1842 @@
+{
+ "files": [
+  {
+   "file": "fw_13_5_inch_display_3.dxf",
+   "sha256": "2153e7bd18491bb636fbf64a2733d0d2c4bce826715619c4980a6b37d7185af5",
+   "count": 55
+  }
+ ],
+ "items": [
+  {
+   "quote": "A",
+   "content": "A",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     51.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "38F",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#1",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "10",
+   "content": "10",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     16.248153084,
+     63.6151747859,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "390",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#2",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "B",
+   "content": "B",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     103.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "391",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#3",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "C",
+   "content": "C",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     155.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "392",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#4",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "9",
+   "content": "9",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     20.3423019432,
+     117.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "393",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#5",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "8",
+   "content": "8",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     20.3423019432,
+     171.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "394",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#6",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "D",
+   "content": "D",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     207.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "395",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#7",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "E",
+   "content": "E",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     259.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "396",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#8",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "F",
+   "content": "F",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     311.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "397",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#9",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "G",
+   "content": "G",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     363.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "398",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#10",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "6",
+   "content": "6",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     20.3423019432,
+     279.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "399",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#11",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "7",
+   "content": "7",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     20.3423019432,
+     225.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "39A",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#12",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "5",
+   "content": "5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     20.3423019432,
+     333.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "39B",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#13",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "4",
+   "content": "4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     20.3423019432,
+     387.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "39C",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#14",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "3",
+   "content": "3",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     20.3423019432,
+     441.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "39D",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#15",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "2",
+   "content": "2",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     20.3423019432,
+     495.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "39E",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#16",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "1",
+   "content": "1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     20.3423019432,
+     549.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "39F",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#17",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "A",
+   "content": "A",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     51.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3A0",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#18",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "B",
+   "content": "B",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     103.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3A1",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#19",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "C",
+   "content": "C",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     155.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3A2",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#20",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "D",
+   "content": "D",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     207.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3A3",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#21",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "E",
+   "content": "E",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     259.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3A4",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#22",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "F",
+   "content": "F",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     311.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3A5",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#23",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "G",
+   "content": "G",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     363.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3A6",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#24",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "H",
+   "content": "H",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     415.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3A7",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#25",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "I",
+   "content": "I",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     467.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3A8",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#26",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "J",
+   "content": "J",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     519.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3A9",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#27",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "K",
+   "content": "K",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     571.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3AA",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#28",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "L",
+   "content": "L",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     623.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3AB",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#29",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "M",
+   "content": "M",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     675.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3AC",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#30",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "N",
+   "content": "N",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     727.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3AD",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#31",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "O",
+   "content": "O",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     779.8423019432,
+     29.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3AE",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#32",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "10",
+   "content": "10",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     809.484052603,
+     63.3021286723,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3AF",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#33",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "9",
+   "content": "9",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     811.3423019432,
+     117.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3B0",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#34",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "8",
+   "content": "8",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     811.3423019432,
+     171.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3B1",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#35",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "6",
+   "content": "6",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     811.3423019432,
+     279.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3B2",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#36",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "7",
+   "content": "7",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     811.3423019432,
+     225.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3B3",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#37",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "5",
+   "content": "5",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     811.3423019432,
+     333.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3B4",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#38",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "4",
+   "content": "4",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     811.3423019432,
+     387.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3B5",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#39",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "3",
+   "content": "3",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     811.3423019432,
+     441.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3B6",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#40",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "2",
+   "content": "2",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     811.3423019432,
+     495.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3B7",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#41",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "1",
+   "content": "1",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     811.3423019432,
+     549.3849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3B8",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#42",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "H",
+   "content": "H",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     415.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3B9",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#43",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "I",
+   "content": "I",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     467.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3BA",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#44",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "J",
+   "content": "J",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     519.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3BB",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#45",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "K",
+   "content": "K",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     571.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3BC",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#46",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "L",
+   "content": "L",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     623.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3BD",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#47",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "M",
+   "content": "M",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     675.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3BE",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#48",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "N",
+   "content": "N",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     727.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3BF",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#49",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "O",
+   "content": "O",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     779.8423019432,
+     573.8849028401,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3C0",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#50",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "\t\t\t\t\t\t\t\t\nPART NUMBER\t\t\tDESCRIPTION\t\t\tSPECIFICATION\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\tDESIGNED BY\t\t\tDRAWN BY\t\t\n\t\t\t\t\t\t\t\t\n\t\t\tCHECKED BY\t\t\tAPPROVED BY\t\t\nMODEL\t\t\t\t\t\t\t\t\nTHIRD ANGLE PROJECTION\t\t\tISSUED DATE\t\t\t\tSCALE\tUNIT\n\t\t\tFeb-02-23\t\t\t\tx\tmm\n\t\t\tDRAWING FILE NAME\t\t\t\t\t\n\t\t\tFW_13_5INCH_DISPLAY\t\t\t\t\t\n\t\t\tSIZE\tSHEET\t\t\tREVISION\tVERSION\n\t\t\tA1\t3\tOF\t3\t0\t0",
+   "content": [
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "PART NUMBER",
+     "",
+     "",
+     "DESCRIPTION",
+     "",
+     "",
+     "SPECIFICATION",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "DESIGNED BY",
+     "",
+     "",
+     "DRAWN BY",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "CHECKED BY",
+     "",
+     "",
+     "APPROVED BY",
+     "",
+     ""
+    ],
+    [
+     "MODEL",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "THIRD ANGLE PROJECTION",
+     "",
+     "",
+     "ISSUED DATE",
+     "",
+     "",
+     "",
+     "SCALE",
+     "UNIT"
+    ],
+    [
+     "",
+     "",
+     "",
+     "Feb-02-23",
+     "",
+     "",
+     "",
+     "x",
+     "mm"
+    ],
+    [
+     "",
+     "",
+     "",
+     "DRAWING FILE NAME",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "FW_13_5INCH_DISPLAY",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "SIZE",
+     "SHEET",
+     "",
+     "",
+     "REVISION",
+     "VERSION"
+    ],
+    [
+     "",
+     "",
+     "",
+     "A1",
+     "3",
+     "OF",
+     "3",
+     "0",
+     "0"
+    ]
+   ],
+   "type": "table",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3C8",
+    "blocks": [],
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     701.3423019432,
+     100.3849028401,
+     0.0
+    ],
+    "declared_shape": [
+     14,
+     9
+    ],
+    "formatting_removed": true,
+    "verification": "DXF table cells and display block agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#51",
+   "category": "标题栏",
+   "structure": {
+    "rows": 14,
+    "columns": 9
+   }
+  },
+  {
+   "quote": "REV\tDESCRIPTION OF CHANGE\tREV BY\tDATE\n\t\t\t",
+   "content": [
+    [
+     "REV",
+     "DESCRIPTION OF CHANGE",
+     "REV BY",
+     "DATE"
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "type": "table",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3C9",
+    "blocks": [],
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     695.3423019432,
+     566.8849028401,
+     0.0
+    ],
+    "declared_shape": [
+     2,
+     4
+    ],
+    "formatting_removed": true,
+    "verification": "DXF table cells and display block agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#52",
+   "category": "修订栏",
+   "structure": {
+    "rows": 2,
+    "columns": 4
+   }
+  },
+  {
+   "quote": "UNLESS SPECIFIED\nTOLERANCE ARE:\t\t\n\t\t\n300 ABOVE :\t\t±0.20\n300   X   150 :\t\t±0.15\n150    X    50 :\t\t±0.10\n50    X    20 :\t\t±0.075\n20mm BELOW :\t\t±0.05\nANGLES :\t\t±1°\nFLATNESS :\t\t⏥0.20\nCONCENTRICITY :\t\t±0.05",
+   "content": [
+    [
+     "UNLESS SPECIFIED\nTOLERANCE ARE:",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "300 ABOVE :",
+     "",
+     "±0.20"
+    ],
+    [
+     "300   X   150 :",
+     "",
+     "±0.15"
+    ],
+    [
+     "150    X    50 :",
+     "",
+     "±0.10"
+    ],
+    [
+     "50    X    20 :",
+     "",
+     "±0.075"
+    ],
+    [
+     "20mm BELOW :",
+     "",
+     "±0.05"
+    ],
+    [
+     "ANGLES :",
+     "",
+     "±1°"
+    ],
+    [
+     "FLATNESS :",
+     "",
+     "⏥0.20"
+    ],
+    [
+     "CONCENTRICITY :",
+     "",
+     "±0.05"
+    ]
+   ],
+   "type": "table",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "3E1",
+    "blocks": [],
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     667.3423021778,
+     74.8849028401,
+     0.0
+    ],
+    "declared_shape": [
+     10,
+     3
+    ],
+    "formatting_removed": true,
+    "range_symbols": [
+     {
+      "row": 4,
+      "marks": [
+       {
+        "symbol": "≥",
+        "handle": "3C4",
+        "xy": [
+         673.7735511847,
+         60.747526795024996
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "3C3",
+        "xy": [
+         679.2717127582,
+         60.67066570097501
+        ]
+       }
+      ]
+     },
+     {
+      "row": 5,
+      "marks": [
+       {
+        "symbol": ">",
+        "handle": "3C5",
+        "xy": [
+         673.761613581,
+         56.11934239205
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "3C2",
+        "xy": [
+         680.4191531295,
+         56.16003803475
+        ]
+       }
+      ]
+     },
+     {
+      "row": 6,
+      "marks": [
+       {
+        "symbol": ">",
+        "handle": "3C6",
+        "xy": [
+         673.0325196679,
+         51.672858698525
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "3C1",
+        "xy": [
+         679.9330385766,
+         51.77125985225
+        ]
+       }
+      ]
+     }
+    ],
+    "geometry_marks": [
+     {
+      "row": 3,
+      "column": 3,
+      "original": "0.20",
+      "handles": [
+       "3CA",
+       "3CB",
+       "3CC"
+      ],
+      "display": "±0.20",
+      "xyz": [
+       690.1423021777999,
+       65.8849028401,
+       0.0
+      ]
+     },
+     {
+      "row": 4,
+      "column": 3,
+      "original": "0.15",
+      "handles": [
+       "3CD",
+       "3CE",
+       "3CF"
+      ],
+      "display": "±0.15",
+      "xyz": [
+       690.1423021777999,
+       61.3849028401,
+       0.0
+      ]
+     },
+     {
+      "row": 5,
+      "column": 3,
+      "original": "0.10",
+      "handles": [
+       "3D0",
+       "3D1",
+       "3D2"
+      ],
+      "display": "±0.10",
+      "xyz": [
+       690.1423021777999,
+       56.8849028401,
+       0.0
+      ]
+     },
+     {
+      "row": 6,
+      "column": 3,
+      "original": "0.075",
+      "handles": [
+       "3D3",
+       "3D4",
+       "3D5"
+      ],
+      "display": "±0.075",
+      "xyz": [
+       690.1423021777999,
+       52.3849028401,
+       0.0
+      ]
+     },
+     {
+      "row": 7,
+      "column": 3,
+      "original": "0.05",
+      "handles": [
+       "3D6",
+       "3D7",
+       "3D8"
+      ],
+      "display": "±0.05",
+      "xyz": [
+       690.1423021777999,
+       47.8849028401,
+       0.0
+      ]
+     },
+     {
+      "row": 8,
+      "column": 3,
+      "original": "1",
+      "handles": [
+       "3D9",
+       "3DA",
+       "3DB",
+       "3DC"
+      ],
+      "display": "±1°",
+      "xyz": [
+       690.1423021777999,
+       43.3849028401,
+       0.0
+      ]
+     },
+     {
+      "row": 9,
+      "column": 3,
+      "original": "0.20",
+      "handles": [
+       "3DD"
+      ],
+      "display": "⏥0.20",
+      "xyz": [
+       690.1423021777999,
+       38.8849028401,
+       0.0
+      ]
+     },
+     {
+      "row": 10,
+      "column": 3,
+      "original": "0.05",
+      "handles": [
+       "3DE",
+       "3DF",
+       "3E0"
+      ],
+      "display": "±0.05",
+      "xyz": [
+       690.1423021777999,
+       34.3849028401,
+       0.0
+      ]
+     }
+    ],
+    "verified_mark_layout": true,
+    "verification": "DXF text cells and independently located graphic marks; reading order only"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#53",
+   "category": "公差表",
+   "structure": {
+    "rows": 10,
+    "columns": 3,
+    "range_symbols": [
+     {
+      "row": 4,
+      "marks": [
+       {
+        "symbol": "≥",
+        "handle": "3C4",
+        "xy": [
+         673.7735511847,
+         60.747526795024996
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "3C3",
+        "xy": [
+         679.2717127582,
+         60.67066570097501
+        ]
+       }
+      ]
+     },
+     {
+      "row": 5,
+      "marks": [
+       {
+        "symbol": ">",
+        "handle": "3C5",
+        "xy": [
+         673.761613581,
+         56.11934239205
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "3C2",
+        "xy": [
+         680.4191531295,
+         56.16003803475
+        ]
+       }
+      ]
+     },
+     {
+      "row": 6,
+      "marks": [
+       {
+        "symbol": ">",
+        "handle": "3C6",
+        "xy": [
+         673.0325196679,
+         51.672858698525
+        ]
+       },
+       {
+        "symbol": "≥",
+        "handle": "3C1",
+        "xy": [
+         679.9330385766,
+         51.77125985225
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "quote": "NOTE:\n1.INTERPRET DIMENSIONS PER ANSI Y14.5M-1982\n2.MATERIAL: TEFLON /COAXIAL CABLE WITH FPC\n3.CONTACT PLATING : SEE THE NOTE.\n4.NEED TO MEET THE REQUEST OF HALOGEN FREE AND IEC 60950-1 & IEC 62368-1.\nNEED TO FLAME RETARD CLASS: UL94-V0 OR UPGRADE\n5.NO CRACK AND BREAK ON FPC AFTER BENDING.\nBENDING CONDITION: 10 TIMES, RADIUS 0.2mm WITH 180 DEGREE BENDING.\n6.NO VIA HOLE AND TEST POINT ON FPC BENDING AREA.\n7.FPC MUSH BE 100% ELECTRICALLY TESTED.\n8.SOLDER PAD NOT ALLOW PEEL OFF DURING SOLDERING PROCESS.\nSOLDER TEMPERATURE: 260°C, TIME: 5 SECONDS\n9.IMPEDANCE (Rac): 85 ~ 110 ohm\n10.RESISTANCE (Rdc): 85 ~ 110 ohm\n11. ARE PROCESS CONTROL DIMENSION\nARE CRITICAL CONTROL DIMENSION\nALL DIMENSIONS ARE INCLUDE ID FINISH AND ALL PROCESS WHICH DEFINED BY FRAMEWORK.\n12.NO SHOW DIMENSION AREA ACCORDING TO 3D file, \nTHE TOLERANCE IS 0.05 mm.\nCENTER TOLERANCE ARE: THE TOLERANCE IS 0.05 mm\nNO SHOW RADIUS AREA ACCORDING TO 3D file,\nTHE TOLERANCE ARE 0.1 mm.\n13.THIS DRAWING STATES ONLY ADDITIONAL REQUIREMENTS\nFOR ASSEMBLY. ALL PARTS IN THIS ASSEMBLY MUST\nCONFIRM TO REQUIREMENTS STATED IN THEIR APPLICABLE\nPART OR SUBASSEMBLY DRAWINGS.\n14.ASSEMBLY SHALL CONFIRM TO ITEM LIST.\nALL PARTS NEED TO MEET THE REQUEST OF HALOGEN FREE\n15.PARTS MUST BE PACKAGED SO AS TO PREVENT DAMAGE IN SHOPMENT AND HANDLNG.\n16.ISOMETRIC VIEWS FOR REFERENCE ONLY.\n17.GND PIN SHOULD BE CONTACT WITH CONDUCTIVE TAPE.",
+   "content": "NOTE:\n1.INTERPRET DIMENSIONS PER ANSI Y14.5M-1982\n2.MATERIAL: TEFLON /COAXIAL CABLE WITH FPC\n3.CONTACT PLATING : SEE THE NOTE.\n4.NEED TO MEET THE REQUEST OF HALOGEN FREE AND IEC 60950-1 & IEC 62368-1.\nNEED TO FLAME RETARD CLASS: UL94-V0 OR UPGRADE\n5.NO CRACK AND BREAK ON FPC AFTER BENDING.\nBENDING CONDITION: 10 TIMES, RADIUS 0.2mm WITH 180 DEGREE BENDING.\n6.NO VIA HOLE AND TEST POINT ON FPC BENDING AREA.\n7.FPC MUSH BE 100% ELECTRICALLY TESTED.\n8.SOLDER PAD NOT ALLOW PEEL OFF DURING SOLDERING PROCESS.\nSOLDER TEMPERATURE: 260°C, TIME: 5 SECONDS\n9.IMPEDANCE (Rac): 85 ~ 110 ohm\n10.RESISTANCE (Rdc): 85 ~ 110 ohm\n11. ARE PROCESS CONTROL DIMENSION\nARE CRITICAL CONTROL DIMENSION\nALL DIMENSIONS ARE INCLUDE ID FINISH AND ALL PROCESS WHICH DEFINED BY FRAMEWORK.\n12.NO SHOW DIMENSION AREA ACCORDING TO 3D file, \nTHE TOLERANCE IS 0.05 mm.\nCENTER TOLERANCE ARE: THE TOLERANCE IS 0.05 mm\nNO SHOW RADIUS AREA ACCORDING TO 3D file,\nTHE TOLERANCE ARE 0.1 mm.\n13.THIS DRAWING STATES ONLY ADDITIONAL REQUIREMENTS\nFOR ASSEMBLY. ALL PARTS IN THIS ASSEMBLY MUST\nCONFIRM TO REQUIREMENTS STATED IN THEIR APPLICABLE\nPART OR SUBASSEMBLY DRAWINGS.\n14.ASSEMBLY SHALL CONFIRM TO ITEM LIST.\nALL PARTS NEED TO MEET THE REQUEST OF HALOGEN FREE\n15.PARTS MUST BE PACKAGED SO AS TO PREVENT DAMAGE IN SHOPMENT AND HANDLNG.\n16.ISOMETRIC VIEWS FOR REFERENCE ONLY.\n17.GND PIN SHOULD BE CONTACT WITH CONDUCTIVE TAPE.",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     33.4476330415,
+     221.3319324693,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "412",
+    "blocks": [],
+    "entity": "MTEXT",
+    "solid_symbols": [
+     {
+      "symbol": "°",
+      "box": [
+       112.8022581738,
+       153.8428822655,
+       114.2913092686,
+       155.3319324693
+      ],
+      "handles": [
+       "3E2",
+       "3E3",
+       "3E4",
+       "3E5",
+       "3E6",
+       "3E7",
+       "3E8",
+       "3E9",
+       "3EA",
+       "3EB",
+       "3EC",
+       "3ED",
+       "3EE",
+       "3EF",
+       "3F0",
+       "3F1",
+       "3F2",
+       "3F3",
+       "3F4",
+       "3F5",
+       "3F6",
+       "3F7",
+       "3F8",
+       "3F9",
+       "3FA",
+       "3FB",
+       "3FC",
+       "3FD",
+       "3FE",
+       "3FF",
+       "400",
+       "401",
+       "402",
+       "403",
+       "404",
+       "405",
+       "406",
+       "407",
+       "408",
+       "409",
+       "40A",
+       "40B",
+       "40C",
+       "40D",
+       "40E",
+       "40F",
+       "410",
+       "411"
+      ]
+     }
+    ],
+    "display_fragment": "NOTE:\n1.INTERPRET DIMENSIONS PER ANSI Y14.5M-1982\n2.MATERIAL: TEFLON /COAXIAL CABLE WITH FPC\n3.CONTACT PLATING : SEE THE NOTE.\n4.NEED TO MEET THE REQUEST OF HALOGEN FREE AND IEC 60950-1 & IEC 62368-1.\nNEED TO FLAME RETARD CLASS: UL94-V0 OR UPGRADE\n5.NO CRACK AND BREAK ON FPC AFTER BENDING.\nBENDING CONDITION: 10 TIMES, RADIUS 0.2mm WITH 180 DEGREE BENDING.\n6.NO VIA HOLE AND TEST POINT ON FPC BENDING AREA.\n7.FPC MUSH BE 100% ELECTRICALLY TESTED.\n8.SOLDER PAD NOT ALLOW PEEL OFF DURING SOLDERING PROCESS.\nSOLDER TEMPERATURE: 260 \\~C, TIME: 5 SECONDS\n9.IMPEDANCE (Rac): 85 ~ 110 ohm\n10.RESISTANCE (Rdc): 85 ~ 110 ohm\n11. ARE PROCESS CONTROL DIMENSION\nARE CRITICAL CONTROL DIMENSION\nALL DIMENSIONS ARE INCLUDE ID FINISH AND ALL PROCESS WHICH DEFINED BY FRAMEWORK.\n12.NO SHOW DIMENSION AREA ACCORDING TO 3D file, \nTHE TOLERANCE IS 0.05 mm.\nCENTER TOLERANCE ARE: THE TOLERANCE IS 0.05 mm\nNO SHOW RADIUS AREA ACCORDING TO 3D file,\nTHE TOLERANCE ARE 0.1 mm.\n13.THIS DRAWING STATES ONLY ADDITIONAL REQUIREMENTS\nFOR ASSEMBLY. ALL PARTS IN THIS ASSEMBLY MUST\nCONFIRM TO REQUIREMENTS STATED IN THEIR APPLICABLE\nPART OR SUBASSEMBLY DRAWINGS.\n14.ASSEMBLY SHALL CONFIRM TO ITEM LIST.\nALL PARTS NEED TO MEET THE REQUEST OF HALOGEN FREE\n15.PARTS MUST BE PACKAGED SO AS TO PREVENT DAMAGE IN SHOPMENT AND HANDLNG.\n16.ISOMETRIC VIEWS FOR REFERENCE ONLY.\n17.GND PIN SHOULD BE CONTACT WITH CONDUCTIVE TAPE.",
+    "verification": "MTEXT placeholders matched to positioned SOLID contours"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#54",
+   "category": "文字标注",
+   "structure": {}
+  },
+  {
+   "quote": "EDP CABLE",
+   "content": "EDP CABLE",
+   "type": "text",
+   "status": "confirmed",
+   "source": {
+    "file": "fw_13_5_inch_display_3.dxf",
+    "xyz": [
+     42.0820972304,
+     547.4857491849,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "413",
+    "blocks": [],
+    "entity": "MTEXT",
+    "verification": "DXF visible MTEXT literal and parsed text agree"
+   },
+   "id": "fw_13_5_inch_display_3.dxf#55",
+   "category": "文字标注",
+   "structure": {}
+  }
+ ],
+ "unparsed": []
+}

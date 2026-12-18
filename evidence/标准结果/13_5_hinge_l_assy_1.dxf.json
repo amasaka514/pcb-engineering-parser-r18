@@ -1,0 +1,1008 @@
+{
+ "file": "13_5_hinge_l_assy_1.dxf",
+ "items": [
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#1",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     46.25,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "405",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#2",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     91.75,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "406",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#3",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     20.5,
+     49.2,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "407",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "5",
+   "content": "5",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#4",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     20.5,
+     99.6,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "408",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#5",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     20.5,
+     150.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "409",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#6",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     20.5,
+     200.4,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "40A",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#7",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     46.25,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "40B",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#8",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     20.5,
+     250.8,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "40C",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#9",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     91.75,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "40D",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#10",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     137.25,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "40E",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#11",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     182.75,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "40F",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#12",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     228.25,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "410",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#13",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     273.75,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "411",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "F",
+   "content": "F",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#14",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     137.25,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "412",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#15",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     182.75,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "413",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#16",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     228.25,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "414",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#17",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     273.75,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "415",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "F",
+   "content": "F",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#18",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     319.25,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "416",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "G",
+   "content": "G",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#19",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     364.75,
+     20.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "417",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "H",
+   "content": "H",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#20",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     397.0,
+     49.2,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "418",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "5",
+   "content": "5",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#21",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     397.0,
+     99.6,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "419",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#22",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     319.25,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "41A",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "G",
+   "content": "G",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#23",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     364.75,
+     280.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "41B",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "H",
+   "content": "H",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#24",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     397.0,
+     150.0,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "41C",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#25",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     397.0,
+     200.4,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "41D",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#26",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     397.0,
+     250.8,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "41E",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#27",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "425",
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     24.13915932,
+     275.4511611962,
+     0.0
+    ]
+   },
+   "type": "table",
+   "quote": "ITEM\tNAME\tMATERIAL\tQ'TY\tREMARK\n01\tGFW30_HINGE_R_LCD_BRK_L\tSK7\t1\tBLACK\n02\tGFW30_LCD_HINGE_SUP_BRK_L2\tSK7\t1\tBLACK\n03\tGFW30_HINGE_L_AXIS\tFE8NI\t1\tBLACK\n04\tGFW30_HINGE_L_BASE_BRK\tSK7\t1\tBLACK\n05\tGFW30_BASE_HINGE_RIVET_L\tSUS304\t2\tBLACK\n\t\t\t\t",
+   "content": [
+    [
+     "ITEM",
+     "NAME",
+     "MATERIAL",
+     "Q'TY",
+     "REMARK"
+    ],
+    [
+     "01",
+     "GFW30_HINGE_R_LCD_BRK_L",
+     "SK7",
+     "1",
+     "BLACK"
+    ],
+    [
+     "02",
+     "GFW30_LCD_HINGE_SUP_BRK_L2",
+     "SK7",
+     "1",
+     "BLACK"
+    ],
+    [
+     "03",
+     "GFW30_HINGE_L_AXIS",
+     "FE8NI",
+     "1",
+     "BLACK"
+    ],
+    [
+     "04",
+     "GFW30_HINGE_L_BASE_BRK",
+     "SK7",
+     "1",
+     "BLACK"
+    ],
+    [
+     "05",
+     "GFW30_BASE_HINGE_RIVET_L",
+     "SUS304",
+     "2",
+     "BLACK"
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#28",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "43E",
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     32.8957596178,
+     57.9343736067,
+     0.0
+    ]
+   },
+   "type": "table",
+   "quote": "ITEM\tNAME\tPART NO.\tQ'TY\tREMARK\n01\tHINGE_L_ASSY\tAM3BA000I00\t1\tOPEN HINGE TORQUE:3.3 ±0.5 kg-f/cm\n CLOSE HINGE TORQUE:4.3 ±0.5 kg-f/cm",
+   "content": [
+    [
+     "ITEM",
+     "NAME",
+     "PART NO.",
+     "Q'TY",
+     "REMARK"
+    ],
+    [
+     "01",
+     "HINGE_L_ASSY",
+     "AM3BA000I00",
+     "1",
+     "OPEN HINGE TORQUE:3.3 ±0.5 kg-f/cm\n CLOSE HINGE TORQUE:4.3 ±0.5 kg-f/cm"
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#29",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "43F",
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     320.0,
+     276.0,
+     0.0
+    ]
+   },
+   "type": "table",
+   "quote": "REV\tDESCRIPTION OF CHANGE\tREV BY\tDATE\n\t\t\t",
+   "content": [
+    [
+     "REV",
+     "DESCRIPTION OF CHANGE",
+     "REV BY",
+     "DATE"
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#30",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "440",
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     324.0,
+     60.0,
+     0.0
+    ]
+   },
+   "type": "table",
+   "quote": "\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\tDESIGNED BY\t\t\tDRAWN BY\t\t\n\t\t\t\t\t\t\t\t\n\t\t\tCHECKED BY\t\t\tAPPROVED BY\t\t\nMODEL\t\t\t\t\t\t\t\t\nTHIRD ANGLE PROJECTION\t\t\tISSUED DATE\t\t\t\tSCALE\tUNIT\n\t\t\tJun-27-23\t\t\t\t1.000\tmm\n\t\t\tDRAWING FILE NAME\t\t\t\t\t\n\t\t\tHinge_L_Assy\t\t\t\t\t\n\t\t\tSIZE\tSHEET\t\t\tREVISION\tVERSION\n\t\t\tA3\t1\tOF\t2\t0\t0",
+   "content": [
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "DESIGNED BY",
+     "",
+     "",
+     "DRAWN BY",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "CHECKED BY",
+     "",
+     "",
+     "APPROVED BY",
+     "",
+     ""
+    ],
+    [
+     "MODEL",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "THIRD ANGLE PROJECTION",
+     "",
+     "",
+     "ISSUED DATE",
+     "",
+     "",
+     "",
+     "SCALE",
+     "UNIT"
+    ],
+    [
+     "",
+     "",
+     "",
+     "Jun-27-23",
+     "",
+     "",
+     "",
+     "1.000",
+     "mm"
+    ],
+    [
+     "",
+     "",
+     "",
+     "DRAWING FILE NAME",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "Hinge_L_Assy",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "SIZE",
+     "SHEET",
+     "",
+     "",
+     "REVISION",
+     "VERSION"
+    ],
+    [
+     "",
+     "",
+     "",
+     "A3",
+     "1",
+     "OF",
+     "2",
+     "0",
+     "0"
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#31",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "458",
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     302.0000000915,
+     51.0,
+     0.0
+    ]
+   },
+   "type": "table",
+   "quote": "UNLESS SPECIFIED\nTOLERANCE ARE:\t\t\n\t\t\n300 ABOVE :\t\t±0.20\n300    X    150 :\t\t±0.15\n150    X    50 :\t\t±0.10\n50    X    20 :\t\t±0.075\n20mm BELOW :\t\t±0.05\nANGLES :\t\t±1°\nFLATNESS :\t\t⏥0.20\nCONCENTRICITY :\t\t±0.05",
+   "content": [
+    [
+     "UNLESS SPECIFIED\nTOLERANCE ARE:",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "300 ABOVE :",
+     "",
+     "±0.20"
+    ],
+    [
+     "300    X    150 :",
+     "",
+     "±0.15"
+    ],
+    [
+     "150    X    50 :",
+     "",
+     "±0.10"
+    ],
+    [
+     "50    X    20 :",
+     "",
+     "±0.075"
+    ],
+    [
+     "20mm BELOW :",
+     "",
+     "±0.05"
+    ],
+    [
+     "ANGLES :",
+     "",
+     "±1°"
+    ],
+    [
+     "FLATNESS :",
+     "",
+     "⏥0.20"
+    ],
+    [
+     "CONCENTRICITY :",
+     "",
+     "±0.05"
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#32",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     32.5588539432,
+     127.4127162141,
+     0.0
+    ],
+    "layer": "DETAIL",
+    "layout": "Model",
+    "handle": "5B5",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "NOTES:\n1. INTERPRET DIMENSIONS PER ANSI Y14.5M-1982.\n2. ALL DIMENSIONS, UNLESS OTHERWISE NOTED, ARE\nCRITICAL DIMENSIONS AND SHALL BE CHECKED FOR\nCONFORMITY DURING FIRST ARTICLE INSPECTION.\nPROCESS CONTROL DIMENSION: THESE DIMENSIONS\nSHALL BE STATISTICALLY MONITORED BY\nSUPPLIER.\nCRITICAL CONTROL: THESE DIMENSIONS SHALL\nBE MONITORED AS SPECIFIED IN THE SUPPLIER\nQUALITY PLAN.\n3. AN FAI MUST BE APPROVED FOR THE SPECIFIC\nREVISION OF THIS PART PRIOR TO SHIPMENT. \n4. ACTUAL STAMPED PART SHALL CONFORM TO ALL APPLICABLE\nINDUSTRY STANDARDS. SPECIFICATIONS AND\nTHE TOLERANCED FEATURES INDICATED ON THIS DRAWING\nSHALL TAKE PRECEDENCE.\n5.\na. BEFORE AND AFTER HINGE LIFE TEST (20000 TIMES) HINGE CAP AND HINGE CAN'T HAVE CRACK,SCRATCH,FOULING,DENT AND PROTRUDING\nb. AFTER HINGE LIFE TEST(20000TIMES),HINGE CAN'T PULL OUT AND HAVE NOISE\nc. HINGE STOPER ANGLE IS : 180° +10°/-0° \nd. DECAY PERCENT SHOULD BE LESS.\nTHEN 15% AFTER 20000 TIMES SWING TEST.\ne. HIINGE FINISHED PRODUCTS ANGLE IS 105° ±3° \nf. LET THE SOLUTION STAND FOR ONE DAY AFTER HINGE CAP AND HINGE ADDING GLUE\nh. The free down angel of close is max 30°and free down angel of open is max \n   150°after 20000 cycles hinge life test",
+   "content": "NOTES:\n1. INTERPRET DIMENSIONS PER ANSI Y14.5M-1982.\n2. ALL DIMENSIONS, UNLESS OTHERWISE NOTED, ARE\nCRITICAL DIMENSIONS AND SHALL BE CHECKED FOR\nCONFORMITY DURING FIRST ARTICLE INSPECTION.\nPROCESS CONTROL DIMENSION: THESE DIMENSIONS\nSHALL BE STATISTICALLY MONITORED BY\nSUPPLIER.\nCRITICAL CONTROL: THESE DIMENSIONS SHALL\nBE MONITORED AS SPECIFIED IN THE SUPPLIER\nQUALITY PLAN.\n3. AN FAI MUST BE APPROVED FOR THE SPECIFIC\nREVISION OF THIS PART PRIOR TO SHIPMENT. \n4. ACTUAL STAMPED PART SHALL CONFORM TO ALL APPLICABLE\nINDUSTRY STANDARDS. SPECIFICATIONS AND\nTHE TOLERANCED FEATURES INDICATED ON THIS DRAWING\nSHALL TAKE PRECEDENCE.\n5.\na. BEFORE AND AFTER HINGE LIFE TEST (20000 TIMES) HINGE CAP AND HINGE CAN'T HAVE CRACK,SCRATCH,FOULING,DENT AND PROTRUDING\nb. AFTER HINGE LIFE TEST(20000TIMES),HINGE CAN'T PULL OUT AND HAVE NOISE\nc. HINGE STOPER ANGLE IS : 180° +10°/-0° \nd. DECAY PERCENT SHOULD BE LESS.\nTHEN 15% AFTER 20000 TIMES SWING TEST.\ne. HIINGE FINISHED PRODUCTS ANGLE IS 105° ±3° \nf. LET THE SOLUTION STAND FOR ONE DAY AFTER HINGE CAP AND HINGE ADDING GLUE\nh. The free down angel of close is max 30°and free down angel of open is max \n   150°after 20000 cycles hinge life test",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#33",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     217.0732380349,
+     161.9402330106,
+     0.0
+    ],
+    "layer": "DETAIL",
+    "layout": "Model",
+    "handle": "32",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#34",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     218.9855380016,
+     149.3579625839,
+     0.0
+    ],
+    "layer": "DETAIL",
+    "layout": "Model",
+    "handle": "33",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#35",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     226.187840839,
+     156.8557863599,
+     0.0
+    ],
+    "layer": "DETAIL",
+    "layout": "Model",
+    "handle": "34",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "5",
+   "content": "5",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#36",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     255.8507497948,
+     160.0994557693,
+     0.0
+    ],
+    "layer": "DETAIL",
+    "layout": "Model",
+    "handle": "5BF",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "The rivet heigh must be less than 0.3mm",
+   "content": "The rivet heigh must be less than 0.3mm",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#37",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     157.1151726738,
+     140.0047726122,
+     0.0
+    ],
+    "layer": "DETAIL",
+    "layout": "Model",
+    "handle": "36",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#38",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     168.4497981385,
+     148.5678034304,
+     0.0
+    ],
+    "layer": "DETAIL",
+    "layout": "Model",
+    "handle": "37",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "13_5_hinge_l_assy_1.dxf#39",
+   "source": {
+    "file": "13_5_hinge_l_assy_1.dxf",
+    "xyz": [
+     128.3492025715,
+     164.3616917227,
+     0.0
+    ],
+    "layer": "DETAIL",
+    "layout": "Model",
+    "handle": "5C6",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "The rivet heigh must be less than 0.3mm",
+   "content": "The rivet heigh must be less than 0.3mm",
+   "status": "confirmed"
+  }
+ ]
+}

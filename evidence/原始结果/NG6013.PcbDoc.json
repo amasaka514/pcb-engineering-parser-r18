@@ -1,0 +1,2321 @@
+{
+ "files": [
+  {
+   "file": "NG6013.PcbDoc",
+   "sha256": "c1d6d663277e1d1137470faa6fccfbce52bcb1421d1d2a429d76f48cb02a3b2d",
+   "count": 93
+  },
+  {
+   "file": "NG6013.PrjPcb",
+   "sha256": "6e7cc67c209c42d7ea29a09677043cd37e19ceb0023c9f3601be6f26589cd4b1",
+   "count": 0,
+   "role": "project_parameters"
+  }
+ ],
+ "items": [
+  {
+   "type": "layer_info",
+   "quote": "LAYER1NAME=Layer 1",
+   "content": {
+    "name": "Layer 1",
+    "id": 1
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Layer 1",
+    "field": "LAYER1NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#1",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 1,
+    "name": "Layer 1"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER2NAME=Layer 2",
+   "content": {
+    "name": "Layer 2",
+    "id": 2
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Layer 2",
+    "field": "LAYER2NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#2",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 2,
+    "name": "Layer 2"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER3NAME=Layer 2",
+   "content": {
+    "name": "Layer 2",
+    "id": 3
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Layer 2",
+    "field": "LAYER3NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#3",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 3,
+    "name": "Layer 2"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER4NAME=Layer 4",
+   "content": {
+    "name": "Layer 4",
+    "id": 4
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Layer 4",
+    "field": "LAYER4NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#4",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 4,
+    "name": "Layer 4"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER5NAME=Layer 3",
+   "content": {
+    "name": "Layer 3",
+    "id": 5
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Layer 3",
+    "field": "LAYER5NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#5",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 5,
+    "name": "Layer 3"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER6NAME=Mid-Layer 5",
+   "content": {
+    "name": "Mid-Layer 5",
+    "id": 6
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 5",
+    "field": "LAYER6NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#6",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 6,
+    "name": "Mid-Layer 5"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER7NAME=Mid-Layer 6",
+   "content": {
+    "name": "Mid-Layer 6",
+    "id": 7
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 6",
+    "field": "LAYER7NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#7",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 7,
+    "name": "Mid-Layer 6"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER8NAME=Mid-Layer 7",
+   "content": {
+    "name": "Mid-Layer 7",
+    "id": 8
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 7",
+    "field": "LAYER8NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#8",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 8,
+    "name": "Mid-Layer 7"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER9NAME=Mid-Layer 8",
+   "content": {
+    "name": "Mid-Layer 8",
+    "id": 9
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 8",
+    "field": "LAYER9NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#9",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 9,
+    "name": "Mid-Layer 8"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER10NAME=Mid-Layer 9",
+   "content": {
+    "name": "Mid-Layer 9",
+    "id": 10
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 9",
+    "field": "LAYER10NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#10",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 10,
+    "name": "Mid-Layer 9"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER11NAME=Mid-Layer 10",
+   "content": {
+    "name": "Mid-Layer 10",
+    "id": 11
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 10",
+    "field": "LAYER11NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#11",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 11,
+    "name": "Mid-Layer 10"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER12NAME=Mid-Layer 11",
+   "content": {
+    "name": "Mid-Layer 11",
+    "id": 12
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 11",
+    "field": "LAYER12NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#12",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 12,
+    "name": "Mid-Layer 11"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER13NAME=Mid-Layer 12",
+   "content": {
+    "name": "Mid-Layer 12",
+    "id": 13
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 12",
+    "field": "LAYER13NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#13",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 13,
+    "name": "Mid-Layer 12"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER14NAME=Mid-Layer 13",
+   "content": {
+    "name": "Mid-Layer 13",
+    "id": 14
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 13",
+    "field": "LAYER14NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#14",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 14,
+    "name": "Mid-Layer 13"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER15NAME=Mid-Layer 14",
+   "content": {
+    "name": "Mid-Layer 14",
+    "id": 15
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 14",
+    "field": "LAYER15NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#15",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 15,
+    "name": "Mid-Layer 14"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER16NAME=Mid-Layer 15",
+   "content": {
+    "name": "Mid-Layer 15",
+    "id": 16
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 15",
+    "field": "LAYER16NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#16",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 16,
+    "name": "Mid-Layer 15"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER17NAME=Mid-Layer 16",
+   "content": {
+    "name": "Mid-Layer 16",
+    "id": 17
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 16",
+    "field": "LAYER17NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#17",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 17,
+    "name": "Mid-Layer 16"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER18NAME=Mid-Layer 17",
+   "content": {
+    "name": "Mid-Layer 17",
+    "id": 18
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 17",
+    "field": "LAYER18NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#18",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 18,
+    "name": "Mid-Layer 17"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER19NAME=Mid-Layer 18",
+   "content": {
+    "name": "Mid-Layer 18",
+    "id": 19
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 18",
+    "field": "LAYER19NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#19",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 19,
+    "name": "Mid-Layer 18"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER20NAME=Mid-Layer 19",
+   "content": {
+    "name": "Mid-Layer 19",
+    "id": 20
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 19",
+    "field": "LAYER20NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#20",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 20,
+    "name": "Mid-Layer 19"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER21NAME=Mid-Layer 20",
+   "content": {
+    "name": "Mid-Layer 20",
+    "id": 21
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 20",
+    "field": "LAYER21NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#21",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 21,
+    "name": "Mid-Layer 20"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER22NAME=Mid-Layer 21",
+   "content": {
+    "name": "Mid-Layer 21",
+    "id": 22
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 21",
+    "field": "LAYER22NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#22",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 22,
+    "name": "Mid-Layer 21"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER23NAME=Mid-Layer 22",
+   "content": {
+    "name": "Mid-Layer 22",
+    "id": 23
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 22",
+    "field": "LAYER23NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#23",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 23,
+    "name": "Mid-Layer 22"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER24NAME=Mid-Layer 23",
+   "content": {
+    "name": "Mid-Layer 23",
+    "id": 24
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 23",
+    "field": "LAYER24NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#24",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 24,
+    "name": "Mid-Layer 23"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER25NAME=Mid-Layer 24",
+   "content": {
+    "name": "Mid-Layer 24",
+    "id": 25
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 24",
+    "field": "LAYER25NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#25",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 25,
+    "name": "Mid-Layer 24"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER26NAME=Mid-Layer 25",
+   "content": {
+    "name": "Mid-Layer 25",
+    "id": 26
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 25",
+    "field": "LAYER26NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#26",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 26,
+    "name": "Mid-Layer 25"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER27NAME=Mid-Layer 26",
+   "content": {
+    "name": "Mid-Layer 26",
+    "id": 27
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 26",
+    "field": "LAYER27NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#27",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 27,
+    "name": "Mid-Layer 26"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER28NAME=Mid-Layer 27",
+   "content": {
+    "name": "Mid-Layer 27",
+    "id": 28
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 27",
+    "field": "LAYER28NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#28",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 28,
+    "name": "Mid-Layer 27"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER29NAME=Mid-Layer 28",
+   "content": {
+    "name": "Mid-Layer 28",
+    "id": 29
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 28",
+    "field": "LAYER29NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#29",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 29,
+    "name": "Mid-Layer 28"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER30NAME=Mid-Layer 29",
+   "content": {
+    "name": "Mid-Layer 29",
+    "id": 30
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 29",
+    "field": "LAYER30NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#30",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 30,
+    "name": "Mid-Layer 29"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER31NAME=Mid-Layer 30",
+   "content": {
+    "name": "Mid-Layer 30",
+    "id": 31
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mid-Layer 30",
+    "field": "LAYER31NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#31",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 31,
+    "name": "Mid-Layer 30"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER32NAME=Layer 2",
+   "content": {
+    "name": "Layer 2",
+    "id": 32
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Layer 2",
+    "field": "LAYER32NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#32",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 32,
+    "name": "Layer 2"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER33NAME=Top Overlay",
+   "content": {
+    "name": "Top Overlay",
+    "id": 33
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Top Overlay",
+    "field": "LAYER33NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#33",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 33,
+    "name": "Top Overlay"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER34NAME=Bottom Overlay",
+   "content": {
+    "name": "Bottom Overlay",
+    "id": 34
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Bottom Overlay",
+    "field": "LAYER34NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#34",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 34,
+    "name": "Bottom Overlay"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER35NAME=Top Paste",
+   "content": {
+    "name": "Top Paste",
+    "id": 35
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Top Paste",
+    "field": "LAYER35NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#35",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 35,
+    "name": "Top Paste"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER36NAME=Bottom Paste",
+   "content": {
+    "name": "Bottom Paste",
+    "id": 36
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Bottom Paste",
+    "field": "LAYER36NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#36",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 36,
+    "name": "Bottom Paste"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER37NAME=Top Solder Mask",
+   "content": {
+    "name": "Top Solder Mask",
+    "id": 37
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Top Solder Mask",
+    "field": "LAYER37NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#37",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 37,
+    "name": "Top Solder Mask"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER38NAME=Bottom Solder Mask",
+   "content": {
+    "name": "Bottom Solder Mask",
+    "id": 38
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Bottom Solder Mask",
+    "field": "LAYER38NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#38",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 38,
+    "name": "Bottom Solder Mask"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER39NAME=Layer 5",
+   "content": {
+    "name": "Layer 5",
+    "id": 39
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Layer 5",
+    "field": "LAYER39NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#39",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 39,
+    "name": "Layer 5"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER40NAME=Layer 5",
+   "content": {
+    "name": "Layer 5",
+    "id": 40
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Layer 5",
+    "field": "LAYER40NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#40",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 40,
+    "name": "Layer 5"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER41NAME=Internal Plane 3",
+   "content": {
+    "name": "Internal Plane 3",
+    "id": 41
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Internal Plane 3",
+    "field": "LAYER41NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#41",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 41,
+    "name": "Internal Plane 3"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER42NAME=Internal Plane 4",
+   "content": {
+    "name": "Internal Plane 4",
+    "id": 42
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Internal Plane 4",
+    "field": "LAYER42NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#42",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 42,
+    "name": "Internal Plane 4"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER43NAME=Internal Plane 5",
+   "content": {
+    "name": "Internal Plane 5",
+    "id": 43
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Internal Plane 5",
+    "field": "LAYER43NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#43",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 43,
+    "name": "Internal Plane 5"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER44NAME=Internal Plane 6",
+   "content": {
+    "name": "Internal Plane 6",
+    "id": 44
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Internal Plane 6",
+    "field": "LAYER44NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#44",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 44,
+    "name": "Internal Plane 6"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER45NAME=Internal Plane 7",
+   "content": {
+    "name": "Internal Plane 7",
+    "id": 45
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Internal Plane 7",
+    "field": "LAYER45NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#45",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 45,
+    "name": "Internal Plane 7"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER46NAME=Internal Plane 8",
+   "content": {
+    "name": "Internal Plane 8",
+    "id": 46
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Internal Plane 8",
+    "field": "LAYER46NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#46",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 46,
+    "name": "Internal Plane 8"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER47NAME=Internal Plane 9",
+   "content": {
+    "name": "Internal Plane 9",
+    "id": 47
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Internal Plane 9",
+    "field": "LAYER47NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#47",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 47,
+    "name": "Internal Plane 9"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER48NAME=Internal Plane 10",
+   "content": {
+    "name": "Internal Plane 10",
+    "id": 48
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Internal Plane 10",
+    "field": "LAYER48NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#48",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 48,
+    "name": "Internal Plane 10"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER49NAME=Internal Plane 11",
+   "content": {
+    "name": "Internal Plane 11",
+    "id": 49
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Internal Plane 11",
+    "field": "LAYER49NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#49",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 49,
+    "name": "Internal Plane 11"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER50NAME=Internal Plane 12",
+   "content": {
+    "name": "Internal Plane 12",
+    "id": 50
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Internal Plane 12",
+    "field": "LAYER50NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#50",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 50,
+    "name": "Internal Plane 12"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER51NAME=Internal Plane 13",
+   "content": {
+    "name": "Internal Plane 13",
+    "id": 51
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Internal Plane 13",
+    "field": "LAYER51NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#51",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 51,
+    "name": "Internal Plane 13"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER52NAME=Internal Plane 14",
+   "content": {
+    "name": "Internal Plane 14",
+    "id": 52
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Internal Plane 14",
+    "field": "LAYER52NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#52",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 52,
+    "name": "Internal Plane 14"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER53NAME=Internal Plane 15",
+   "content": {
+    "name": "Internal Plane 15",
+    "id": 53
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Internal Plane 15",
+    "field": "LAYER53NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#53",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 53,
+    "name": "Internal Plane 15"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER54NAME=Internal Plane 16",
+   "content": {
+    "name": "Internal Plane 16",
+    "id": 54
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Internal Plane 16",
+    "field": "LAYER54NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#54",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 54,
+    "name": "Internal Plane 16"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER55NAME=Drill Guide",
+   "content": {
+    "name": "Drill Guide",
+    "id": 55
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Drill Guide",
+    "field": "LAYER55NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#55",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 55,
+    "name": "Drill Guide"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER56NAME=Keep-Out Layer",
+   "content": {
+    "name": "Keep-Out Layer",
+    "id": 56
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Keep-Out Layer",
+    "field": "LAYER56NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#56",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 56,
+    "name": "Keep-Out Layer"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER57NAME=Board",
+   "content": {
+    "name": "Board",
+    "id": 57
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Board",
+    "field": "LAYER57NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#57",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 57,
+    "name": "Board"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER58NAME=Top Assembly",
+   "content": {
+    "name": "Top Assembly",
+    "id": 58
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Top Assembly",
+    "field": "LAYER58NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#58",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 58,
+    "name": "Top Assembly"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER59NAME=Bottom Assembly",
+   "content": {
+    "name": "Bottom Assembly",
+    "id": 59
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Bottom Assembly",
+    "field": "LAYER59NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#59",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 59,
+    "name": "Bottom Assembly"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER60NAME=Top Component Center",
+   "content": {
+    "name": "Top Component Center",
+    "id": 60
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Top Component Center",
+    "field": "LAYER60NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#60",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 60,
+    "name": "Top Component Center"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER61NAME=Dimensions",
+   "content": {
+    "name": "Dimensions",
+    "id": 61
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Dimensions",
+    "field": "LAYER61NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#61",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 61,
+    "name": "Dimensions"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER62NAME=Bottom Component Center",
+   "content": {
+    "name": "Bottom Component Center",
+    "id": 62
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Bottom Component Center",
+    "field": "LAYER62NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#62",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 62,
+    "name": "Bottom Component Center"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER63NAME=Assembly Notes",
+   "content": {
+    "name": "Assembly Notes",
+    "id": 63
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Assembly Notes",
+    "field": "LAYER63NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#63",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 63,
+    "name": "Assembly Notes"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER64NAME=Sheet",
+   "content": {
+    "name": "Sheet",
+    "id": 64
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Sheet",
+    "field": "LAYER64NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#64",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 64,
+    "name": "Sheet"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER65NAME=Sheet",
+   "content": {
+    "name": "Sheet",
+    "id": 65
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Sheet",
+    "field": "LAYER65NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#65",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 65,
+    "name": "Sheet"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER66NAME=Route Tool Path",
+   "content": {
+    "name": "Route Tool Path",
+    "id": 66
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Route Tool Path",
+    "field": "LAYER66NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#66",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 66,
+    "name": "Route Tool Path"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER67NAME=DimTop",
+   "content": {
+    "name": "DimTop",
+    "id": 67
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "DimTop",
+    "field": "LAYER67NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#67",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 67,
+    "name": "DimTop"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER68NAME=Mechanical 12",
+   "content": {
+    "name": "Mechanical 12",
+    "id": 68
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Mechanical 12",
+    "field": "LAYER68NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#68",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 68,
+    "name": "Mechanical 12"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER69NAME=Top 3D Body",
+   "content": {
+    "name": "Top 3D Body",
+    "id": 69
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Top 3D Body",
+    "field": "LAYER69NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#69",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 69,
+    "name": "Top 3D Body"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER70NAME=Bottom 3D Body",
+   "content": {
+    "name": "Bottom 3D Body",
+    "id": 70
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Bottom 3D Body",
+    "field": "LAYER70NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#70",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 70,
+    "name": "Bottom 3D Body"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER71NAME=Top Courtyard",
+   "content": {
+    "name": "Top Courtyard",
+    "id": 71
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Top Courtyard",
+    "field": "LAYER71NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#71",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 71,
+    "name": "Top Courtyard"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER72NAME=Bottom Courtyard",
+   "content": {
+    "name": "Bottom Courtyard",
+    "id": 72
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Bottom Courtyard",
+    "field": "LAYER72NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#72",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 72,
+    "name": "Bottom Courtyard"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER73NAME=Drill Drawing",
+   "content": {
+    "name": "Drill Drawing",
+    "id": 73
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Drill Drawing",
+    "field": "LAYER73NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#73",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 73,
+    "name": "Drill Drawing"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER74NAME=Multi-Layer",
+   "content": {
+    "name": "Multi-Layer",
+    "id": 74
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Multi-Layer",
+    "field": "LAYER74NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#74",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 74,
+    "name": "Multi-Layer"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER75NAME=Connections",
+   "content": {
+    "name": "Connections",
+    "id": 75
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Connections",
+    "field": "LAYER75NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#75",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 75,
+    "name": "Connections"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER76NAME=Background",
+   "content": {
+    "name": "Background",
+    "id": 76
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Background",
+    "field": "LAYER76NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#76",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 76,
+    "name": "Background"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER77NAME=DRC Error Markers",
+   "content": {
+    "name": "DRC Error Markers",
+    "id": 77
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "DRC Error Markers",
+    "field": "LAYER77NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#77",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 77,
+    "name": "DRC Error Markers"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER78NAME=Selections",
+   "content": {
+    "name": "Selections",
+    "id": 78
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Selections",
+    "field": "LAYER78NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#78",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 78,
+    "name": "Selections"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER79NAME=Visible Grid 1",
+   "content": {
+    "name": "Visible Grid 1",
+    "id": 79
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Visible Grid 1",
+    "field": "LAYER79NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#79",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 79,
+    "name": "Visible Grid 1"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER80NAME=Visible Grid 2",
+   "content": {
+    "name": "Visible Grid 2",
+    "id": 80
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Visible Grid 2",
+    "field": "LAYER80NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#80",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 80,
+    "name": "Visible Grid 2"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER81NAME=Pad Holes",
+   "content": {
+    "name": "Pad Holes",
+    "id": 81
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Pad Holes",
+    "field": "LAYER81NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#81",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 81,
+    "name": "Pad Holes"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "LAYER82NAME=Via Holes",
+   "content": {
+    "name": "Via Holes",
+    "id": 82
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Via Holes",
+    "field": "LAYER82NAME",
+    "verification": "Board6 literal layer name"
+   },
+   "id": "NG6013.PcbDoc#82",
+   "category": "图层名称",
+   "structure": {
+    "layer_id": 82,
+    "name": "Via Holes"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "V9_STACK_LAYER0_ID={75AB6BD4-A266-4D09-BCFD-5AAA5F33539C}|V9_STACK_LAYER0_NAME=Top Paste|V9_STACK_LAYER0_LAYERID=16973832|V9_STACK_LAYER0_USEDBYPRIMS=FALSE",
+   "content": {
+    "order": 0,
+    "properties": {
+     "ID": "{75AB6BD4-A266-4D09-BCFD-5AAA5F33539C}",
+     "NAME": "Top Paste",
+     "LAYERID": "16973832",
+     "USEDBYPRIMS": "FALSE"
+    }
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Top Paste",
+    "field": "V9_STACK_LAYER0_",
+    "context_fields": [
+     "V9_STACK_LAYER0_{B94E239D-59F2-4C37-A929-A8A328BB5991}CONTEXT=0",
+     "V9_STACK_LAYER0_{B94E239D-59F2-4C37-A929-A8A328BB5991}USEDBYPRIMS=FALSE"
+    ],
+    "stream": "Board6/Data",
+    "stack_byte_offset": 3953,
+    "verification": "unique contiguous Board6 stack record; exact bytes and properties"
+   },
+   "id": "NG6013.PcbDoc#83",
+   "category": "层叠信息",
+   "structure": {
+    "order": 0,
+    "name": "Top Paste"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "V9_STACK_LAYER1_ID={D3071BC9-8E1C-47EF-A4DD-D3417877BAB5}|V9_STACK_LAYER1_NAME=Top Solder Mask|V9_STACK_LAYER1_LAYERID=16973834|V9_STACK_LAYER1_USEDBYPRIMS=TRUE|V9_STACK_LAYER1_DIELTYPE=3|V9_STACK_LAYER1_DIELCONST=3.500|V9_STACK_LAYER1_DIELHEIGHT=0.3937mil|V9_STACK_LAYER1_DIELMATERIAL=Solder Resist|V9_STACK_LAYER1_COVERLAY_EXPANSION=0mil",
+   "content": {
+    "order": 1,
+    "properties": {
+     "ID": "{D3071BC9-8E1C-47EF-A4DD-D3417877BAB5}",
+     "NAME": "Top Solder Mask",
+     "LAYERID": "16973834",
+     "USEDBYPRIMS": "TRUE",
+     "DIELTYPE": "3",
+     "DIELCONST": "3.500",
+     "DIELHEIGHT": "0.3937mil",
+     "DIELMATERIAL": "Solder Resist",
+     "COVERLAY_EXPANSION": "0mil"
+    }
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Top Solder Mask",
+    "field": "V9_STACK_LAYER1_",
+    "context_fields": [
+     "V9_STACK_LAYER1_{B94E239D-59F2-4C37-A929-A8A328BB5991}CONTEXT=0",
+     "V9_STACK_LAYER1_{B94E239D-59F2-4C37-A929-A8A328BB5991}USEDBYPRIMS=FALSE"
+    ],
+    "stream": "Board6/Data",
+    "stack_byte_offset": 4245,
+    "verification": "unique contiguous Board6 stack record; exact bytes and properties"
+   },
+   "id": "NG6013.PcbDoc#84",
+   "category": "层叠信息",
+   "structure": {
+    "order": 1,
+    "name": "Top Solder Mask",
+    "material": "Solder Resist",
+    "dielectric_height": "0.3937mil",
+    "dielectric_constant": "3.500"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "V9_STACK_LAYER2_ID={B81B0A28-F703-4CA2-914C-BF0032E8597A}|V9_STACK_LAYER2_NAME=Layer 1|V9_STACK_LAYER2_LAYERID=16777217|V9_STACK_LAYER2_USEDBYPRIMS=TRUE|V9_STACK_LAYER2_COPTHICK=1.378mil|V9_STACK_LAYER2_COMPONENTPLACEMENT=1",
+   "content": {
+    "order": 2,
+    "properties": {
+     "ID": "{B81B0A28-F703-4CA2-914C-BF0032E8597A}",
+     "NAME": "Layer 1",
+     "LAYERID": "16777217",
+     "USEDBYPRIMS": "TRUE",
+     "COPTHICK": "1.378mil",
+     "COMPONENTPLACEMENT": "1"
+    }
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Layer 1",
+    "field": "V9_STACK_LAYER2_",
+    "context_fields": [
+     "V9_STACK_LAYER2_{B94E239D-59F2-4C37-A929-A8A328BB5991}CONTEXT=0",
+     "V9_STACK_LAYER2_{B94E239D-59F2-4C37-A929-A8A328BB5991}USEDBYPRIMS=FALSE"
+    ],
+    "stream": "Board6/Data",
+    "stack_byte_offset": 4721,
+    "verification": "unique contiguous Board6 stack record; exact bytes and properties"
+   },
+   "id": "NG6013.PcbDoc#85",
+   "category": "层叠信息",
+   "structure": {
+    "order": 2,
+    "name": "Layer 1",
+    "copper_thickness": "1.378mil"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "V9_STACK_LAYER3_ID={12C28CF5-A6A2-4424-AF65-5E96076293AD}|V9_STACK_LAYER3_NAME=Dielectric 2|V9_STACK_LAYER3_LAYERID=17039361|V9_STACK_LAYER3_USEDBYPRIMS=FALSE|V9_STACK_LAYER3_DIELTYPE=1|V9_STACK_LAYER3_DIELCONST=4.300|V9_STACK_LAYER3_DIELHEIGHT=59.0551mil|V9_STACK_LAYER3_DIELMATERIAL=Core-038|V9_STACK_LAYER3_DIELLOSSTANGENT=0.020",
+   "content": {
+    "order": 3,
+    "properties": {
+     "ID": "{12C28CF5-A6A2-4424-AF65-5E96076293AD}",
+     "NAME": "Dielectric 2",
+     "LAYERID": "17039361",
+     "USEDBYPRIMS": "FALSE",
+     "DIELTYPE": "1",
+     "DIELCONST": "4.300",
+     "DIELHEIGHT": "59.0551mil",
+     "DIELMATERIAL": "Core-038",
+     "DIELLOSSTANGENT": "0.020"
+    }
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Dielectric 2",
+    "field": "V9_STACK_LAYER3_",
+    "context_fields": [
+     "V9_STACK_LAYER3_{B94E239D-59F2-4C37-A929-A8A328BB5991}CONTEXT=0",
+     "V9_STACK_LAYER3_{B94E239D-59F2-4C37-A929-A8A328BB5991}USEDBYPRIMS=FALSE"
+    ],
+    "stream": "Board6/Data",
+    "stack_byte_offset": 5081,
+    "verification": "unique contiguous Board6 stack record; exact bytes and properties"
+   },
+   "id": "NG6013.PcbDoc#86",
+   "category": "层叠信息",
+   "structure": {
+    "order": 3,
+    "name": "Dielectric 2",
+    "material": "Core-038",
+    "dielectric_height": "59.0551mil",
+    "dielectric_constant": "4.300",
+    "loss_tangent": "0.020"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "V9_STACK_LAYER4_ID={3F3EC54A-862D-4E2E-93F5-48F45B9E98E9}|V9_STACK_LAYER4_NAME=Layer 2|V9_STACK_LAYER4_LAYERID=16842751|V9_STACK_LAYER4_USEDBYPRIMS=TRUE|V9_STACK_LAYER4_COPTHICK=1.378mil|V9_STACK_LAYER4_COPPERORIENTATION=1|V9_STACK_LAYER4_COMPONENTPLACEMENT=2",
+   "content": {
+    "order": 4,
+    "properties": {
+     "ID": "{3F3EC54A-862D-4E2E-93F5-48F45B9E98E9}",
+     "NAME": "Layer 2",
+     "LAYERID": "16842751",
+     "USEDBYPRIMS": "TRUE",
+     "COPTHICK": "1.378mil",
+     "COPPERORIENTATION": "1",
+     "COMPONENTPLACEMENT": "2"
+    }
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Layer 2",
+    "field": "V9_STACK_LAYER4_",
+    "context_fields": [
+     "V9_STACK_LAYER4_{B94E239D-59F2-4C37-A929-A8A328BB5991}CONTEXT=0",
+     "V9_STACK_LAYER4_{B94E239D-59F2-4C37-A929-A8A328BB5991}USEDBYPRIMS=FALSE"
+    ],
+    "stream": "Board6/Data",
+    "stack_byte_offset": 5549,
+    "verification": "unique contiguous Board6 stack record; exact bytes and properties"
+   },
+   "id": "NG6013.PcbDoc#87",
+   "category": "层叠信息",
+   "structure": {
+    "order": 4,
+    "name": "Layer 2",
+    "copper_thickness": "1.378mil"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "V9_STACK_LAYER5_ID={D1092453-BE11-439E-8726-51360182F0AB}|V9_STACK_LAYER5_NAME=Bottom Solder Mask|V9_STACK_LAYER5_LAYERID=16973835|V9_STACK_LAYER5_USEDBYPRIMS=TRUE|V9_STACK_LAYER5_DIELTYPE=3|V9_STACK_LAYER5_DIELCONST=3.500|V9_STACK_LAYER5_DIELHEIGHT=0.3937mil|V9_STACK_LAYER5_DIELMATERIAL=Solder Resist|V9_STACK_LAYER5_COVERLAY_EXPANSION=0mil",
+   "content": {
+    "order": 5,
+    "properties": {
+     "ID": "{D1092453-BE11-439E-8726-51360182F0AB}",
+     "NAME": "Bottom Solder Mask",
+     "LAYERID": "16973835",
+     "USEDBYPRIMS": "TRUE",
+     "DIELTYPE": "3",
+     "DIELCONST": "3.500",
+     "DIELHEIGHT": "0.3937mil",
+     "DIELMATERIAL": "Solder Resist",
+     "COVERLAY_EXPANSION": "0mil"
+    }
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Bottom Solder Mask",
+    "field": "V9_STACK_LAYER5_",
+    "context_fields": [
+     "V9_STACK_LAYER5_{B94E239D-59F2-4C37-A929-A8A328BB5991}CONTEXT=0",
+     "V9_STACK_LAYER5_{B94E239D-59F2-4C37-A929-A8A328BB5991}USEDBYPRIMS=FALSE"
+    ],
+    "stream": "Board6/Data",
+    "stack_byte_offset": 5945,
+    "verification": "unique contiguous Board6 stack record; exact bytes and properties"
+   },
+   "id": "NG6013.PcbDoc#88",
+   "category": "层叠信息",
+   "structure": {
+    "order": 5,
+    "name": "Bottom Solder Mask",
+    "material": "Solder Resist",
+    "dielectric_height": "0.3937mil",
+    "dielectric_constant": "3.500"
+   }
+  },
+  {
+   "type": "layer_info",
+   "quote": "V9_STACK_LAYER6_ID={8D88731B-D6B3-4108-ADEC-501B676C30DE}|V9_STACK_LAYER6_NAME=Bottom Paste|V9_STACK_LAYER6_LAYERID=16973833|V9_STACK_LAYER6_USEDBYPRIMS=FALSE",
+   "content": {
+    "order": 6,
+    "properties": {
+     "ID": "{8D88731B-D6B3-4108-ADEC-501B676C30DE}",
+     "NAME": "Bottom Paste",
+     "LAYERID": "16973833",
+     "USEDBYPRIMS": "FALSE"
+    }
+   },
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Bottom Paste",
+    "field": "V9_STACK_LAYER6_",
+    "context_fields": [
+     "V9_STACK_LAYER6_{B94E239D-59F2-4C37-A929-A8A328BB5991}CONTEXT=0",
+     "V9_STACK_LAYER6_{B94E239D-59F2-4C37-A929-A8A328BB5991}USEDBYPRIMS=FALSE"
+    ],
+    "stream": "Board6/Data",
+    "stack_byte_offset": 6424,
+    "verification": "unique contiguous Board6 stack record; exact bytes and properties"
+   },
+   "id": "NG6013.PcbDoc#89",
+   "category": "层叠信息",
+   "structure": {
+    "order": 6,
+    "name": "Bottom Paste"
+   }
+  },
+  {
+   "type": "text",
+   "quote": "PWR",
+   "content": "PWR",
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     124086258,
+     102328968
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 10291,
+    "ansi_match": true,
+    "verification": "Texts6 and WideStrings6 exact literal"
+   },
+   "id": "NG6013.PcbDoc#90",
+   "category": "板上文字",
+   "structure": {
+    "layer_id": 33
+   }
+  },
+  {
+   "type": "text",
+   "quote": "NG6013_R3M2E3",
+   "content": "NG6013_R3M2E3",
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     124759057,
+     106204203
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 10556,
+    "ansi_match": true,
+    "verification": "Texts6 and WideStrings6 exact literal"
+   },
+   "id": "NG6013.PcbDoc#91",
+   "category": "板上文字",
+   "structure": {
+    "layer_id": 33
+   }
+  },
+  {
+   "type": "text",
+   "quote": "RECOVER",
+   "content": "RECOVER",
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     124456681,
+     104742783
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 10831,
+    "ansi_match": true,
+    "verification": "Texts6 and WideStrings6 exact literal"
+   },
+   "id": "NG6013.PcbDoc#92",
+   "category": "板上文字",
+   "structure": {
+    "layer_id": 33
+   }
+  },
+  {
+   "type": "text",
+   "quote": "RST",
+   "content": "RST",
+   "status": "confirmed",
+   "source": {
+    "file": "NG6013.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     127803139,
+     104742782
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 11100,
+    "ansi_match": true,
+    "verification": "Texts6 and WideStrings6 exact literal"
+   },
+   "id": "NG6013.PcbDoc#93",
+   "category": "板上文字",
+   "structure": {
+    "layer_id": 33
+   }
+  }
+ ],
+ "unparsed": [
+  {
+   "file": "NG6013.PcbDoc",
+   "location": {
+    "layer": "Top Assembly",
+    "offset": 0,
+    "stream": "Texts6/Data",
+    "xy": [
+     127455907,
+     107705382
+    ],
+    "unit": "0.0001 mil"
+   },
+   "reason": "AD object visibility unknown"
+  },
+  {
+   "file": "NG6013.PcbDoc",
+   "location": {
+    "layer": "Top Assembly",
+    "offset": 275,
+    "stream": "Texts6/Data",
+    "xy": [
+     123577954,
+     102282153
+    ],
+    "unit": "0.0001 mil"
+   },
+   "reason": "AD object visibility unknown"
+  },
+  {
+   "file": "NG6013.PcbDoc",
+   "location": {
+    "layer": "Top Assembly",
+    "offset": 550,
+    "stream": "Texts6/Data",
+    "xy": [
+     123282679,
+     104545933
+    ],
+    "unit": "0.0001 mil"
+   },
+   "reason": "AD object visibility unknown"
+  },
+  {
+   "file": "NG6013.PcbDoc",
+   "location": {
+    "layer": "Top Assembly",
+    "offset": 825,
+    "stream": "Texts6/Data",
+    "xy": [
+     125743309,
+     102675854
+    ],
+    "unit": "0.0001 mil"
+   },
+   "reason": "AD object visibility unknown"
+  },
+  {
+   "file": "NG6013.PcbDoc",
+   "location": {
+    "layer": "Top Assembly",
+    "offset": 1100,
+    "stream": "Texts6/Data",
+    "xy": [
+     128696065,
+     104644358
+    ],
+    "unit": "0.0001 mil"
+   },
+   "reason": "AD object visibility unknown"
+  },
+  {
+   "file": "NG6013.PcbDoc",
+   "location": {
+    "layer": "Bottom Assembly",
+    "offset": 7268,
+    "stream": "Texts6/Data",
+    "xy": [
+     125742581,
+     107503057
+    ],
+    "unit": "0.0001 mil"
+   },
+   "reason": "AD object visibility unknown"
+  },
+  {
+   "file": "NG6013.PcbDoc",
+   "location": {
+    "layer": "Bottom Assembly",
+    "offset": 7543,
+    "stream": "Texts6/Data",
+    "xy": [
+     123676379,
+     102872705
+    ],
+    "unit": "0.0001 mil"
+   },
+   "reason": "AD object visibility unknown"
+  },
+  {
+   "file": "NG6013.PcbDoc",
+   "location": {
+    "layer": "Bottom Assembly",
+    "offset": 7818,
+    "stream": "Texts6/Data",
+    "xy": [
+     123381104,
+     103561681
+    ],
+    "unit": "0.0001 mil"
+   },
+   "reason": "AD object visibility unknown"
+  },
+  {
+   "file": "NG6013.PcbDoc",
+   "location": {
+    "layer": "Bottom Assembly",
+    "offset": 8093,
+    "stream": "Texts6/Data",
+    "xy": [
+     126137009,
+     103561681
+    ],
+    "unit": "0.0001 mil"
+   },
+   "reason": "AD object visibility unknown"
+  },
+  {
+   "file": "NG6013.PcbDoc",
+   "location": {
+    "layer": "Bottom Assembly",
+    "offset": 8368,
+    "stream": "Texts6/Data",
+    "xy": [
+     124857482,
+     103561681
+    ],
+    "unit": "0.0001 mil"
+   },
+   "reason": "AD object visibility unknown"
+  },
+  {
+   "file": "NG6013.PcbDoc",
+   "location": {
+    "layer": "Bottom Assembly",
+    "offset": 8643,
+    "stream": "Texts6/Data",
+    "xy": [
+     125546458,
+     103266405
+    ],
+    "unit": "0.0001 mil"
+   },
+   "reason": "AD object visibility unknown"
+  },
+  {
+   "file": "NG6013.PcbDoc",
+   "location": {
+    "layer": "Bottom Assembly",
+    "offset": 8918,
+    "stream": "Texts6/Data",
+    "xy": [
+     127121261,
+     102479004
+    ],
+    "unit": "0.0001 mil"
+   },
+   "reason": "AD object visibility unknown"
+  },
+  {
+   "file": "NG6013.PcbDoc",
+   "location": {
+    "layer": "Bottom Assembly",
+    "offset": 9193,
+    "stream": "Texts6/Data",
+    "xy": [
+     125152757,
+     102479004
+    ],
+    "unit": "0.0001 mil"
+   },
+   "reason": "AD object visibility unknown"
+  },
+  {
+   "file": "NG6013.PcbDoc",
+   "location": {
+    "layer": "Bottom Assembly",
+    "offset": 9468,
+    "stream": "Texts6/Data",
+    "xy": [
+     126235435,
+     102203384
+    ],
+    "unit": "0.0001 mil"
+   },
+   "reason": "AD object visibility unknown"
+  },
+  {
+   "file": "NG6013.PcbDoc",
+   "location": {
+    "layer": "Bottom Assembly",
+    "offset": 9741,
+    "stream": "Texts6/Data",
+    "xy": [
+     124857482,
+     104152232
+    ],
+    "unit": "0.0001 mil"
+   },
+   "reason": "AD object visibility unknown"
+  },
+  {
+   "file": "NG6013.PcbDoc",
+   "location": {
+    "layer": "Bottom Assembly",
+    "offset": 10016,
+    "stream": "Texts6/Data",
+    "xy": [
+     126924411,
+     103364831
+    ],
+    "unit": "0.0001 mil"
+   },
+   "reason": "AD object visibility unknown"
+  }
+ ]
+}

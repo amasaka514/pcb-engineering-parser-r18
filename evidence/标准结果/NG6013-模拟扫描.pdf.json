@@ -1,0 +1,3258 @@
+{
+ "file": "NG6013-模拟扫描.pdf",
+ "items": [
+  {
+   "id": "NG6013-模拟扫描.pdf#1",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     95.48891194661458,
+     4.651041666666667,
+     102.27923583984375,
+     12.684659322102865
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#2",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     256.3346761067708,
+     4.228219668070476,
+     263.5493977864583,
+     13.10748036702474
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#3",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     418.45361328125,
+     5.073863347371419,
+     424.3951822916667,
+     10.9933713277181
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#4",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     578.875,
+     4.651041666666667,
+     586.0897216796875,
+     12.261837005615234
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#5",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     739.29638671875,
+     3.3825756708780923,
+     748.2086588541666,
+     13.53030268351237
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#6",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     549.1673583984375,
+     44.81912740071615,
+     632.3487955729166,
+     53.27556864420573
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "FABRICATIONNOTES:",
+   "content": "FABRICATIONNOTES:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#7",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     237.66129557291666,
+     55.389678955078125,
+     315.3256022135417,
+     66.38304646809895
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Layer 1 (Scale 5:2)",
+   "content": "Layer 1 (Scale 5:2)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#8",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     549.1673583984375,
+     62.154825846354164,
+     706.617919921875,
+     70.61126708984375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "FabricateperIPC-6011&IPC-6012CLASS2",
+   "content": "FabricateperIPC-6011&IPC-6012CLASS2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#9",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     548.3185628255209,
+     70.18844604492188,
+     662.9052327473959,
+     80.33617146809895
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Inspect perIPC-A-600 CLASS2",
+   "content": "Inspect perIPC-A-600 CLASS2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#10",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     549.1673583984375,
+     79.91335042317708,
+     623.0120849609375,
+     88.36979166666667
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "TestperIPC-TM-650",
+   "content": "TestperIPC-TM-650",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#11",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     548.7429606119791,
+     95.98058064778645,
+     643.8074544270834,
+     105.70548502604167
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "*PCBhas2copperlayers",
+   "content": "*PCBhas2copperlayers",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#12",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     548.3185628255209,
+     104.43702189127605,
+     777.0675455729166,
+     114.58474731445312
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "*Copperthicknessesarefinished andincludebasefoilplusCu",
+   "content": "*Copperthicknessesarefinished andincludebasefoilplusCu",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#13",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     549.5917561848959,
+     114.58474731445312,
+     636.1683349609375,
+     123.0411885579427
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "platingonplatedlayers.",
+   "content": "platingonplatedlayers.",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#14",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     549.1673583984375,
+     122.61836751302083,
+     660.35888671875,
+     131.0748087565104
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "*PCBthickness:63mil+/-3mil",
+   "content": "*PCBthickness:63mil+/-3mil",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#15",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     547.8941650390625,
+     130.22916666666666,
+     675.6370849609375,
+     140.37689208984375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "*Min.tracewidth/clearance:5/5mil",
+   "content": "*Min.tracewidth/clearance:5/5mil",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#16",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     547.8941650390625,
+     138.68559773763022,
+     665.8760172526041,
+     149.25615437825522
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "*Min.hole drill/ring: 10mil/20mil",
+   "content": "*Min.hole drill/ring: 10mil/20mil",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#17",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     547.4697672526041,
+     147.14203898111978,
+     780.4627278645834,
+     158.55823771158853
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "*Soldermaskgangrelief isallowedforpadsinsamefootprint,if",
+   "content": "*Soldermaskgangrelief isallowedforpadsinsamefootprint,if",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#18",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     548.7429606119791,
+     156.02130126953125,
+     615.79736328125,
+     166.59184773763022
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "footprintisNSMD.",
+   "content": "footprintisNSMD.",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#19",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     547.4697672526041,
+     164.05492146809897,
+     736.75,
+     175.47111002604166
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "*Silkscreen,non-conductive epoxy ink,color:white",
+   "content": "*Silkscreen,non-conductive epoxy ink,color:white",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#20",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     547.0453694661459,
+     172.5113525390625,
+     773.2479654947916,
+     184.35038248697916
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "*Remove slikscreen asneeded topreventinkonanyexposed",
+   "content": "*Remove slikscreen asneeded topreventinkonanyexposed",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#21",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     549.1673583984375,
+     183.92755126953125,
+     576.32861328125,
+     192.38399251302084
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "copper",
+   "content": "copper",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#22",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     548.7429606119791,
+     191.5383504231771,
+     628.1048583984375,
+     199.99479166666666
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "*Surfacefinish:ENIG",
+   "content": "*Surfacefinish:ENIG",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#23",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     547.8941650390625,
+     199.1491495768229,
+     704.4960123697916,
+     209.296875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "*Hole dimensions are finished size,+/-3mil",
+   "content": "*Hole dimensions are finished size,+/-3mil",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#24",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     548.3185628255209,
+     208.45123291015625,
+     709.164306640625,
+     218.1761271158854
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "*Linearboarddimensiontolerance:+/-10mil",
+   "content": "*Linearboarddimensiontolerance:+/-10mil",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#25",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     547.4697672526041,
+     216.06201171875,
+     781.3115234375,
+     227.90104166666666
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "*Bow,twist,warpnottoexceed0.75%ofgreatestdiagonalspan",
+   "content": "*Bow,twist,warpnottoexceed0.75%ofgreatestdiagonalspan",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#26",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     6.790322621663411,
+     223.67281087239584,
+     11.883064270019531,
+     230.86079915364584
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#27",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     547.8941650390625,
+     224.9412841796875,
+     766.4576822916666,
+     235.93465169270834
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "*PCBshall beULRecognizedprintedwiringboard(ZPMV2),",
+   "content": "*PCBshall beULRecognizedprintedwiringboard(ZPMV2),",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#28",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     830.5413411458334,
+     223.67281087239584,
+     836.0585123697916,
+     230.86079915364584
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#29",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     549.1673583984375,
+     235.0890096028646,
+     674.788330078125,
+     243.54545084635416
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "minimumflammabilityrating94V-0",
+   "content": "minimumflammabilityrating94V-0",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#30",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     548.3185628255209,
+     242.2769775390625,
+     784.2822265625,
+     252.8475341796875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "*PCBshall be marked withfabricator company or trade name,UL",
+   "content": "*PCBshall be marked withfabricator company or trade name,UL",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#31",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     548.7429606119791,
+     251.57906087239584,
+     752.8770345052084,
+     261.30397542317706
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "mark,anddatecodeusinglegendinkonsecondaryside",
+   "content": "mark,anddatecodeusinglegendinkonsecondaryside",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#32",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     548.7429606119791,
+     260.4583333333333,
+     773.2479654947916,
+     270.1832275390625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "* All PCBs shall be electrically tested for opens and shorts per",
+   "content": "* All PCBs shall be electrically tested for opens and shorts per",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#33",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     548.3185628255209,
+     267.64630126953125,
+     753.725830078125,
+     279.90814208984375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "gerber.Testmarking shall bemarkedonsecondard side.",
+   "content": "gerber.Testmarking shall bemarkedonsecondard side.",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#34",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     233.4173380533854,
+     303.16335042317706,
+     311.0816650390625,
+     314.15671793619794
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Layer 2(Scale5:2)",
+   "content": "Layer 2(Scale5:2)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#35",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     6.790322621663411,
+     363.6268717447917,
+     11.458669026692709,
+     369.9691975911458
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#36",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     830.116943359375,
+     362.78125,
+     836.4828287760416,
+     371.6604817708333
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#37",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     662.4808349609375,
+     506.1178792317708,
+     792.7701822916666,
+     542.0577392578125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "LUXonis",
+   "content": "LUXonis",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#38",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     830.5413411458334,
+     504.0037841796875,
+     835.6341145833334,
+     509.9232991536458
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#39",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     487.6300455729167,
+     509.9232991536458,
+     505.8790283203125,
+     518.8025309244791
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Title:",
+   "content": "Title:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#40",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     510.1230061848958,
+     509.9232991536458,
+     545.7721761067709,
+     518.8025309244791
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "NG6013",
+   "content": "NG6013",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#41",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     486.3568522135417,
+     526.8361409505209,
+     518.6108805338541,
+     537.8295491536459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Number:",
+   "content": "Number:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#42",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     570.3870849609375,
+     526.8361409505209,
+     605.1875,
+     537.8295491536459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Revision:",
+   "content": "Revision:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#43",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     604.3387044270834,
+     523.8764241536459,
+     627.2560628255209,
+     532.7556559244791
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "R3M2",
+   "content": "R3M2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#44",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     603.914306640625,
+     532.3328450520834,
+     616.2217610677084,
+     540.7892659505209
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E3",
+   "content": "E3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#45",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     487.2056477864583,
+     545.8631591796875,
+     545.7721761067709,
+     554.319580078125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Date:03/08/2022",
+   "content": "Date:03/08/2022",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#46",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     558.9284261067709,
+     545.8631591796875,
+     610.7046305338541,
+     554.319580078125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Sheet:1of3",
+   "content": "Sheet:1of3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#47",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     630.226806640625,
+     546.2859700520834,
+     721.04736328125,
+     553.0511067708334
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "PROPRIETARYAND CONFIDENTIAL",
+   "content": "PROPRIETARYAND CONFIDENTIAL",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#48",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     630.226806640625,
+     558.5478108723959,
+     822.9022623697916,
+     565.3129475911459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "THEINFORMATIONCONTAINEDINTHISDRAWINGISTHESOLEPROPERTY",
+   "content": "THEINFORMATIONCONTAINEDINTHISDRAWINGISTHESOLEPROPERTY",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#49",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     487.6300455729167,
+     564.4673258463541,
+     575.0554606119791,
+     572.9237467447916
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Drawnby:NejcGostincar",
+   "content": "Drawnby:NejcGostincar",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#50",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     630.226806640625,
+     564.89013671875,
+     819.0826822916666,
+     571.6552734375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "OFLUXONISHOLDINGCORPORATION.ANYREPRODUCTIONINPARTOR",
+   "content": "OFLUXONISHOLDINGCORPORATION.ANYREPRODUCTIONINPARTOR",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#51",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     629.8024088541666,
+     570.8096516927084,
+     802.9556477864584,
+     577.5747884114584
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "ASAWHOLEWITHOUTTHEWRITTENPERMISSIONISPROHIBITED.",
+   "content": "ASAWHOLEWITHOUTTHEWRITTENPERMISSIONISPROHIBITED.",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#52",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     95.06451416015625,
+     581.8030192057291,
+     102.27923583984375,
+     590.2594401041666
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#53",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     256.3346761067708,
+     581.8030192057291,
+     263.5493977864583,
+     590.2594401041666
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#54",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     578.0262044270834,
+     581.3802083333334,
+     586.9385172526041,
+     591.1051025390625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#55",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 1,
+    "bbox": [
+     739.29638671875,
+     580.9573567708334,
+     748.2086588541666,
+     591.1051025390625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#56",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     94.64012654622395,
+     3.3825756708780923,
+     103.5524190266927,
+     13.953125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#57",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     255.48588053385416,
+     2.959753672281901,
+     264.398193359375,
+     13.953125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#58",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     416.7560628255208,
+     3.3825756708780923,
+     426.0927327473958,
+     13.53030268351237
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#59",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     577.601806640625,
+     3.3825756708780923,
+     586.9385172526041,
+     13.53030268351237
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#60",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     738.8719889322916,
+     2.959753672281901,
+     748.2086588541666,
+     13.953125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#61",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     5.517136891682942,
+     223.25,
+     12.731854756673178,
+     232.1292521158854
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#62",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     166.36290486653647,
+     220.71305338541666,
+     247.4223836263021,
+     232.1292521158854
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Layer Stack Legend",
+   "content": "Layer Stack Legend",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#63",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     829.6925455729166,
+     223.25,
+     836.9072265625,
+     232.1292521158854
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#64",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     416.7560628255208,
+     232.1292521158854,
+     443.4929606119792,
+     245.23673502604166
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Layer",
+   "content": "Layer",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#65",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     517.7620849609375,
+     231.7064412434896,
+     561.8992106119791,
+     244.3910929361979
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Thickness",
+   "content": "Thickness",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#66",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     614.5242106119791,
+     232.55208333333334,
+     637.4415283203125,
+     244.81392415364584
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Type",
+   "content": "Type",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#67",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     679.4566650390625,
+     232.1292521158854,
+     725.7157389322916,
+     243.54545084635416
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Gerber Df",
+   "content": "Gerber Df",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#68",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     739.7207845052084,
+     232.55208333333334,
+     753.3014322916666,
+     243.12261962890625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Dk",
+   "content": "Dk",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#69",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     416.7560628255208,
+     246.92801920572916,
+     499.0887044270833,
+     258.34421793619794
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "TopSolderMask",
+   "content": "TopSolderMask",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#70",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     518.6108805338541,
+     246.50520833333334,
+     604.7631022135416,
+     257.92138671875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "0.39mil(0.010mm)",
+   "content": "0.39mil(0.010mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#71",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     614.9486083984375,
+     246.50520833333334,
+     702.7984212239584,
+     257.4985758463542
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "SolderMaskGTS",
+   "content": "SolderMaskGTS",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#72",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     738.8719889322916,
+     245.6595662434896,
+     757.1210123697916,
+     258.76702880859375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3,5",
+   "content": "3,5",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#73",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     415.4828694661458,
+     260.03550211588544,
+     450.2832845052083,
+     272.72015380859375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Layer 1",
+   "content": "Layer 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#74",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     518.6108805338541,
+     260.8811442057292,
+     593.304443359375,
+     272.29734293619794
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1.38mil(0.035mm)",
+   "content": "1.38mil(0.035mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#75",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     614.0998128255209,
+     260.03550211588544,
+     642.5342610677084,
+     272.29734293619794
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Signal",
+   "content": "Signal",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#76",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     679.4566650390625,
+     260.4583333333333,
+     699.4032389322916,
+     271.87451171875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GTL",
+   "content": "GTL",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#77",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     519.4596761067709,
+     304.0089925130208,
+     659.9344889322916,
+     315.84800211588544
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "59.06mil(1.500mm)Dielectric",
+   "content": "59.06mil(1.500mm)Dielectric",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#78",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     713.8326822916666,
+     304.4318033854167,
+     757.1210123697916,
+     316.2708333333333
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "0,02 4,3",
+   "content": "0,02 4,3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#79",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     417.6048583984375,
+     352.6335042317708,
+     449.85888671875,
+     363.2040608723958
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Layer 2",
+   "content": "Layer 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#80",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     518.1864827473959,
+     351.3650309244792,
+     592.4556477864584,
+     363.6268717447917
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "1.38mil(0.035mm)",
+   "content": "1.38mil(0.035mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#81",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     614.9486083984375,
+     351.7878824869792,
+     642.5342610677084,
+     364.0497233072917
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Signal",
+   "content": "Signal",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#82",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     679.4566650390625,
+     351.7878824869792,
+     699.4032389322916,
+     362.78125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GBL",
+   "content": "GBL",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#83",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     5.517136891682942,
+     362.78125,
+     12.731854756673178,
+     371.6604817708333
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#84",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     738.023193359375,
+     364.4725341796875,
+     758.3941243489584,
+     379.2712809244792
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3,5",
+   "content": "3,5",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#85",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     829.2681477864584,
+     361.9355875651042,
+     837.3316243489584,
+     372.928955078125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#86",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     416.7560628255208,
+     366.5866292317708,
+     603.914306640625,
+     377.5799967447917
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "BottomSolderMask0.39mil(0.010mm)",
+   "content": "BottomSolderMask0.39mil(0.010mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#87",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     616.2217610677084,
+     367.0094401041667,
+     702.3740234375,
+     376.734375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "SolderMaskGBS",
+   "content": "SolderMaskGBS",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#88",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     415.0584716796875,
+     379.2712809244792,
+     558.9284261067709,
+     391.1103108723958
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Totalthickness:62.60mil(1.590mm)",
+   "content": "Totalthickness:62.60mil(1.590mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#89",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     165.93850708007812,
+     479.0572916666667,
+     208.3780314127604,
+     489.2049967447917
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Drill Table",
+   "content": "Drill Table",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#90",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     168.4848836263021,
+     489.6278483072917,
+     205.8316446940104,
+     501.0440266927083
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Symbol",
+   "content": "Symbol",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#91",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     200.31451416015625,
+     490.0506591796875,
+     232.9929402669271,
+     500.1983642578125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Count",
+   "content": "Count",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#92",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     243.60282389322916,
+     490.0506591796875,
+     285.61794026692706,
+     500.1983642578125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Hole Size",
+   "content": "Hole Size",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#93",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     328.0574544270833,
+     489.6278483072917,
+     357.76513671875,
+     499.7755533854167
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Plated",
+   "content": "Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#94",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     359.8870849609375,
+     490.0506591796875,
+     424.3951822916667,
+     499.7755533854167
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "HoleTolerance",
+   "content": "HoleTolerance",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#95",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     204.98286946614584,
+     501.8896484375,
+     218.13911946614584,
+     512.8830159505209
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "34",
+   "content": "34",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#96",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     244.45161946614584,
+     501.8896484375,
+     319.14516194661456,
+     512.8830159505209
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "7.99mil(0.203mm)",
+   "content": "7.99mil(0.203mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#97",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     328.0574544270833,
+     501.8896484375,
+     356.491943359375,
+     512.460205078125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Plated",
+   "content": "Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#98",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     829.6925455729166,
+     503.1581217447917,
+     836.4828287760416,
+     511.1917317708333
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#99",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     487.2056477864583,
+     509.9232991536458,
+     508.4254150390625,
+     518.8025309244791
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Title:",
+   "content": "Title:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#100",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     509.6986083984375,
+     509.9232991536458,
+     545.3477783203125,
+     518.8025309244791
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "NG6013",
+   "content": "NG6013",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#101",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     244.87601725260416,
+     514.5743408203125,
+     323.3891194661458,
+     525.5677083333334
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "23.62mil(0.600mm)",
+   "content": "23.62mil(0.600mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#102",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     328.0574544270833,
+     514.1514892578125,
+     356.491943359375,
+     524.7220458984375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Plated",
+   "content": "Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#103",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     666.7248128255209,
+     511.1917317708333,
+     698.9788411458334,
+     536.98388671875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "L",
+   "content": "L",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#104",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     205.40726725260416,
+     515.4199625651041,
+     212.6219685872396,
+     524.7220458984375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#105",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     740.569580078125,
+     513.3058675130209,
+     787.6774088541666,
+     531.0643717447916
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "onis",
+   "content": "onis",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#106",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     205.40726725260416,
+     527.2589925130209,
+     218.13911946614584,
+     538.2523600260416
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "12",
+   "content": "12",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#107",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     244.45161946614584,
+     527.2589925130209,
+     323.3891194661458,
+     538.2523600260416
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "39.37mil(1.000mm)",
+   "content": "39.37mil(1.000mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#108",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     328.0574544270833,
+     527.2589925130209,
+     356.491943359375,
+     537.8295491536459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Plated",
+   "content": "Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#109",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     486.3568522135417,
+     526.8361409505209,
+     518.6108805338541,
+     537.8295491536459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Number:",
+   "content": "Number:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#110",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     569.9626871744791,
+     525.1448567708334,
+     608.1582845052084,
+     539.9436442057291
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Revision:",
+   "content": "Revision:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#111",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     603.914306640625,
+     523.8764241536459,
+     627.2560628255209,
+     532.7556559244791
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "R3M2",
+   "content": "R3M2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#112",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     603.0655110677084,
+     532.3328450520834,
+     616.2217610677084,
+     540.7892659505209
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E3",
+   "content": "E3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#113",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     205.40726725260416,
+     538.6751708984375,
+     239.78326416015625,
+     548.8229166666666
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "50 Total",
+   "content": "50 Total",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#114",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     487.2056477864583,
+     545.8631591796875,
+     545.3477783203125,
+     554.319580078125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Date:03/08/2022",
+   "content": "Date:03/08/2022",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#115",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     558.9284261067709,
+     545.4403076171875,
+     611.1290283203125,
+     555.1652425130209
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Sheet:2of 3",
+   "content": "Sheet:2of 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#116",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     630.226806640625,
+     546.7087809244791,
+     720.6229654947916,
+     553.4739583333334
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "PROPRIETARYANDCONFIDENTIAL",
+   "content": "PROPRIETARYANDCONFIDENTIAL",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#117",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     630.226806640625,
+     558.125,
+     822.053466796875,
+     564.89013671875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "THEINFORMATIONCONTAINEDINTHISDRAWINGISTHESOLEPROPERTY",
+   "content": "THEINFORMATIONCONTAINEDINTHISDRAWINGISTHESOLEPROPERTY",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#118",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     488.054443359375,
+     564.4673258463541,
+     574.2066650390625,
+     572.9237467447916
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Drawnby:NejcGostincar",
+   "content": "Drawnby:NejcGostincar",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#119",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     629.8024088541666,
+     564.0444742838541,
+     819.0826822916666,
+     572.078125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "OFLUXONISHOLDINGCORPORATION.ANYREPRODUCTIONINPARTOR",
+   "content": "OFLUXONISHOLDINGCORPORATION.ANYREPRODUCTIONINPARTOR",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#120",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     629.8024088541666,
+     570.3868408203125,
+     802.53125,
+     577.1519775390625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "ASAWHOLEWITHOUTTHEWRITTENPERMISSIONISPROHIBITED.",
+   "content": "ASAWHOLEWITHOUTTHEWRITTENPERMISSIONISPROHIBITED.",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#121",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     94.64012654622395,
+     580.9573567708334,
+     103.5524190266927,
+     591.5279134114584
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#122",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     255.9102783203125,
+     580.9573567708334,
+     264.398193359375,
+     591.5279134114584
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#123",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     417.1804606119792,
+     581.3802083333334,
+     425.6683349609375,
+     591.1051025390625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#124",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     577.601806640625,
+     580.9573567708334,
+     586.9385172526041,
+     591.1051025390625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#125",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     739.7207845052084,
+     580.9573567708334,
+     748.2086588541666,
+     591.1051025390625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#126",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 2,
+    "bbox": [
+     165.66666666666666,
+     488.6666666666667,
+     426.6666666666667,
+     549.6666666666666
+    ],
+    "unit": "pt",
+    "symbol_images": [
+     {
+      "row": 2,
+      "column": 1,
+      "bbox": [
+       167.0,
+       501.6666666666667,
+       202.33333333333334,
+       513.0
+      ],
+      "png": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAiCAIAAAA4SNvBAAAHfElEQVR4nO1aXUgUbRt+nplnnmdmdl2LOir0UOkssE5Ewg40CjIkI4myIO0HOgmi8w4iCEJTRMmypL8lCOmkP+xAIaIfKFQIwlYiBD2x2p3dnXlm5pmP9voYgo/v1ffoZYf3PlpXHXavue77uu7rGTo/P6+UopSS/1NKKcMwgiBQSqVSKc/zisVibW2t7/ucc6WUlDKKIq1SlFLf9ymlnHNN03zfD4KAVkrXdVzEsizP8/RKua7LGCNVW2t/dE3TpJSMMV3Xi8Ui57ympqZQKAAO4MI5D4LA8zzOuW3brut6ngc0DcPQNC2qlK7ruB9BEOC1pmmkmmvtT6+UAsuiKGKMFYtFpdTGjRtt2waDoijyfR8EpJSWy2VKqRBC13WlVBiGQNbzPLDS933GGKVUSmkYBkk2fFEUEUIopWEYappmmmYURT9+/PA87zd7K63nui4hxDRN0CqKIvQppVTTNMYY51wI4fs+rsk5J4SElSLJho8xhk7Udb1cLpumKaXMZDIgjuu6uq4LIUDPKIoopXj9JzcxBDENKaUA1zAMpRRJPPsgHVEUCSHy+Xw2m11dXS2VSpZlgUS6rvu+H4YhEEFv4h3Qs1gsTk5OxiqhKoVbQqq56JrKGw94NK9SaufOnbZtnz17tqOjo6amBhIcBIFhGOAp/gxNurKy8ujRo4mJCcMwpqenMRBjVnLOq7p/1yUdhBC0HubghQsX6uvr37x5s3///mw26zhOFEX4M3gU4OI4zsDAwKFDh3K53ObNmy9fvgzRiKIIemIYhpSSVHOtDV/MrDAM0XGdnZ3Ly8u9vb3Dw8OvX7/u7Oy8f/9+FEXFYhH+xnXdoaGhPXv2fP/+fXx8vK2tzbbtpqamdDpdKpXQ0eB7VZu+dcHneR5jDB1nmqbv+0KIkydPjo2NNTY29vf3j46OzszM7Nq16+nTp8vLyyMjI21tbYuLi9lsdmBgYMuWLePj46dOndqwYQMmKSCLbwZJvPLC1hFCHMdJpVKEkM7Ozi9fvszPz2ua1tDQcPPmzYmJiVevXu3du3dhYWFycvLq1at1dXWO48zMzIRh2Nra6jgO7gRjDPMOZogkWzqwXWDwhWFIKbVtu1gsPnjw4MOHD0NDQ3Ahuq7jt0II+Bv815EjR44ePXrgwAHcAzgbyJGu61LKv1atqmef7/uGYeCbp1Ip3/cdx2GMdXd3z87Ofvr0yTAM0zTRhgDRNM1SqUQpnZqaKhQK+/bt+98FA6tb8psXHMEXLpVKtbW1lmVBQ0+fPj0+Ph4EAbYOvA9QTNNUSo2NjV28eBGriOd5GHagG7hMqrzWZVx0XUc0YNv26uoq1IMQ0tXV9e7du7dv38KCwK/EhvnJkyeFQqGlpUXTtCAIYp3Fa0Qyyd86/vzOUspUKoUgIKwsG5lMZmlpiVIKUaaUMsaCIGCMLS0t1dbWQiJiL42dBCkOXpNkwxeHdFJKLB5gomVZL168SKVSBw8elFK6rmvbNgDinJfL5b6+vnw+//nz59imxFzDFbACk8SzD+ik02mkTBhknueNjIycP38emYoQIgxDxDCUUsuyhBCHDx++du2aYRiw04AMeUwccJFkwyeltG0b80tKiZmladrLly9ramqam5vR13A/lmWBU/jx2LFj3759e//+fcw+NDJkNw5QkwwfCIK0CsEUcoEbN26cOXMGEswYy+fzg4ODzc3Nt27dQgoNgPr6+u7cuRNHp/CGiKD/bOckNy/iYiGEZVmlUsm27WfPnum63tLSYpqm4zjYcFdWVi5dujQ3N9fe3n7v3j3Mta6uro8fP87OzopKIWjB7IOXJMneOoIggKGLv2oYhj09PX19fdu3b3/8+PHt27dbW1t7e3vr6uqEEJ7n5XK5/v7+r1+/dnd3Hz9+fHJycmpq6vr16+l0GvMR7INAVzUB12YfEAG+YM309HS5XF5YWOjo6FhcXLx79+6VK1fq6+tt24b1a2xsHB4eHhwcnJub2717dz6fz+Vyi4uLpVIJGoJlo9qpty72wYigE+HX2traXNdtb2/v6enZtm2b67p/aijcHK6plJqbm3v48OHz588bGhqy2WwQBJxz7NFIrqoaxHUdVHqeB98HDWlqajp37tzWrVtxJhnPR9DTMAwACqLt2LGjoaHhxIkTo6OjUspNmzYVCgXXdYUQSBKr2ruszT5KKfZTbGZKqUwm8/Pnz0wmg4HIOZdSIlLFIAP7IBFxRq3rOpDFMI3zG5J44wLXRgixbduyLKR+juOgoxETwBvjoYP/XlrThBCADyeTv3794pxblgXLUtWi8TfSZsuysNIWCoX4vCKdTnPOQSK8g4cR0uk0HttgjLmuC9riPBNRK84teaXQ8slXXhzupFIpiK9SynEcpAYIPuGT42dcQFuoRPx4gu/78N5ANk5uEr60IQTNZDJIPZFHmaYJncWPnHMIiFIK9rhcLoObeCDIqhSif4RgOB0miT9pA00QMqMxsfnKStSOZLRcLuPBAU3T0KoIYAAcNAeAYiwmYPD97rDZ2dl4sf23/m5VfWT0z9ZvV5GMPiL/RP0HxKutqsLzWG8AAAAASUVORK5CYII=",
+      "rejected_ocr": []
+     },
+     {
+      "row": 3,
+      "column": 1,
+      "bbox": [
+       167.0,
+       514.3333333333334,
+       202.33333333333334,
+       525.6666666666666
+      ],
+      "png": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAiCAIAAAA4SNvBAAAEOklEQVR4nO1Zu07rWBQ972M7CSlS0vMJNHwBJR0lfwA/QMEXUF7R8CU0lClpaJGgoQLi2I7PezQsXSu6Mwl3iEaaeLKKyI9jK15ee6+9t+nd3Z3W2ntPKSU7/EMwKWUIgTG2cgVjIQQsSykJIZxza9bTn6+B/sTyKcB7zxjjnKeUyDZDfLkipZRlmTEmxpjnedM0QogY45onx6mUEqX0r8u891mWxRgXi0We5yEE0mP6vPdSSugO2smyDCSSFfhFcdhIKcUYtdYpJeccIQTbZJuxMgY7INaUUoSQ2WymlKqqCk++Crhw+UiMkVJaFEVVVYwx3A3yJNuMr9UnhGiaJsuyPM+11rPZ7Pz8fG9vT0r5t+tTSoyxjkfEb4yxLMsfP34MBoO2bVNKSilrrTFmjYr/+/j6ryNaKaV1XYOX5+fnq6sr7/2aSwghUBycxzl3fX1NCDHGKKUopc65lBLSAul37uOcd7uMMe/94eHhmkugOMiQMeacM8Y0TeOcK4qCUto0DWMsz3NrLem988I9pJTOOUqplHJNzqJLpxhj2E0p5XkupYwxGmPgvNvO3W/RhxIP5QXnHJkLqtRav7y8zOfzEEIXknBnRO7+/v54PMYuqsUYo1IqhACF9t86VmEwGJRleXt7+/DwMJlMrLXe+zzPY4zg+v39/fj4+OzsbDgcGmNIH/F9+j4+PobD4WQyOTk5OT09FUIgxp1z+L25uUHALhaLra6NN6r7VmE0GiGElVJov9DYcc4Rwmj1hsPhsvP0DN9Xn/ceuZ9zjh62q1dwEL1dWZYxxr4y+H31Mca01kKIEIIQgjFmjIEvc86ttd1xeAXpI75Pn/uMUOec9x5eLIRIKVlrU0qc826+0gmzf9hIfeTzF+IKIWRZ1tXYXeUMI97q1mJT+hCGGAvCEKAvYwyaCqQ855xSanlGAEl2mRGcdhRzzrc9qH+r54WNovrVWi8WCzy5+vTc19fXp6cnxhjyHfoT7/3b29ve3l4IQWuNYtsYo7XGsAAvA4Nu0m/6IEBswBzQctR13bbtdDp9fHyEEhHIxhgppTHm4OAALBNCpJRFUTjnrLVSSlwOm+4zfXhCpRTCcz6fo8prmmY0Gl1cXCAJWmtRwWitEblt24Kvpmk451VVQWiIfVSI254Tv859nHMQB2oGgwFKZaVUXdewBfRk0JS1FsGO6TRjf35O8d6Px+PlNIpA7r/6IBP0EihW/CcopZg5g03IDfmxG82DSnwVms/nqGzqui6KwnuPu5F+0wfirLUoksuy9N5fXl62bdtNWSA0WCrcufNZvAAYSFVVMBOMXbtIJ1sLen9/v+qTGBBjxFweLBBCptMpvpY1TYMeA8Mo5D5cAg+BMMFmCOHo6AjLkChxh63u576mb4d/pevYYUffptipbyPs6NsIO/o2wo6+jbCjbzOgT9jwJuT/ij8ArWZdnVjNB64AAAAASUVORK5CYII=",
+      "rejected_ocr": [
+       "回"
+      ]
+     },
+     {
+      "row": 4,
+      "column": 1,
+      "bbox": [
+       167.0,
+       527.0,
+       202.33333333333334,
+       538.3333333333334
+      ],
+      "png": "iVBORw0KGgoAAAANSUhEUgAAAGoAAAAiCAIAAAA4SNvBAAADQUlEQVR4nO1a226jMBT08Q1IoO2n9AP62H/vQ5+q/kcqldaAjY9Xyexa0e6GNButKhDzgBKwSTyc6xh6fX211nrvmVmsuBCambuuk1IqpS6dvEIbY4ZhMMaM47jScSkkMyulJriLMSqlpJQhBK21lPspE3ckIhyJiJlTSlJKIsJEKWWMUWtNRAt4YPLsCGNMjHEcR601QqSUMqVEJ8AHpANwRgjBzLhD13VN0zjn+r6v61rMHPrsiBCCtRZGJKV0zj08PHwl1RARZoG+zWbz/Pxc1/Vut6uqyhjz/v4OcxYLpq8oimEYsM6+7733IYSXl5eU0qkpzAyjA30xxmEYHh8fU0p935dlyczeezwVsXjrU0oRUdd12+02hHBzcwMXFieQLx17tPdeSlkURQgBrCHdxxjFgunbD9I6hGCM8d475+IBdLCvU9zlq/iqlCqKwnuPJ4F4OmviLqAvhBBjLMsyxljXtXMOn8XfkGMiTCznX6QOpHLwKOaP82EbBQciIKisqiqEMDEehU4OfzkIgkRrLYLj3D33S/SllLBOpRS4yJnhr4CtgZfj5Iu5SinUj6hvZp12v0Tfigms9F2Flb6rsNJ3FVb6rsJK31VY6fvP9DEz5DmUchAHJ+o1OtR6WbnK6lZu/qSU2B6Y1hkXQl9RFG3bMnNZliDRWosOZALQR0ElIIRwzlVVlVL6/Pwsy1JrPffW7Tx94zhWVQWlbxxHpdQwDE3TnBr/pwaVm9/NZoOGFyTudjt0wUumL7dr1lr4LIQ/cRq/MYguOIQArbAoClhxXdfL1/sgGTCzMSbHvvv7++mVZ7fNanPTNERU13XbtuM4GmOwfzLRPi+Bvhy5iCiEsN1un56epoVi/pUxssSPtKO1fnt7u7297boOKiy2jcRscf6vE5HWejjAWtv3/d3dnXPuVNRHzs1GhwQCidR7X5al9x47UDjO2n+/pPehyMBSjTFt206YDP+SS7PeB4A12GPO3XN/tWGvux3rcX/i2JRwxhgzsWw6Yi1/zgEOtplvMuvA99N5sZ65r+RbsA9MSILf8/szx561YRhmHb+/2XmRDVcD/AfsK5JlbHp9C/ZtwMfHR36XZ4W4BD8AKGlp2IIf5DkAAAAASUVORK5CYII=",
+      "rejected_ocr": [
+       "口"
+      ]
+     }
+    ]
+   },
+   "type": "table",
+   "quote": "Symbol\tCount\tHole Size\tPlated\tHoleTolerance\n\t34\t7.99mil(0.203mm)\tPlated\t\n\t4\t23.62mil(0.600mm)\tPlated\t\n\t12\t39.37mil(1.000mm)\tPlated\t\n\t50 Total\t\t\t",
+   "content": [
+    [
+     "Symbol",
+     "Count",
+     "Hole Size",
+     "Plated",
+     "HoleTolerance"
+    ],
+    [
+     "",
+     "34",
+     "7.99mil(0.203mm)",
+     "Plated",
+     ""
+    ],
+    [
+     "",
+     "4",
+     "23.62mil(0.600mm)",
+     "Plated",
+     ""
+    ],
+    [
+     "",
+     "12",
+     "39.37mil(1.000mm)",
+     "Plated",
+     ""
+    ],
+    [
+     "",
+     "50 Total",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#127",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     94.64012654622395,
+     3.8053976694742837,
+     103.5524190266927,
+     13.953125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#128",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     255.48588053385416,
+     3.3825756708780923,
+     264.398193359375,
+     13.953125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#129",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     416.7560628255208,
+     3.3825756708780923,
+     425.6683349609375,
+     13.10748036702474
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#130",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     577.601806640625,
+     3.8053976694742837,
+     586.9385172526041,
+     13.53030268351237
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#131",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     738.8719889322916,
+     2.959753672281901,
+     748.2086588541666,
+     13.953125
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#132",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     361.5846761067708,
+     87.52414957682292,
+     485.0836588541667,
+     97.24905395507812
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "90OHM(+/-10%)DIFFPAIRS",
+   "content": "90OHM(+/-10%)DIFFPAIRS",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#133",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     417.6048583984375,
+     145.87357584635416,
+     429.4879150390625,
+     151.79308064778647
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "GND",
+   "content": "GND",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#134",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     367.9506022135417,
+     181.81343587239584,
+     376.4385172526042,
+     213.94791666666666
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "10:GND",
+   "content": "10:GND",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#135",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     471.07861328125,
+     181.390625,
+     479.9909261067708,
+     213.94791666666666
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "12:GND",
+   "content": "12:GND",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#136",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     5.517136891682942,
+     223.25,
+     12.731854756673178,
+     232.1292521158854
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#137",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     829.6925455729166,
+     223.25,
+     836.4828287760416,
+     232.1292521158854
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#138",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     456.6492106119792,
+     304.4318033854167,
+     462.1663411458333,
+     325.15008544921875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "SH3:GND",
+   "content": "SH3:GND",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#139",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     6.365927378336589,
+     363.6268717447917,
+     11.883064270019531,
+     370.3920491536458
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#140",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     829.6925455729166,
+     362.78125,
+     836.9072265625,
+     372.0833333333333
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#141",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     195.64617919921875,
+     395.3385416666667,
+     333.15020751953125,
+     405.0634358723958
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "TransmissionLineStructureTable",
+   "content": "TransmissionLineStructureTable",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#142",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     196.49495442708334,
+     407.6003824869792,
+     479.5665283203125,
+     418.59375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "TargetImpedanceTracelayer|LowerTraceWidthUpperTraceWidth",
+   "content": "TargetImpedanceTracelayer|LowerTraceWidthUpperTraceWidth",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#143",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     476.5957845052083,
+     406.7547200520833,
+     499.5131022135417,
+     419.4393717447917
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Gap",
+   "content": "Gap",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#144",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     550.4405110677084,
+     406.7547200520833,
+     621.3145345052084,
+     418.59375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Referencelayers",
+   "content": "Referencelayers",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#145",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     195.64617919921875,
+     420.7078450520833,
+     209.226806640625,
+     432.9696858723958
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "90",
+   "content": "90",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#146",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     272.88608805338544,
+     421.1306559244792,
+     305.56451416015625,
+     432.9696858723958
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Layer 1",
+   "content": "Layer 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#147",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     321.6915283203125,
+     421.5535074869792,
+     390.8679606119792,
+     431.7012125651042
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "5.9mil(0.150mm)",
+   "content": "5.9mil(0.150mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#148",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     401.0534261067708,
+     421.5535074869792,
+     470.2298583984375,
+     431.7012125651042
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "5.9mil(0.150mm)",
+   "content": "5.9mil(0.150mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#149",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     479.9909261067708,
+     420.7078450520833,
+     583.5433349609375,
+     432.9696858723958
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3.9mil(0.100mm)|Layer 2",
+   "content": "3.9mil(0.100mm)|Layer 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#150",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     196.070556640625,
+     435.5066324869792,
+     208.80242919921875,
+     446.5
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "90",
+   "content": "90",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#151",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     272.88608805338544,
+     435.0837809244792,
+     306.41330973307294,
+     446.9228108723958
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Layer 2",
+   "content": "Layer 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#152",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     321.6915283203125,
+     435.5066324869792,
+     390.4435628255208,
+     445.6543375651042
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "5.9mil(0.150mm)",
+   "content": "5.9mil(0.150mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#153",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     401.0534261067708,
+     435.5066324869792,
+     470.2298583984375,
+     445.6543375651042
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "5.9mil(0.150mm)",
+   "content": "5.9mil(0.150mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#154",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     479.9909261067708,
+     435.0837809244792,
+     583.1189371744791,
+     446.0771484375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "3.9mil(0.100mm)|Layer1",
+   "content": "3.9mil(0.100mm)|Layer1",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#155",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     829.6925455729166,
+     503.1581217447917,
+     836.4828287760416,
+     511.1917317708333
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#156",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     487.6300455729167,
+     509.9232991536458,
+     506.7278238932292,
+     518.8025309244791
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Title:",
+   "content": "Title:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#157",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     510.1230061848958,
+     509.9232991536458,
+     545.3477783203125,
+     518.8025309244791
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "NG6013",
+   "content": "NG6013",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#158",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     663.3296305338541,
+     507.3863525390625,
+     792.3457845052084,
+     540.7892659505209
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "LUXonis",
+   "content": "LUXonis",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#159",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     486.3568522135417,
+     526.8361409505209,
+     518.6108805338541,
+     537.8295491536459
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Number:",
+   "content": "Number:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#160",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     570.8114827473959,
+     526.413330078125,
+     606.0362955729166,
+     538.2523600260416
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Revision:",
+   "content": "Revision:",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#161",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     604.3387044270834,
+     523.8764241536459,
+     627.2560628255209,
+     532.7556559244791
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "R3M2",
+   "content": "R3M2",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#162",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     603.914306640625,
+     532.3328450520834,
+     616.2217610677084,
+     540.7892659505209
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E3",
+   "content": "E3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#163",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     487.6300455729167,
+     546.2859700520834,
+     546.1965738932291,
+     554.7423909505209
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Date:03/08/2022",
+   "content": "Date:03/08/2022",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#164",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     559.3528238932291,
+     545.4403076171875,
+     611.5534261067709,
+     555.1652425130209
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Sheet:3of3",
+   "content": "Sheet:3of3",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#165",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     630.226806640625,
+     546.7087809244791,
+     720.6229654947916,
+     553.4739583333334
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "PROPRIETARYANDCONFIDENTIAL",
+   "content": "PROPRIETARYANDCONFIDENTIAL",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#166",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     629.8024088541666,
+     558.125,
+     822.4778645833334,
+     564.89013671875
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "THEINFORMATIONCONTAINEDINTHISDRAWINGISTHESOLEPROPERTY",
+   "content": "THEINFORMATIONCONTAINEDINTHISDRAWINGISTHESOLEPROPERTY",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#167",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     488.054443359375,
+     564.4673258463541,
+     575.0554606119791,
+     572.9237467447916
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "Drawnby:NejcGostincar",
+   "content": "Drawnby:NejcGostincar",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#168",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     630.6512044270834,
+     564.89013671875,
+     818.6582845052084,
+     571.6552734375
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "OFLUXONISHOLDINGCORPORATION.ANYREPRODUCTIONINPARTOR",
+   "content": "OFLUXONISHOLDINGCORPORATION.ANYREPRODUCTIONINPARTOR",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#169",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     629.8024088541666,
+     570.3868408203125,
+     802.53125,
+     577.1519775390625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "ASAWHOLEWITHOUTTHEWRITTENPERMISSIONISPROHIBITED.",
+   "content": "ASAWHOLEWITHOUTTHEWRITTENPERMISSIONISPROHIBITED.",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#170",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     94.64012654622395,
+     580.9573567708334,
+     103.12802124023438,
+     591.5279134114584
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#171",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     255.9102783203125,
+     580.9573567708334,
+     264.398193359375,
+     591.1051025390625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#172",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     417.6048583984375,
+     581.8030192057291,
+     424.8195393880208,
+     590.2594401041666
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#173",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     577.601806640625,
+     581.3802083333334,
+     586.9385172526041,
+     591.1051025390625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#174",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     739.7207845052084,
+     580.9573567708334,
+     748.2086588541666,
+     591.1051025390625
+    ],
+    "unit": "pt"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "NG6013-模拟扫描.pdf#175",
+   "source": {
+    "file": "NG6013-模拟扫描.pdf",
+    "page": 3,
+    "bbox": [
+     195.0,
+     405.0,
+     622.3333333333334,
+     448.0
+    ],
+    "unit": "pt"
+   },
+   "type": "table",
+   "quote": "Target Impedance\tTrace layer\tLower Trace Width\tUpper Trace Width\tGap\tReferencelayers\n90\tLayer 1\t5.9mil(0.150mm)\t5.9mil(0.150mm)\t3.9mil(0.100mm)\tLayer 2\n90\tLayer 2\t5.9mil(0.150mm)\t5.9mil(0.150mm)\t3.9mil(0.100mm)\tLayer 1",
+   "content": [
+    [
+     "Target Impedance",
+     "Trace layer",
+     "Lower Trace Width",
+     "Upper Trace Width",
+     "Gap",
+     "Referencelayers"
+    ],
+    [
+     "90",
+     "Layer 1",
+     "5.9mil(0.150mm)",
+     "5.9mil(0.150mm)",
+     "3.9mil(0.100mm)",
+     "Layer 2"
+    ],
+    [
+     "90",
+     "Layer 2",
+     "5.9mil(0.150mm)",
+     "5.9mil(0.150mm)",
+     "3.9mil(0.100mm)",
+     "Layer 1"
+    ]
+   ],
+   "status": "confirmed"
+  }
+ ]
+}

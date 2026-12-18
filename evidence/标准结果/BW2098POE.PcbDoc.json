@@ -1,0 +1,7389 @@
+{
+ "file": "BW2098POE.PcbDoc",
+ "items": [
+  {
+   "id": "BW2098POE.PcbDoc#1",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Layer"
+   },
+   "type": "layer_info",
+   "quote": "LAYER1NAME=Top Layer",
+   "content": {
+    "name": "Top Layer",
+    "id": 1
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#2",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Layer 2"
+   },
+   "type": "layer_info",
+   "quote": "LAYER2NAME=Layer 2",
+   "content": {
+    "name": "Layer 2",
+    "id": 2
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#3",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Layer 3"
+   },
+   "type": "layer_info",
+   "quote": "LAYER3NAME=Layer 3",
+   "content": {
+    "name": "Layer 3",
+    "id": 3
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#4",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 3"
+   },
+   "type": "layer_info",
+   "quote": "LAYER4NAME=Mid-Layer 3",
+   "content": {
+    "name": "Mid-Layer 3",
+    "id": 4
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#5",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 4"
+   },
+   "type": "layer_info",
+   "quote": "LAYER5NAME=Mid-Layer 4",
+   "content": {
+    "name": "Mid-Layer 4",
+    "id": 5
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#6",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 5"
+   },
+   "type": "layer_info",
+   "quote": "LAYER6NAME=Mid-Layer 5",
+   "content": {
+    "name": "Mid-Layer 5",
+    "id": 6
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#7",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 6"
+   },
+   "type": "layer_info",
+   "quote": "LAYER7NAME=Mid-Layer 6",
+   "content": {
+    "name": "Mid-Layer 6",
+    "id": 7
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#8",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 7"
+   },
+   "type": "layer_info",
+   "quote": "LAYER8NAME=Mid-Layer 7",
+   "content": {
+    "name": "Mid-Layer 7",
+    "id": 8
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#9",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 8"
+   },
+   "type": "layer_info",
+   "quote": "LAYER9NAME=Mid-Layer 8",
+   "content": {
+    "name": "Mid-Layer 8",
+    "id": 9
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#10",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 9"
+   },
+   "type": "layer_info",
+   "quote": "LAYER10NAME=Mid-Layer 9",
+   "content": {
+    "name": "Mid-Layer 9",
+    "id": 10
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#11",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 10"
+   },
+   "type": "layer_info",
+   "quote": "LAYER11NAME=Mid-Layer 10",
+   "content": {
+    "name": "Mid-Layer 10",
+    "id": 11
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#12",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 11"
+   },
+   "type": "layer_info",
+   "quote": "LAYER12NAME=Mid-Layer 11",
+   "content": {
+    "name": "Mid-Layer 11",
+    "id": 12
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#13",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 12"
+   },
+   "type": "layer_info",
+   "quote": "LAYER13NAME=Mid-Layer 12",
+   "content": {
+    "name": "Mid-Layer 12",
+    "id": 13
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#14",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 13"
+   },
+   "type": "layer_info",
+   "quote": "LAYER14NAME=Mid-Layer 13",
+   "content": {
+    "name": "Mid-Layer 13",
+    "id": 14
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#15",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 14"
+   },
+   "type": "layer_info",
+   "quote": "LAYER15NAME=Mid-Layer 14",
+   "content": {
+    "name": "Mid-Layer 14",
+    "id": 15
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#16",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 15"
+   },
+   "type": "layer_info",
+   "quote": "LAYER16NAME=Mid-Layer 15",
+   "content": {
+    "name": "Mid-Layer 15",
+    "id": 16
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#17",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 16"
+   },
+   "type": "layer_info",
+   "quote": "LAYER17NAME=Mid-Layer 16",
+   "content": {
+    "name": "Mid-Layer 16",
+    "id": 17
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#18",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 17"
+   },
+   "type": "layer_info",
+   "quote": "LAYER18NAME=Mid-Layer 17",
+   "content": {
+    "name": "Mid-Layer 17",
+    "id": 18
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#19",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 18"
+   },
+   "type": "layer_info",
+   "quote": "LAYER19NAME=Mid-Layer 18",
+   "content": {
+    "name": "Mid-Layer 18",
+    "id": 19
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#20",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 19"
+   },
+   "type": "layer_info",
+   "quote": "LAYER20NAME=Mid-Layer 19",
+   "content": {
+    "name": "Mid-Layer 19",
+    "id": 20
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#21",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 20"
+   },
+   "type": "layer_info",
+   "quote": "LAYER21NAME=Mid-Layer 20",
+   "content": {
+    "name": "Mid-Layer 20",
+    "id": 21
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#22",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 21"
+   },
+   "type": "layer_info",
+   "quote": "LAYER22NAME=Mid-Layer 21",
+   "content": {
+    "name": "Mid-Layer 21",
+    "id": 22
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#23",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 22"
+   },
+   "type": "layer_info",
+   "quote": "LAYER23NAME=Mid-Layer 22",
+   "content": {
+    "name": "Mid-Layer 22",
+    "id": 23
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#24",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 23"
+   },
+   "type": "layer_info",
+   "quote": "LAYER24NAME=Mid-Layer 23",
+   "content": {
+    "name": "Mid-Layer 23",
+    "id": 24
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#25",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 24"
+   },
+   "type": "layer_info",
+   "quote": "LAYER25NAME=Mid-Layer 24",
+   "content": {
+    "name": "Mid-Layer 24",
+    "id": 25
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#26",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 25"
+   },
+   "type": "layer_info",
+   "quote": "LAYER26NAME=Mid-Layer 25",
+   "content": {
+    "name": "Mid-Layer 25",
+    "id": 26
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#27",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 26"
+   },
+   "type": "layer_info",
+   "quote": "LAYER27NAME=Mid-Layer 26",
+   "content": {
+    "name": "Mid-Layer 26",
+    "id": 27
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#28",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 27"
+   },
+   "type": "layer_info",
+   "quote": "LAYER28NAME=Mid-Layer 27",
+   "content": {
+    "name": "Mid-Layer 27",
+    "id": 28
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#29",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 28"
+   },
+   "type": "layer_info",
+   "quote": "LAYER29NAME=Mid-Layer 28",
+   "content": {
+    "name": "Mid-Layer 28",
+    "id": 29
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#30",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 29"
+   },
+   "type": "layer_info",
+   "quote": "LAYER30NAME=Mid-Layer 29",
+   "content": {
+    "name": "Mid-Layer 29",
+    "id": 30
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#31",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mid-Layer 30"
+   },
+   "type": "layer_info",
+   "quote": "LAYER31NAME=Mid-Layer 30",
+   "content": {
+    "name": "Mid-Layer 30",
+    "id": 31
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#32",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Layer"
+   },
+   "type": "layer_info",
+   "quote": "LAYER32NAME=Bottom Layer",
+   "content": {
+    "name": "Bottom Layer",
+    "id": 32
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#33",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay"
+   },
+   "type": "layer_info",
+   "quote": "LAYER33NAME=Top Overlay",
+   "content": {
+    "name": "Top Overlay",
+    "id": 33
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#34",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay"
+   },
+   "type": "layer_info",
+   "quote": "LAYER34NAME=Bottom Overlay",
+   "content": {
+    "name": "Bottom Overlay",
+    "id": 34
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#35",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Paste"
+   },
+   "type": "layer_info",
+   "quote": "LAYER35NAME=Top Paste",
+   "content": {
+    "name": "Top Paste",
+    "id": 35
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#36",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Paste"
+   },
+   "type": "layer_info",
+   "quote": "LAYER36NAME=Bottom Paste",
+   "content": {
+    "name": "Bottom Paste",
+    "id": 36
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#37",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Solder"
+   },
+   "type": "layer_info",
+   "quote": "LAYER37NAME=Top Solder",
+   "content": {
+    "name": "Top Solder",
+    "id": 37
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#38",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Solder"
+   },
+   "type": "layer_info",
+   "quote": "LAYER38NAME=Bottom Solder",
+   "content": {
+    "name": "Bottom Solder",
+    "id": 38
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#39",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Internal Plane 1"
+   },
+   "type": "layer_info",
+   "quote": "LAYER39NAME=Internal Plane 1",
+   "content": {
+    "name": "Internal Plane 1",
+    "id": 39
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#40",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Internal Plane 2"
+   },
+   "type": "layer_info",
+   "quote": "LAYER40NAME=Internal Plane 2",
+   "content": {
+    "name": "Internal Plane 2",
+    "id": 40
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#41",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Internal Plane 3"
+   },
+   "type": "layer_info",
+   "quote": "LAYER41NAME=Internal Plane 3",
+   "content": {
+    "name": "Internal Plane 3",
+    "id": 41
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#42",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Internal Plane 4"
+   },
+   "type": "layer_info",
+   "quote": "LAYER42NAME=Internal Plane 4",
+   "content": {
+    "name": "Internal Plane 4",
+    "id": 42
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#43",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Internal Plane 5"
+   },
+   "type": "layer_info",
+   "quote": "LAYER43NAME=Internal Plane 5",
+   "content": {
+    "name": "Internal Plane 5",
+    "id": 43
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#44",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Internal Plane 6"
+   },
+   "type": "layer_info",
+   "quote": "LAYER44NAME=Internal Plane 6",
+   "content": {
+    "name": "Internal Plane 6",
+    "id": 44
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#45",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Internal Plane 7"
+   },
+   "type": "layer_info",
+   "quote": "LAYER45NAME=Internal Plane 7",
+   "content": {
+    "name": "Internal Plane 7",
+    "id": 45
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#46",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Internal Plane 8"
+   },
+   "type": "layer_info",
+   "quote": "LAYER46NAME=Internal Plane 8",
+   "content": {
+    "name": "Internal Plane 8",
+    "id": 46
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#47",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Internal Plane 9"
+   },
+   "type": "layer_info",
+   "quote": "LAYER47NAME=Internal Plane 9",
+   "content": {
+    "name": "Internal Plane 9",
+    "id": 47
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#48",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Internal Plane 10"
+   },
+   "type": "layer_info",
+   "quote": "LAYER48NAME=Internal Plane 10",
+   "content": {
+    "name": "Internal Plane 10",
+    "id": 48
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#49",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Internal Plane 11"
+   },
+   "type": "layer_info",
+   "quote": "LAYER49NAME=Internal Plane 11",
+   "content": {
+    "name": "Internal Plane 11",
+    "id": 49
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#50",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Internal Plane 12"
+   },
+   "type": "layer_info",
+   "quote": "LAYER50NAME=Internal Plane 12",
+   "content": {
+    "name": "Internal Plane 12",
+    "id": 50
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#51",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Internal Plane 13"
+   },
+   "type": "layer_info",
+   "quote": "LAYER51NAME=Internal Plane 13",
+   "content": {
+    "name": "Internal Plane 13",
+    "id": 51
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#52",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Internal Plane 14"
+   },
+   "type": "layer_info",
+   "quote": "LAYER52NAME=Internal Plane 14",
+   "content": {
+    "name": "Internal Plane 14",
+    "id": 52
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#53",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Internal Plane 15"
+   },
+   "type": "layer_info",
+   "quote": "LAYER53NAME=Internal Plane 15",
+   "content": {
+    "name": "Internal Plane 15",
+    "id": 53
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#54",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Internal Plane 16"
+   },
+   "type": "layer_info",
+   "quote": "LAYER54NAME=Internal Plane 16",
+   "content": {
+    "name": "Internal Plane 16",
+    "id": 54
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#55",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Guide"
+   },
+   "type": "layer_info",
+   "quote": "LAYER55NAME=Drill Guide",
+   "content": {
+    "name": "Drill Guide",
+    "id": 55
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#56",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Keep-Out Layer"
+   },
+   "type": "layer_info",
+   "quote": "LAYER56NAME=Keep-Out Layer",
+   "content": {
+    "name": "Keep-Out Layer",
+    "id": 56
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#57",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Board"
+   },
+   "type": "layer_info",
+   "quote": "LAYER57NAME=Board",
+   "content": {
+    "name": "Board",
+    "id": 57
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#58",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Assembly"
+   },
+   "type": "layer_info",
+   "quote": "LAYER58NAME=Top Assembly",
+   "content": {
+    "name": "Top Assembly",
+    "id": 58
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#59",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Assembly"
+   },
+   "type": "layer_info",
+   "quote": "LAYER59NAME=Bottom Assembly",
+   "content": {
+    "name": "Bottom Assembly",
+    "id": 59
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#60",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "mech4"
+   },
+   "type": "layer_info",
+   "quote": "LAYER60NAME=mech4",
+   "content": {
+    "name": "mech4",
+    "id": 60
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#61",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mechanical 5"
+   },
+   "type": "layer_info",
+   "quote": "LAYER61NAME=Mechanical 5",
+   "content": {
+    "name": "Mechanical 5",
+    "id": 61
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#62",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mechanical 6"
+   },
+   "type": "layer_info",
+   "quote": "LAYER62NAME=Mechanical 6",
+   "content": {
+    "name": "Mechanical 6",
+    "id": 62
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#63",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Assembly Notes"
+   },
+   "type": "layer_info",
+   "quote": "LAYER63NAME=Assembly Notes",
+   "content": {
+    "name": "Assembly Notes",
+    "id": 63
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#64",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mechanical 8"
+   },
+   "type": "layer_info",
+   "quote": "LAYER64NAME=Mechanical 8",
+   "content": {
+    "name": "Mechanical 8",
+    "id": 64
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#65",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mechanical 9"
+   },
+   "type": "layer_info",
+   "quote": "LAYER65NAME=Mechanical 9",
+   "content": {
+    "name": "Mechanical 9",
+    "id": 65
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#66",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Mechanical 10"
+   },
+   "type": "layer_info",
+   "quote": "LAYER66NAME=Mechanical 10",
+   "content": {
+    "name": "Mechanical 10",
+    "id": 66
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#67",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "DimTop"
+   },
+   "type": "layer_info",
+   "quote": "LAYER67NAME=DimTop",
+   "content": {
+    "name": "DimTop",
+    "id": 67
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#68",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "DimBot"
+   },
+   "type": "layer_info",
+   "quote": "LAYER68NAME=DimBot",
+   "content": {
+    "name": "DimBot",
+    "id": 68
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#69",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top 3D Body"
+   },
+   "type": "layer_info",
+   "quote": "LAYER69NAME=Top 3D Body",
+   "content": {
+    "name": "Top 3D Body",
+    "id": 69
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#70",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom 3D Body"
+   },
+   "type": "layer_info",
+   "quote": "LAYER70NAME=Bottom 3D Body",
+   "content": {
+    "name": "Bottom 3D Body",
+    "id": 70
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#71",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Courtyard"
+   },
+   "type": "layer_info",
+   "quote": "LAYER71NAME=Top Courtyard",
+   "content": {
+    "name": "Top Courtyard",
+    "id": 71
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#72",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Courtyard"
+   },
+   "type": "layer_info",
+   "quote": "LAYER72NAME=Bottom Courtyard",
+   "content": {
+    "name": "Bottom Courtyard",
+    "id": 72
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#73",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing"
+   },
+   "type": "layer_info",
+   "quote": "LAYER73NAME=Drill Drawing",
+   "content": {
+    "name": "Drill Drawing",
+    "id": 73
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#74",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Multi-Layer"
+   },
+   "type": "layer_info",
+   "quote": "LAYER74NAME=Multi-Layer",
+   "content": {
+    "name": "Multi-Layer",
+    "id": 74
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#75",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Connections"
+   },
+   "type": "layer_info",
+   "quote": "LAYER75NAME=Connections",
+   "content": {
+    "name": "Connections",
+    "id": 75
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#76",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Background"
+   },
+   "type": "layer_info",
+   "quote": "LAYER76NAME=Background",
+   "content": {
+    "name": "Background",
+    "id": 76
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#77",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "DRC Error Markers"
+   },
+   "type": "layer_info",
+   "quote": "LAYER77NAME=DRC Error Markers",
+   "content": {
+    "name": "DRC Error Markers",
+    "id": 77
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#78",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Selections"
+   },
+   "type": "layer_info",
+   "quote": "LAYER78NAME=Selections",
+   "content": {
+    "name": "Selections",
+    "id": 78
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#79",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Visible Grid 1"
+   },
+   "type": "layer_info",
+   "quote": "LAYER79NAME=Visible Grid 1",
+   "content": {
+    "name": "Visible Grid 1",
+    "id": 79
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#80",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Visible Grid 2"
+   },
+   "type": "layer_info",
+   "quote": "LAYER80NAME=Visible Grid 2",
+   "content": {
+    "name": "Visible Grid 2",
+    "id": 80
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#81",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Pad Holes"
+   },
+   "type": "layer_info",
+   "quote": "LAYER81NAME=Pad Holes",
+   "content": {
+    "name": "Pad Holes",
+    "id": 81
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#82",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Via Holes"
+   },
+   "type": "layer_info",
+   "quote": "LAYER82NAME=Via Holes",
+   "content": {
+    "name": "Via Holes",
+    "id": 82
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#83",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Paste",
+    "stream": "Board6/Data"
+   },
+   "type": "layer_info",
+   "quote": "V9_STACK_LAYER0_ID={7C4C3823-DD46-49B9-8F60-B83D3EE0436A}|V9_STACK_LAYER0_NAME=Top Paste|V9_STACK_LAYER0_LAYERID=16973832|V9_STACK_LAYER0_USEDBYPRIMS=TRUE",
+   "content": {
+    "order": 0,
+    "properties": {
+     "ID": "{7C4C3823-DD46-49B9-8F60-B83D3EE0436A}",
+     "NAME": "Top Paste",
+     "LAYERID": "16973832",
+     "USEDBYPRIMS": "TRUE"
+    }
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#84",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "stream": "Board6/Data"
+   },
+   "type": "layer_info",
+   "quote": "V9_STACK_LAYER1_ID={CCCF1C48-0B28-4BCE-A61A-AA5A6A4D48AB}|V9_STACK_LAYER1_NAME=Top Overlay|V9_STACK_LAYER1_LAYERID=16973830|V9_STACK_LAYER1_USEDBYPRIMS=TRUE",
+   "content": {
+    "order": 1,
+    "properties": {
+     "ID": "{CCCF1C48-0B28-4BCE-A61A-AA5A6A4D48AB}",
+     "NAME": "Top Overlay",
+     "LAYERID": "16973830",
+     "USEDBYPRIMS": "TRUE"
+    }
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#85",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Solder",
+    "stream": "Board6/Data"
+   },
+   "type": "layer_info",
+   "quote": "V9_STACK_LAYER2_ID={4C14575C-BDFD-4FDC-813F-29C8B1FD0DE9}|V9_STACK_LAYER2_NAME=Top Solder|V9_STACK_LAYER2_LAYERID=16973834|V9_STACK_LAYER2_USEDBYPRIMS=FALSE|V9_STACK_LAYER2_DIELTYPE=3|V9_STACK_LAYER2_DIELCONST=3.800|V9_STACK_LAYER2_DIELHEIGHT=0.591mil|V9_STACK_LAYER2_DIELMATERIAL=Solder Resist|V9_STACK_LAYER2_COVERLAY_EXPANSION=0mil",
+   "content": {
+    "order": 2,
+    "properties": {
+     "ID": "{4C14575C-BDFD-4FDC-813F-29C8B1FD0DE9}",
+     "NAME": "Top Solder",
+     "LAYERID": "16973834",
+     "USEDBYPRIMS": "FALSE",
+     "DIELTYPE": "3",
+     "DIELCONST": "3.800",
+     "DIELHEIGHT": "0.591mil",
+     "DIELMATERIAL": "Solder Resist",
+     "COVERLAY_EXPANSION": "0mil"
+    }
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#86",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Layer",
+    "stream": "Board6/Data"
+   },
+   "type": "layer_info",
+   "quote": "V9_STACK_LAYER3_ID={92508D31-E0FF-45E7-88CC-454CE27BD93A}|V9_STACK_LAYER3_NAME=Top Layer|V9_STACK_LAYER3_LAYERID=16777217|V9_STACK_LAYER3_USEDBYPRIMS=TRUE|V9_STACK_LAYER3_COPTHICK=1.693mil|V9_STACK_LAYER3_COMPONENTPLACEMENT=1",
+   "content": {
+    "order": 3,
+    "properties": {
+     "ID": "{92508D31-E0FF-45E7-88CC-454CE27BD93A}",
+     "NAME": "Top Layer",
+     "LAYERID": "16777217",
+     "USEDBYPRIMS": "TRUE",
+     "COPTHICK": "1.693mil",
+     "COMPONENTPLACEMENT": "1"
+    }
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#87",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Dielectric 1",
+    "stream": "Board6/Data"
+   },
+   "type": "layer_info",
+   "quote": "V9_STACK_LAYER4_ID={72DF2A0D-E349-45D9-BD90-18300AC28911}|V9_STACK_LAYER4_NAME=Dielectric 1|V9_STACK_LAYER4_LAYERID=17039361|V9_STACK_LAYER4_USEDBYPRIMS=FALSE|V9_STACK_LAYER4_DIELTYPE=2|V9_STACK_LAYER4_DIELCONST=4.200|V9_STACK_LAYER4_DIELHEIGHT=8.268mil|V9_STACK_LAYER4_DIELMATERIAL=FR-4",
+   "content": {
+    "order": 4,
+    "properties": {
+     "ID": "{72DF2A0D-E349-45D9-BD90-18300AC28911}",
+     "NAME": "Dielectric 1",
+     "LAYERID": "17039361",
+     "USEDBYPRIMS": "FALSE",
+     "DIELTYPE": "2",
+     "DIELCONST": "4.200",
+     "DIELHEIGHT": "8.268mil",
+     "DIELMATERIAL": "FR-4"
+    }
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#88",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Layer 2",
+    "stream": "Board6/Data"
+   },
+   "type": "layer_info",
+   "quote": "V9_STACK_LAYER5_ID={C724C650-D5FF-4D3F-A6AD-243481DC2DC3}|V9_STACK_LAYER5_NAME=Layer 2|V9_STACK_LAYER5_LAYERID=16777218|V9_STACK_LAYER5_USEDBYPRIMS=TRUE|V9_STACK_LAYER5_COPTHICK=1.417mil|V9_STACK_LAYER5_COMPONENTPLACEMENT=0",
+   "content": {
+    "order": 5,
+    "properties": {
+     "ID": "{C724C650-D5FF-4D3F-A6AD-243481DC2DC3}",
+     "NAME": "Layer 2",
+     "LAYERID": "16777218",
+     "USEDBYPRIMS": "TRUE",
+     "COPTHICK": "1.417mil",
+     "COMPONENTPLACEMENT": "0"
+    }
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#89",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Dielectric 2",
+    "stream": "Board6/Data"
+   },
+   "type": "layer_info",
+   "quote": "V9_STACK_LAYER6_ID={F698A7E4-A79D-4211-AFE5-1F87FE0AAA87}|V9_STACK_LAYER6_NAME=Dielectric 2|V9_STACK_LAYER6_LAYERID=17039362|V9_STACK_LAYER6_USEDBYPRIMS=FALSE|V9_STACK_LAYER6_DIELTYPE=1|V9_STACK_LAYER6_DIELCONST=4.200|V9_STACK_LAYER6_DIELHEIGHT=39.37mil|V9_STACK_LAYER6_DIELMATERIAL=FR-4",
+   "content": {
+    "order": 6,
+    "properties": {
+     "ID": "{F698A7E4-A79D-4211-AFE5-1F87FE0AAA87}",
+     "NAME": "Dielectric 2",
+     "LAYERID": "17039362",
+     "USEDBYPRIMS": "FALSE",
+     "DIELTYPE": "1",
+     "DIELCONST": "4.200",
+     "DIELHEIGHT": "39.37mil",
+     "DIELMATERIAL": "FR-4"
+    }
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#90",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Layer 3",
+    "stream": "Board6/Data"
+   },
+   "type": "layer_info",
+   "quote": "V9_STACK_LAYER7_ID={3459B104-DAA9-406A-A371-545007B52D1D}|V9_STACK_LAYER7_NAME=Layer 3|V9_STACK_LAYER7_LAYERID=16777219|V9_STACK_LAYER7_USEDBYPRIMS=TRUE|V9_STACK_LAYER7_COPTHICK=1.417mil|V9_STACK_LAYER7_COMPONENTPLACEMENT=0",
+   "content": {
+    "order": 7,
+    "properties": {
+     "ID": "{3459B104-DAA9-406A-A371-545007B52D1D}",
+     "NAME": "Layer 3",
+     "LAYERID": "16777219",
+     "USEDBYPRIMS": "TRUE",
+     "COPTHICK": "1.417mil",
+     "COMPONENTPLACEMENT": "0"
+    }
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#91",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Dielectric 3",
+    "stream": "Board6/Data"
+   },
+   "type": "layer_info",
+   "quote": "V9_STACK_LAYER8_ID={86B50103-72B6-4022-A5BD-F3A3D4BB4484}|V9_STACK_LAYER8_NAME=Dielectric 3|V9_STACK_LAYER8_LAYERID=17039363|V9_STACK_LAYER8_USEDBYPRIMS=FALSE|V9_STACK_LAYER8_DIELTYPE=2|V9_STACK_LAYER8_DIELCONST=4.200|V9_STACK_LAYER8_DIELHEIGHT=8.268mil|V9_STACK_LAYER8_DIELMATERIAL=FR-4",
+   "content": {
+    "order": 8,
+    "properties": {
+     "ID": "{86B50103-72B6-4022-A5BD-F3A3D4BB4484}",
+     "NAME": "Dielectric 3",
+     "LAYERID": "17039363",
+     "USEDBYPRIMS": "FALSE",
+     "DIELTYPE": "2",
+     "DIELCONST": "4.200",
+     "DIELHEIGHT": "8.268mil",
+     "DIELMATERIAL": "FR-4"
+    }
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#92",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Layer",
+    "stream": "Board6/Data"
+   },
+   "type": "layer_info",
+   "quote": "V9_STACK_LAYER9_ID={668459EE-DADC-4F78-865F-CB18036FED00}|V9_STACK_LAYER9_NAME=Bottom Layer|V9_STACK_LAYER9_LAYERID=16842751|V9_STACK_LAYER9_USEDBYPRIMS=TRUE|V9_STACK_LAYER9_COPTHICK=1.693mil|V9_STACK_LAYER9_COMPONENTPLACEMENT=2",
+   "content": {
+    "order": 9,
+    "properties": {
+     "ID": "{668459EE-DADC-4F78-865F-CB18036FED00}",
+     "NAME": "Bottom Layer",
+     "LAYERID": "16842751",
+     "USEDBYPRIMS": "TRUE",
+     "COPTHICK": "1.693mil",
+     "COMPONENTPLACEMENT": "2"
+    }
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#93",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Solder",
+    "stream": "Board6/Data"
+   },
+   "type": "layer_info",
+   "quote": "V9_STACK_LAYER10_ID={5B4661E7-5ADD-4E4A-87FD-F79D7FE32074}|V9_STACK_LAYER10_NAME=Bottom Solder|V9_STACK_LAYER10_LAYERID=16973835|V9_STACK_LAYER10_USEDBYPRIMS=FALSE|V9_STACK_LAYER10_DIELTYPE=3|V9_STACK_LAYER10_DIELCONST=3.800|V9_STACK_LAYER10_DIELHEIGHT=0.591mil|V9_STACK_LAYER10_DIELMATERIAL=Solder Resist|V9_STACK_LAYER10_COVERLAY_EXPANSION=0mil",
+   "content": {
+    "order": 10,
+    "properties": {
+     "ID": "{5B4661E7-5ADD-4E4A-87FD-F79D7FE32074}",
+     "NAME": "Bottom Solder",
+     "LAYERID": "16973835",
+     "USEDBYPRIMS": "FALSE",
+     "DIELTYPE": "3",
+     "DIELCONST": "3.800",
+     "DIELHEIGHT": "0.591mil",
+     "DIELMATERIAL": "Solder Resist",
+     "COVERLAY_EXPANSION": "0mil"
+    }
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#94",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "stream": "Board6/Data"
+   },
+   "type": "layer_info",
+   "quote": "V9_STACK_LAYER11_ID={71628F79-9890-4B23-8243-BDD0B059B4D3}|V9_STACK_LAYER11_NAME=Bottom Overlay|V9_STACK_LAYER11_LAYERID=16973831|V9_STACK_LAYER11_USEDBYPRIMS=TRUE",
+   "content": {
+    "order": 11,
+    "properties": {
+     "ID": "{71628F79-9890-4B23-8243-BDD0B059B4D3}",
+     "NAME": "Bottom Overlay",
+     "LAYERID": "16973831",
+     "USEDBYPRIMS": "TRUE"
+    }
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#95",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Paste",
+    "stream": "Board6/Data"
+   },
+   "type": "layer_info",
+   "quote": "V9_STACK_LAYER12_ID={ABBBFA5C-4B68-4DFB-90EC-537FE8500E38}|V9_STACK_LAYER12_NAME=Bottom Paste|V9_STACK_LAYER12_LAYERID=16973833|V9_STACK_LAYER12_USEDBYPRIMS=TRUE",
+   "content": {
+    "order": 12,
+    "properties": {
+     "ID": "{ABBBFA5C-4B68-4DFB-90EC-537FE8500E38}",
+     "NAME": "Bottom Paste",
+     "LAYERID": "16973833",
+     "USEDBYPRIMS": "TRUE"
+    }
+   },
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#96",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     47244094,
+     19865841
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 32450
+   },
+   "type": "text",
+   "quote": "GND\r\n",
+   "content": "GND\r\n",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#97",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     47244094,
+     23865841
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 32717
+   },
+   "type": "text",
+   "quote": "GND\r\n",
+   "content": "GND\r\n",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#98",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     48488565,
+     23865841
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 32984
+   },
+   "type": "text",
+   "quote": "GND\r\n",
+   "content": "GND\r\n",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#99",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     48488565,
+     19714708
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 33251
+   },
+   "type": "text",
+   "quote": "GND",
+   "content": "GND",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#100",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     58539605,
+     32155452
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 33516,
+    "project_binding": {
+     "file": "BW2098POE.PrjPcb",
+     "sha256": "7542cc2cf47f8990f6d3017ddd1df1bcfb2d38055937377c2e236dc840d8df2b",
+     "sections": [
+      "Parameter3",
+      "Parameter4"
+     ],
+     "expression": ".project_title\r\n.revision"
+    }
+   },
+   "type": "text",
+   "quote": ".project_title\r\n.revision",
+   "content": "BW2098POE\r\nR4M1E3",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#101",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     47244094,
+     25402833
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 33803
+   },
+   "type": "text",
+   "quote": "I2C3_SDA",
+   "content": "I2C3_SDA",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#102",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     47244094,
+     21402833
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 34073
+   },
+   "type": "text",
+   "quote": "SPI_SIO1",
+   "content": "SPI_SIO1",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#103",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     50268464,
+     26810332
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 34343
+   },
+   "type": "text",
+   "quote": "J5 Header",
+   "content": "J5 Header",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#104",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     49844010,
+     25402833
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 34614
+   },
+   "type": "text",
+   "quote": "AUX_IO_IRQ",
+   "content": "AUX_IO_IRQ",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#105",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     48488565,
+     21369936
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 34886
+   },
+   "type": "text",
+   "quote": "GND",
+   "content": "GND",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#106",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     50268464,
+     22809717
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 35151
+   },
+   "type": "text",
+   "quote": "J8 Header",
+   "content": "J8 Header",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#107",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     47244094,
+     25902833
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 35422
+   },
+   "type": "text",
+   "quote": "I2C3_SCL",
+   "content": "I2C3_SCL",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#108",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     47244094,
+     24905017
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 35692
+   },
+   "type": "text",
+   "quote": "UART_RX",
+   "content": "UART_RX",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#109",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     47244094,
+     24405017
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 35961
+   },
+   "type": "text",
+   "quote": "UART_TX",
+   "content": "UART_TX",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#110",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     47244094,
+     21902833
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 36230
+   },
+   "type": "text",
+   "quote": "SPI_SIO0",
+   "content": "SPI_SIO0",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#111",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     47244094,
+     20902833
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 36500
+   },
+   "type": "text",
+   "quote": "SPI_SIO2",
+   "content": "SPI_SIO2",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#112",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     47244094,
+     20402833
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 36770
+   },
+   "type": "text",
+   "quote": "SPI_SIO3",
+   "content": "SPI_SIO3",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#113",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     49627248,
+     25902833
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 37040
+   },
+   "type": "text",
+   "quote": "MOD_nRST",
+   "content": "MOD_nRST",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#114",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     50004261,
+     24902833
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 37310
+   },
+   "type": "text",
+   "quote": "2485_PGOOD",
+   "content": "2485_PGOOD",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#115",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     48211743,
+     24369936
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 37582
+   },
+   "type": "text",
+   "quote": "NC",
+   "content": "NC",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#116",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     49213926,
+     21902833
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 37846
+   },
+   "type": "text",
+   "quote": "SPI_SCK",
+   "content": "SPI_SCK",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#117",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     49335138,
+     20902833
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 38115
+   },
+   "type": "text",
+   "quote": "SPI_SS_0",
+   "content": "SPI_SS_0",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#118",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     48785043,
+     20369936
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 38385
+   },
+   "type": "text",
+   "quote": "GPIO6",
+   "content": "GPIO6",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#119",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     43385740,
+     24763920
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 38652
+   },
+   "type": "text",
+   "quote": "SDIO",
+   "content": "SDIO",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#120",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     41384768,
+     23620630
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 38918
+   },
+   "type": "text",
+   "quote": "MODULE_JTAG",
+   "content": "MODULE_JTAG",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#121",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     61699152,
+     25614715
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 39718
+   },
+   "type": "text",
+   "quote": "U12",
+   "content": "U12",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#122",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     58588916,
+     24305636
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 40257
+   },
+   "type": "text",
+   "quote": "TP20",
+   "content": "TP20",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#123",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     61119736,
+     23222242
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 40797
+   },
+   "type": "text",
+   "quote": "L3",
+   "content": "L3",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#124",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     58967038,
+     24755764
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 41337
+   },
+   "type": "text",
+   "quote": "C54",
+   "content": "C54",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#125",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     58905652,
+     24651815
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 41873
+   },
+   "type": "text",
+   "quote": "C51",
+   "content": "C51",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#126",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     58905515,
+     23574705
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 42409
+   },
+   "type": "text",
+   "quote": "C35",
+   "content": "C35",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#127",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     60047383,
+     23613121
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 42945
+   },
+   "type": "text",
+   "quote": "C17",
+   "content": "C17",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#128",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     60047383,
+     24636743
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 43481
+   },
+   "type": "text",
+   "quote": "C16",
+   "content": "C16",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#129",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     59322733,
+     30385685
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 44017
+   },
+   "type": "text",
+   "quote": "C15",
+   "content": "C15",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#130",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     58431436,
+     29371173
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 44553
+   },
+   "type": "text",
+   "quote": "U11",
+   "content": "U11",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#131",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     60282123,
+     29915019
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 45096
+   },
+   "type": "text",
+   "quote": "U8",
+   "content": "U8",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#132",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     53118521,
+     25772195
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 45638
+   },
+   "type": "text",
+   "quote": "R72",
+   "content": "R72",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#133",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     54102775,
+     25749126
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 46173
+   },
+   "type": "text",
+   "quote": "R71",
+   "content": "R71",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#134",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     58160000,
+     29520000
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 46708
+   },
+   "type": "text",
+   "quote": "R52",
+   "content": "R52",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#135",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     60911751,
+     30276684
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 47242
+   },
+   "type": "text",
+   "quote": "R51",
+   "content": "R51",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#136",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     48297747,
+     14716394
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 47776
+   },
+   "type": "text",
+   "quote": "C14",
+   "content": "C14",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#137",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     59321779,
+     27590546
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 48311
+   },
+   "type": "text",
+   "quote": "C13",
+   "content": "C13",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#138",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     60422912,
+     27590409
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 48847
+   },
+   "type": "text",
+   "quote": "C12",
+   "content": "C12",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#139",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     40657458,
+     23697298
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 51021
+   },
+   "type": "text",
+   "quote": "J4",
+   "content": "J4",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#140",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     59135532,
+     18818846
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 51574
+   },
+   "type": "text",
+   "quote": "U10",
+   "content": "U10",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#141",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     58962670,
+     25348090
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 52112
+   },
+   "type": "text",
+   "quote": "R69",
+   "content": "R69",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#142",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     58962670,
+     25033129
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 52647
+   },
+   "type": "text",
+   "quote": "R68",
+   "content": "R68",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#143",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     42929127,
+     31478164
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 53184
+   },
+   "type": "text",
+   "quote": "R67",
+   "content": "R67",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#144",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     41356823,
+     31543886
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 53718
+   },
+   "type": "text",
+   "quote": "R66",
+   "content": "R66",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#145",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     57800326,
+     18588639
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 54252
+   },
+   "type": "text",
+   "quote": "C60",
+   "content": "C60",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#146",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     60665473,
+     18625617
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 54788
+   },
+   "type": "text",
+   "quote": "C59",
+   "content": "C59",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#147",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     60660362,
+     26724268
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 55324
+   },
+   "type": "text",
+   "quote": "C56",
+   "content": "C56",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#148",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     39338344,
+     30532508
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 55860
+   },
+   "type": "text",
+   "quote": "J7",
+   "content": "J7",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#149",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     49823231,
+     15338338
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 56399
+   },
+   "type": "text",
+   "quote": "U62",
+   "content": "U62",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#150",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     53321397,
+     15396329
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 56949
+   },
+   "type": "text",
+   "quote": "U61",
+   "content": "U61",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#151",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     49389670,
+     12409379
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 57493
+   },
+   "type": "text",
+   "quote": "RZ29",
+   "content": "RZ29",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#152",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     49823102,
+     12399529
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 58029
+   },
+   "type": "text",
+   "quote": "RZ28",
+   "content": "RZ28",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#153",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     49028852,
+     13916625
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 58565
+   },
+   "type": "text",
+   "quote": "R214",
+   "content": "R214",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#154",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     50835765,
+     13161931
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 59101
+   },
+   "type": "text",
+   "quote": "R213",
+   "content": "R213",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#155",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     48294578,
+     15516134
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 59637
+   },
+   "type": "text",
+   "quote": "R190",
+   "content": "R190",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#156",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     48282469,
+     15118352
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 60175
+   },
+   "type": "text",
+   "quote": "R187",
+   "content": "R187",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#157",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     50718201,
+     16112158
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 60713
+   },
+   "type": "text",
+   "quote": "R186",
+   "content": "R186",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#158",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     50892634,
+     15419926
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 61249
+   },
+   "type": "text",
+   "quote": "R185",
+   "content": "R185",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#159",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     49083044,
+     16338666
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 61785
+   },
+   "type": "text",
+   "quote": "R183",
+   "content": "R183",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#160",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     58253327,
+     24718169
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 62321
+   },
+   "type": "text",
+   "quote": "R64",
+   "content": "R64",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#161",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     65163310,
+     33038713
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 62856
+   },
+   "type": "text",
+   "quote": "R5",
+   "content": "R5",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#162",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     40152442,
+     12758619
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 63391
+   },
+   "type": "text",
+   "quote": "R56",
+   "content": "R56",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#163",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     40164182,
+     16266019
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 63925
+   },
+   "type": "text",
+   "quote": "R55",
+   "content": "R55",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#164",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     40277805,
+     18217156
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 64459
+   },
+   "type": "text",
+   "quote": "R54",
+   "content": "R54",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#165",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     40120110,
+     14555367
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 64993
+   },
+   "type": "text",
+   "quote": "R53",
+   "content": "R53",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#166",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     55465665,
+     16981991
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 65527
+   },
+   "type": "text",
+   "quote": "R50",
+   "content": "R50",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#167",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     54355027,
+     18515055
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 66062
+   },
+   "type": "text",
+   "quote": "R49",
+   "content": "R49",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#168",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     56964459,
+     20145091
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 66597
+   },
+   "type": "text",
+   "quote": "R48",
+   "content": "R48",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#169",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     56414062,
+     19289313
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 67134
+   },
+   "type": "text",
+   "quote": "R46",
+   "content": "R46",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#170",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     39592369,
+     13522660
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 67669
+   },
+   "type": "text",
+   "quote": "Q4",
+   "content": "Q4",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#171",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     39614347,
+     17004510
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 68207
+   },
+   "type": "text",
+   "quote": "Q3",
+   "content": "Q3",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#172",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     39591558,
+     15283340
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 68745
+   },
+   "type": "text",
+   "quote": "Q2",
+   "content": "Q2",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#173",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     52888438,
+     13569043
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 69283
+   },
+   "type": "text",
+   "quote": "C212",
+   "content": "C212",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#174",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     52508016,
+     13548897
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 69821
+   },
+   "type": "text",
+   "quote": "C211",
+   "content": "C211",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#175",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     52060974,
+     13603380
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 70359
+   },
+   "type": "text",
+   "quote": "C209",
+   "content": "C209",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#176",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     51716202,
+     13583678
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 70897
+   },
+   "type": "text",
+   "quote": "C208",
+   "content": "C208",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#177",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     50297173,
+     11201416
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 71435
+   },
+   "type": "text",
+   "quote": "C207",
+   "content": "C207",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#178",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     50994893,
+     14528918
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 71972
+   },
+   "type": "text",
+   "quote": "C76",
+   "content": "C76",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#179",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     52152930,
+     17093763
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 72508
+   },
+   "type": "text",
+   "quote": "C74",
+   "content": "C74",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#180",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     48904009,
+     10863885
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 73044
+   },
+   "type": "text",
+   "quote": "C73",
+   "content": "C73",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#181",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     62736125,
+     28177701
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 73580
+   },
+   "type": "text",
+   "quote": "C23",
+   "content": "C23",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#182",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     59605971,
+     14034917
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 74117
+   },
+   "type": "text",
+   "quote": "C50",
+   "content": "C50",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#183",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     55804572,
+     21765722
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 74654
+   },
+   "type": "text",
+   "quote": "C47",
+   "content": "C47",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#184",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     57558046,
+     21876809
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 75189
+   },
+   "type": "text",
+   "quote": "C46",
+   "content": "C46",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#185",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     57001704,
+     18518589
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 75724
+   },
+   "type": "text",
+   "quote": "U6",
+   "content": "U6",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#186",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     59264658,
+     21435532
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 76260
+   },
+   "type": "text",
+   "quote": "U3",
+   "content": "U3",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#187",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     61046613,
+     22955969
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 76796
+   },
+   "type": "text",
+   "quote": "RZ2",
+   "content": "RZ2",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#188",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     59854881,
+     22890835
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 77330
+   },
+   "type": "text",
+   "quote": "RZ1",
+   "content": "RZ1",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#189",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     57684675,
+     26578778
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 77864
+   },
+   "type": "text",
+   "quote": "R37",
+   "content": "R37",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#190",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     48289860,
+     14297611
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 78399
+   },
+   "type": "text",
+   "quote": "R32",
+   "content": "R32",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#191",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     48280542,
+     13906468
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 78934
+   },
+   "type": "text",
+   "quote": "R31",
+   "content": "R31",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#192",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     56400613,
+     25336287
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 79469
+   },
+   "type": "text",
+   "quote": "R30",
+   "content": "R30",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#193",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     55454431,
+     21984087
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 80004
+   },
+   "type": "text",
+   "quote": "R28",
+   "content": "R28",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#194",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     61005399,
+     22007684
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 80539
+   },
+   "type": "text",
+   "quote": "R26",
+   "content": "R26",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#195",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     59297476,
+     21954214
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 81074
+   },
+   "type": "text",
+   "quote": "R25",
+   "content": "R25",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#196",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     58725646,
+     21053783
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 81609
+   },
+   "type": "text",
+   "quote": "R6",
+   "content": "R6",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#197",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     46757673,
+     10702557
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 82143
+   },
+   "type": "text",
+   "quote": "R23",
+   "content": "R23",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#198",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     46756445,
+     11212184
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 82678
+   },
+   "type": "text",
+   "quote": "R22",
+   "content": "R22",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#199",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     46733376,
+     11723995
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 83213
+   },
+   "type": "text",
+   "quote": "R21",
+   "content": "R21",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#200",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     46757264,
+     12237854
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 83748
+   },
+   "type": "text",
+   "quote": "R20",
+   "content": "R20",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#201",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     46757946,
+     12710295
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 84283
+   },
+   "type": "text",
+   "quote": "R19",
+   "content": "R19",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#202",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     46770254,
+     13236311
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 84818
+   },
+   "type": "text",
+   "quote": "R63",
+   "content": "R63",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#203",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     46756445,
+     13733917
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 85353
+   },
+   "type": "text",
+   "quote": "R62",
+   "content": "R62",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#204",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     48363219,
+     10395192
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 85888
+   },
+   "type": "text",
+   "quote": "R16",
+   "content": "R16",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#205",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     49016840,
+     11214232
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 86422
+   },
+   "type": "text",
+   "quote": "R61",
+   "content": "R61",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#206",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     49040728,
+     11726043
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 86956
+   },
+   "type": "text",
+   "quote": "R60",
+   "content": "R60",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#207",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     48849700,
+     12235120
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 87490
+   },
+   "type": "text",
+   "quote": "R7",
+   "content": "R7",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#208",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     48864800,
+     12710295
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 88023
+   },
+   "type": "text",
+   "quote": "R9",
+   "content": "R9",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#209",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     48424778,
+     13562341
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 88556
+   },
+   "type": "text",
+   "quote": "R2",
+   "content": "R2",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#210",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     46753616,
+     14361790
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 89089
+   },
+   "type": "text",
+   "quote": "R1",
+   "content": "R1",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#211",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     54563362,
+     20851333
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 89623
+   },
+   "type": "text",
+   "quote": "Q1",
+   "content": "Q1",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#212",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     57620028,
+     24834056
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 90173
+   },
+   "type": "text",
+   "quote": "OS1",
+   "content": "OS1",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#213",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     57679642,
+     22662927
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 90709
+   },
+   "type": "text",
+   "quote": "FB1",
+   "content": "FB1",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#214",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     58908953,
+     27128110
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 91246
+   },
+   "type": "text",
+   "quote": "C32",
+   "content": "C32",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#215",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     58150958,
+     23464221
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 91782
+   },
+   "type": "text",
+   "quote": "C20",
+   "content": "C20",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#216",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     55516117,
+     19202189
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 92319
+   },
+   "type": "text",
+   "quote": "C53",
+   "content": "C53",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#217",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     56463148,
+     16994060
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 92856
+   },
+   "type": "text",
+   "quote": "C52",
+   "content": "C52",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#218",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     60990389,
+     21198939
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 93393
+   },
+   "type": "text",
+   "quote": "C19",
+   "content": "C19",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#219",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     60162736,
+     19260101
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 93930
+   },
+   "type": "text",
+   "quote": "C18",
+   "content": "C18",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#220",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     64960628,
+     29685039
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 94467
+   },
+   "type": "text",
+   "quote": "D5",
+   "content": "D5",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#221",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     68420296,
+     22731399
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 95000
+   },
+   "type": "text",
+   "quote": "D4",
+   "content": "D4",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#222",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     66719956,
+     28407328
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 95530
+   },
+   "type": "text",
+   "quote": "U5",
+   "content": "U5",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#223",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     64404789,
+     21627753
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 96062
+   },
+   "type": "text",
+   "quote": "R4",
+   "content": "R4",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#224",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     64008470,
+     26432650
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 96596
+   },
+   "type": "text",
+   "quote": "R17",
+   "content": "R17",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#225",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     64664810,
+     27556207
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 97130
+   },
+   "type": "text",
+   "quote": "R24",
+   "content": "R24",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#226",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     67860544,
+     27035852
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 97667
+   },
+   "type": "text",
+   "quote": "R15",
+   "content": "R15",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#227",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     67163264,
+     26998910
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 98204
+   },
+   "type": "text",
+   "quote": "R14",
+   "content": "R14",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#228",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     69596832,
+     24440662
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 98741
+   },
+   "type": "text",
+   "quote": "C25",
+   "content": "C25",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#229",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     62665888,
+     24565730
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 99276
+   },
+   "type": "text",
+   "quote": "C26",
+   "content": "C26",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#230",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     63700785,
+     32440945
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 99811
+   },
+   "type": "text",
+   "quote": "C9",
+   "content": "C9",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#231",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     67244092,
+     32440945
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 100346
+   },
+   "type": "text",
+   "quote": "C5",
+   "content": "C5",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#232",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Bottom Overlay",
+    "layer_id": 34,
+    "xy": [
+     65457642,
+     22863125
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 100884
+   },
+   "type": "text",
+   "quote": "C4",
+   "content": "C4",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#233",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "DimTop",
+    "layer_id": 67,
+    "xy": [
+     59873752,
+     35786450
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 134143
+   },
+   "type": "text",
+   "quote": "ALL UNITS IN MM",
+   "content": "ALL UNITS IN MM",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#234",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     58531508,
+     22309862
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 134420,
+    "project_binding": {
+     "file": "BW2098POE.PrjPcb",
+     "sha256": "7542cc2cf47f8990f6d3017ddd1df1bcfb2d38055937377c2e236dc840d8df2b",
+     "sections": [
+      "Parameter3",
+      "Parameter4"
+     ],
+     "expression": ".project_title\r\n.revision"
+    }
+   },
+   "type": "text",
+   "quote": ".project_title\r\n.revision",
+   "content": "BW2098POE\r\nR4M1E3",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#235",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     52648204,
+     32582394
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 135001
+   },
+   "type": "text",
+   "quote": "J6",
+   "content": "J6",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#236",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     49394924,
+     13223607
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 135792
+   },
+   "type": "text",
+   "quote": "58",
+   "content": "58",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#237",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     49388153,
+     12721969
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 136056
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#238",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     49393067,
+     12223743
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 136319
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#239",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     49391839,
+     11721559
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 136582
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#240",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     49429103,
+     11221559
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 136845
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#241",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     49393477,
+     10723607
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 137108
+   },
+   "type": "text",
+   "quote": "0",
+   "content": "0",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#242",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     51936968,
+     13249214
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 137371
+   },
+   "type": "text",
+   "quote": "USB3.0",
+   "content": "USB3.0",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#243",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     58863328,
+     17602556
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 137639
+   },
+   "type": "text",
+   "quote": "100/1000 PoE",
+   "content": "100/1000 PoE",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#244",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     38831944,
+     21077706
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 137913
+   },
+   "type": "text",
+   "quote": "MOD_RST",
+   "content": "MOD_RST",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#245",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     38906470,
+     14148088
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 138182
+   },
+   "type": "text",
+   "quote": "nRST",
+   "content": "nRST",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#246",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     38880502,
+     17258862
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 138448
+   },
+   "type": "text",
+   "quote": "5V",
+   "content": "5V",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#247",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     38823013,
+     15605122
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 138712
+   },
+   "type": "text",
+   "quote": "PG",
+   "content": "PG",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#248",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     60370000,
+     25040000
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 140292
+   },
+   "type": "text",
+   "quote": "TP?",
+   "content": "TP?",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#249",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     59187774,
+     29175254
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 140831
+   },
+   "type": "text",
+   "quote": "TP19",
+   "content": "TP19",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#250",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     59748797,
+     28103995
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 141371
+   },
+   "type": "text",
+   "quote": "TP18",
+   "content": "TP18",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#251",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     52214060,
+     31409307
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 141911
+   },
+   "type": "text",
+   "quote": "C10",
+   "content": "C10",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#252",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     54985291,
+     29440530
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 142447
+   },
+   "type": "text",
+   "quote": "TP17",
+   "content": "TP17",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#253",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     53163992,
+     30544940
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 142987
+   },
+   "type": "text",
+   "quote": "R70",
+   "content": "R70",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#254",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     60013431,
+     19166988
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 143522
+   },
+   "type": "text",
+   "quote": "D18",
+   "content": "D18",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#255",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     58557011,
+     19164940
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 144063
+   },
+   "type": "text",
+   "quote": "D17",
+   "content": "D17",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#256",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     55307173,
+     17044147
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 144604
+   },
+   "type": "text",
+   "quote": "J1",
+   "content": "J1",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#257",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     62958995,
+     12297170
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 147915
+   },
+   "type": "text",
+   "quote": "R59",
+   "content": "R59",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#258",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     63352695,
+     12297170
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 148451
+   },
+   "type": "text",
+   "quote": "R58",
+   "content": "R58",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#259",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     63745986,
+     12297442
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 148987
+   },
+   "type": "text",
+   "quote": "R57",
+   "content": "R57",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#260",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     39002737,
+     21318721
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 149523
+   },
+   "type": "text",
+   "quote": "B1",
+   "content": "B1",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#261",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     43454014,
+     17774272
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 150062
+   },
+   "type": "text",
+   "quote": "J3",
+   "content": "J3",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#262",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     42351626,
+     32325097
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 150607
+   },
+   "type": "text",
+   "quote": "J2",
+   "content": "J2",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#263",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     41622996,
+     22043397
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 151152
+   },
+   "type": "text",
+   "quote": "TP16",
+   "content": "TP16",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#264",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     41507583,
+     25740491
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 151692
+   },
+   "type": "text",
+   "quote": "C55",
+   "content": "C55",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#265",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     48733988,
+     10271573
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 152774
+   },
+   "type": "text",
+   "quote": "SW1",
+   "content": "SW1",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#266",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     39156806,
+     22001633
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 153316
+   },
+   "type": "text",
+   "quote": "J8",
+   "content": "J8",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#267",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     39170891,
+     26652633
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 153860
+   },
+   "type": "text",
+   "quote": "J5",
+   "content": "J5",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#268",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     63943247,
+     13654610
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 156039
+   },
+   "type": "text",
+   "quote": "D8",
+   "content": "D8",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#269",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     57228782,
+     18362741
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 156572
+   },
+   "type": "text",
+   "quote": "X1",
+   "content": "X1",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#270",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     50130886,
+     15008107
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 157120
+   },
+   "type": "text",
+   "quote": "TP44",
+   "content": "TP44",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#271",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     49494244,
+     14178737
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 157660
+   },
+   "type": "text",
+   "quote": "TP43",
+   "content": "TP43",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#272",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     49105645,
+     14996664
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 158200
+   },
+   "type": "text",
+   "quote": "TP42",
+   "content": "TP42",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#273",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     50456337,
+     14183908
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 158740
+   },
+   "type": "text",
+   "quote": "TP41",
+   "content": "TP41",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#274",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     54426958,
+     11947913
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 159280
+   },
+   "type": "text",
+   "quote": "TP40",
+   "content": "TP40",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#275",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     68961669,
+     16686809
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 159820
+   },
+   "type": "text",
+   "quote": "TP13",
+   "content": "TP13",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#276",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     68795661,
+     20690387
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 160360
+   },
+   "type": "text",
+   "quote": "TP12",
+   "content": "TP12",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#277",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     61826403,
+     23294204
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 160900
+   },
+   "type": "text",
+   "quote": "TP11",
+   "content": "TP11",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#278",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     64335806,
+     20355785
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 161440
+   },
+   "type": "text",
+   "quote": "TP10",
+   "content": "TP10",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#279",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     62604664,
+     32090765
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 161980
+   },
+   "type": "text",
+   "quote": "TP9",
+   "content": "TP9",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#280",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     69098637,
+     17434704
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 162519
+   },
+   "type": "text",
+   "quote": "TP8",
+   "content": "TP8",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#281",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     67301351,
+     21416399
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 163058
+   },
+   "type": "text",
+   "quote": "TP7",
+   "content": "TP7",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#282",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     61108601,
+     32760329
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 163597
+   },
+   "type": "text",
+   "quote": "TP6",
+   "content": "TP6",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#283",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     68154825,
+     17451678
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 164136
+   },
+   "type": "text",
+   "quote": "TP5",
+   "content": "TP5",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#284",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     54886729,
+     30228334
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 164675
+   },
+   "type": "text",
+   "quote": "TP4",
+   "content": "TP4",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#285",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     52248516,
+     32434840
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 165214
+   },
+   "type": "text",
+   "quote": "TP3",
+   "content": "TP3",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#286",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     55280003,
+     25435693
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 165753
+   },
+   "type": "text",
+   "quote": "R65",
+   "content": "R65",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#287",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     69709638,
+     19575667
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 166288
+   },
+   "type": "text",
+   "quote": "R3",
+   "content": "R3",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#288",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     66804487,
+     18103995
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 166822
+   },
+   "type": "text",
+   "quote": "R8",
+   "content": "R8",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#289",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     64659646,
+     18064761
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 167358
+   },
+   "type": "text",
+   "quote": "R13",
+   "content": "R13",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#290",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     56139080,
+     20044739
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 167895
+   },
+   "type": "text",
+   "quote": "R47",
+   "content": "R47",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#291",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     54943268,
+     19821168
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 168429
+   },
+   "type": "text",
+   "quote": "L2",
+   "content": "L2",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#292",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     50133992,
+     13388008
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 168971
+   },
+   "type": "text",
+   "quote": "J14",
+   "content": "J14",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#293",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     69439991,
+     15709149
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 169521
+   },
+   "type": "text",
+   "quote": "FB3",
+   "content": "FB3",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#294",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     63968718,
+     15612841
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 170059
+   },
+   "type": "text",
+   "quote": "FB2",
+   "content": "FB2",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#295",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     62880255,
+     10604257
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 170597
+   },
+   "type": "text",
+   "quote": "D16",
+   "content": "D16",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#296",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     39449948,
+     14268419
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 171134
+   },
+   "type": "text",
+   "quote": "D7",
+   "content": "D7",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#297",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     39449948,
+     17732986
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 171671
+   },
+   "type": "text",
+   "quote": "D6",
+   "content": "D6",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#298",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     39450706,
+     16000627
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 172205
+   },
+   "type": "text",
+   "quote": "D3",
+   "content": "D3",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#299",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     68472854,
+     13639810
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 172742
+   },
+   "type": "text",
+   "quote": "D1",
+   "content": "D1",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#300",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     62488330,
+     22568392
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 173275
+   },
+   "type": "text",
+   "quote": "C24",
+   "content": "C24",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#301",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     67055121,
+     15323888
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 173811
+   },
+   "type": "text",
+   "quote": "C33",
+   "content": "C33",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#302",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     57241362,
+     19219508
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 174348
+   },
+   "type": "text",
+   "quote": "C49",
+   "content": "C49",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#303",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     55450498,
+     19533654
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 174884
+   },
+   "type": "text",
+   "quote": "C48",
+   "content": "C48",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#304",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     56701248,
+     20397395
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 175420
+   },
+   "type": "text",
+   "quote": "C45",
+   "content": "C45",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#305",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     54808962,
+     21702718
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 175957
+   },
+   "type": "text",
+   "quote": "C44",
+   "content": "C44",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#306",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     57686092,
+     21921254
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 176494
+   },
+   "type": "text",
+   "quote": "C43",
+   "content": "C43",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#307",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     57687321,
+     21527416
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 177031
+   },
+   "type": "text",
+   "quote": "C42",
+   "content": "C42",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#308",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     56717657,
+     23268248
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 177568
+   },
+   "type": "text",
+   "quote": "C41",
+   "content": "C41",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#309",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     57408850,
+     20412033
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 178105
+   },
+   "type": "text",
+   "quote": "C40",
+   "content": "C40",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#310",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     58723934,
+     19525053
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 178642
+   },
+   "type": "text",
+   "quote": "C39",
+   "content": "C39",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#311",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     57263902,
+     23123825
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 179179
+   },
+   "type": "text",
+   "quote": "C38",
+   "content": "C38",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#312",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     53582403,
+     17514509
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 179716
+   },
+   "type": "text",
+   "quote": "C37",
+   "content": "C37",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#313",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     53384156,
+     18579551
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 180253
+   },
+   "type": "text",
+   "quote": "C36",
+   "content": "C36",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#314",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     54804432,
+     20396746
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 180790
+   },
+   "type": "text",
+   "quote": "C34",
+   "content": "C34",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#315",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     54493601,
+     21468833
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 181327
+   },
+   "type": "text",
+   "quote": "C21",
+   "content": "C21",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#316",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     56672348,
+     27036314
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 181864
+   },
+   "type": "text",
+   "quote": "U7",
+   "content": "U7",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#317",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     55629825,
+     22788452
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 182404
+   },
+   "type": "text",
+   "quote": "U4",
+   "content": "U4",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#318",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     48442883,
+     15390525
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 182942
+   },
+   "type": "text",
+   "quote": "TP2",
+   "content": "TP2",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#319",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     48432216,
+     14577414
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 183481
+   },
+   "type": "text",
+   "quote": "TP1",
+   "content": "TP1",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#320",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     57958585,
+     28595701
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 184020
+   },
+   "type": "text",
+   "quote": "R45",
+   "content": "R45",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#321",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     58669293,
+     28597066
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 184555
+   },
+   "type": "text",
+   "quote": "R44",
+   "content": "R44",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#322",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     54863392,
+     26091488
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 185090
+   },
+   "type": "text",
+   "quote": "R43",
+   "content": "R43",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#323",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     54855236,
+     25366282
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 185627
+   },
+   "type": "text",
+   "quote": "R42",
+   "content": "R42",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#324",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     52842559,
+     24284483
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 186164
+   },
+   "type": "text",
+   "quote": "R41",
+   "content": "R41",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#325",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     53594223,
+     24286531
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 186701
+   },
+   "type": "text",
+   "quote": "R40",
+   "content": "R40",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#326",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     57979463,
+     27688841
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 187238
+   },
+   "type": "text",
+   "quote": "R39",
+   "content": "R39",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#327",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     59331519,
+     27660403
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 187773
+   },
+   "type": "text",
+   "quote": "R38",
+   "content": "R38",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#328",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     53142639,
+     25172190
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 188308
+   },
+   "type": "text",
+   "quote": "R36",
+   "content": "R36",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#329",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     60414706,
+     26529999
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 188843
+   },
+   "type": "text",
+   "quote": "R35",
+   "content": "R35",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#330",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     54109489,
+     25164845
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 189378
+   },
+   "type": "text",
+   "quote": "R34",
+   "content": "R34",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#331",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     55252523,
+     26420779
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 189913
+   },
+   "type": "text",
+   "quote": "R33",
+   "content": "R33",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#332",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     53457371,
+     20807119
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 190448
+   },
+   "type": "text",
+   "quote": "R29",
+   "content": "R29",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#333",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     47027442,
+     14338557
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 190983
+   },
+   "type": "text",
+   "quote": "R27",
+   "content": "R27",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#334",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     57260810,
+     24605097
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 191517
+   },
+   "type": "text",
+   "quote": "C31",
+   "content": "C31",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#335",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     59881349,
+     25724911
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 192054
+   },
+   "type": "text",
+   "quote": "C30",
+   "content": "C30",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#336",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     56313222,
+     27644230
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 192591
+   },
+   "type": "text",
+   "quote": "C29",
+   "content": "C29",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#337",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     59889241,
+     27308939
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 193128
+   },
+   "type": "text",
+   "quote": "C28",
+   "content": "C28",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#338",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     56417362,
+     25075627
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 193665
+   },
+   "type": "text",
+   "quote": "C27",
+   "content": "C27",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#339",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     61500708,
+     26762190
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 194202
+   },
+   "type": "text",
+   "quote": "U2",
+   "content": "U2",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#340",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     66726504,
+     20278840
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 194741
+   },
+   "type": "text",
+   "quote": "U1",
+   "content": "U1",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#341",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     69395916,
+     21906292
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 195278
+   },
+   "type": "text",
+   "quote": "T1",
+   "content": "T1",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#342",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     63897809,
+     21899437
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 195813
+   },
+   "type": "text",
+   "quote": "R18",
+   "content": "R18",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#343",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     64231949,
+     21565297
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 196347
+   },
+   "type": "text",
+   "quote": "R12",
+   "content": "R12",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#344",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     64606297,
+     16259843
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 196884
+   },
+   "type": "text",
+   "quote": "R11",
+   "content": "R11",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#345",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     66023620,
+     16259843
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 197421
+   },
+   "type": "text",
+   "quote": "R10",
+   "content": "R10",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#346",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     66574801,
+     32559055
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 197958
+   },
+   "type": "text",
+   "quote": "L1",
+   "content": "L1",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#347",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     67683824,
+     19211526
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 198492
+   },
+   "type": "text",
+   "quote": "D2",
+   "content": "D2",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#348",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     64941548,
+     19100165
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 199025
+   },
+   "type": "text",
+   "quote": "C22",
+   "content": "C22",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#349",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     67783880,
+     19965246
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 199562
+   },
+   "type": "text",
+   "quote": "C11",
+   "content": "C11",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#350",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     67535160,
+     16299213
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 200097
+   },
+   "type": "text",
+   "quote": "C8",
+   "content": "C8",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#351",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     63937006,
+     32047244
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 200633
+   },
+   "type": "text",
+   "quote": "C6",
+   "content": "C6",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#352",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     61254532,
+     28443284
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 201169
+   },
+   "type": "text",
+   "quote": "C7",
+   "content": "C7",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#353",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     62620964,
+     18266530
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 201705
+   },
+   "type": "text",
+   "quote": "C3",
+   "content": "C3",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#354",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     61596496,
+     21291610
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 202239
+   },
+   "type": "text",
+   "quote": "C2",
+   "content": "C2",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#355",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Top Overlay",
+    "layer_id": 33,
+    "xy": [
+     62613136,
+     16943258
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 202775
+   },
+   "type": "text",
+   "quote": "C1",
+   "content": "C1",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#356",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     80321509,
+     24083839
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 203309
+   },
+   "type": "text",
+   "quote": "Drill Layer Pair",
+   "content": "Drill Layer Pair",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#357",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     80321509,
+     23268935
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 203587
+   },
+   "type": "text",
+   "quote": "Top Layer - Bottom Layer",
+   "content": "Top Layer - Bottom Layer",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#358",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     80321509,
+     22454031
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 203873
+   },
+   "type": "text",
+   "quote": "Top Layer - Bottom Layer",
+   "content": "Top Layer - Bottom Layer",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#359",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     80321509,
+     21639127
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 204159
+   },
+   "type": "text",
+   "quote": "Top Layer - Bottom Layer",
+   "content": "Top Layer - Bottom Layer",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#360",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     80321509,
+     20824223
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 204445
+   },
+   "type": "text",
+   "quote": "Top Layer - Bottom Layer",
+   "content": "Top Layer - Bottom Layer",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#361",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     80321509,
+     20009319
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 204731
+   },
+   "type": "text",
+   "quote": "Top Layer - Bottom Layer",
+   "content": "Top Layer - Bottom Layer",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#362",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     80321509,
+     19194415
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 205017
+   },
+   "type": "text",
+   "quote": "Top Layer - Bottom Layer",
+   "content": "Top Layer - Bottom Layer",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#363",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     80321509,
+     18379511
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 205303
+   },
+   "type": "text",
+   "quote": "Top Layer - Bottom Layer",
+   "content": "Top Layer - Bottom Layer",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#364",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     80321509,
+     17564607
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 205589
+   },
+   "type": "text",
+   "quote": "Top Layer - Bottom Layer",
+   "content": "Top Layer - Bottom Layer",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#365",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     80321509,
+     16749703
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 205875
+   },
+   "type": "text",
+   "quote": "Top Layer - Bottom Layer",
+   "content": "Top Layer - Bottom Layer",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#366",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     80321509,
+     15934799
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 206161
+   },
+   "type": "text",
+   "quote": "Top Layer - Bottom Layer",
+   "content": "Top Layer - Bottom Layer",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#367",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     78697031,
+     24083839
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 206447
+   },
+   "type": "text",
+   "quote": "Plated",
+   "content": "Plated",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#368",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     78697031,
+     23268935
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 206715
+   },
+   "type": "text",
+   "quote": "PTH",
+   "content": "PTH",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#369",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     78697031,
+     22454031
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 206980
+   },
+   "type": "text",
+   "quote": "PTH",
+   "content": "PTH",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#370",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     78697031,
+     21639127
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 207245
+   },
+   "type": "text",
+   "quote": "PTH",
+   "content": "PTH",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#371",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     78697031,
+     20824223
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 207510
+   },
+   "type": "text",
+   "quote": "PTH",
+   "content": "PTH",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#372",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     78697031,
+     20009319
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 207775
+   },
+   "type": "text",
+   "quote": "PTH",
+   "content": "PTH",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#373",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     78697031,
+     19194415
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 208040
+   },
+   "type": "text",
+   "quote": "PTH",
+   "content": "PTH",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#374",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     78697031,
+     18379511
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 208305
+   },
+   "type": "text",
+   "quote": "PTH",
+   "content": "PTH",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#375",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     78697031,
+     17564607
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 208570
+   },
+   "type": "text",
+   "quote": "PTH",
+   "content": "PTH",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#376",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     78697031,
+     16749703
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 208835
+   },
+   "type": "text",
+   "quote": "PTH",
+   "content": "PTH",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#377",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     78697031,
+     15934799
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 209100
+   },
+   "type": "text",
+   "quote": "PTH",
+   "content": "PTH",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#378",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     74934273,
+     24083839
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 209365
+   },
+   "type": "text",
+   "quote": "Hole Size",
+   "content": "Hole Size",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#379",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     74934273,
+     23268935
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 209636
+   },
+   "type": "text",
+   "quote": "8,00mil (0,203mm)",
+   "content": "8,00mil (0,203mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#380",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     74934273,
+     22454031
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 209915
+   },
+   "type": "text",
+   "quote": "10,00mil (0,254mm)",
+   "content": "10,00mil (0,254mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#381",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     74934273,
+     21639127
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 210195
+   },
+   "type": "text",
+   "quote": "23,62mil (0,600mm)",
+   "content": "23,62mil (0,600mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#382",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     74934273,
+     20824223
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 210475
+   },
+   "type": "text",
+   "quote": "31,50mil (0,800mm)",
+   "content": "31,50mil (0,800mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#383",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     74934273,
+     20009319
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 210755
+   },
+   "type": "text",
+   "quote": "35,43mil (0,900mm)",
+   "content": "35,43mil (0,900mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#384",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     74934273,
+     19194415
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 211035
+   },
+   "type": "text",
+   "quote": "40,16mil (1,020mm)",
+   "content": "40,16mil (1,020mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#385",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     74934273,
+     18379511
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 211315
+   },
+   "type": "text",
+   "quote": "66,93mil (1,700mm)",
+   "content": "66,93mil (1,700mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#386",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     74934273,
+     17564607
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 211595
+   },
+   "type": "text",
+   "quote": "108,27mil (2,750mm)",
+   "content": "108,27mil (2,750mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#387",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     74934273,
+     16749703
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 211876
+   },
+   "type": "text",
+   "quote": "118,11mil (3,000mm)",
+   "content": "118,11mil (3,000mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#388",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     74934273,
+     15934799
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 212157
+   },
+   "type": "text",
+   "quote": "125,98mil (3,200mm)",
+   "content": "125,98mil (3,200mm)",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#389",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     73017814,
+     24083839
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 212438
+   },
+   "type": "text",
+   "quote": "Count",
+   "content": "Count",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#390",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     73017814,
+     15119895
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 212705
+   },
+   "type": "text",
+   "quote": "597 Total",
+   "content": "597 Total",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#391",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     73017814,
+     23268935
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 212976
+   },
+   "type": "text",
+   "quote": "145",
+   "content": "145",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#392",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     73017814,
+     22454031
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 213241
+   },
+   "type": "text",
+   "quote": "416",
+   "content": "416",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#393",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     73017814,
+     21639127
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 213506
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#394",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     73017814,
+     20824223
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 213769
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#395",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     73017814,
+     20009319
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 214032
+   },
+   "type": "text",
+   "quote": "14",
+   "content": "14",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#396",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     73017814,
+     19194415
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 214296
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#397",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     73017814,
+     18379511
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 214559
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#398",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     73017814,
+     17564607
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 214822
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#399",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     73017814,
+     16749703
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 215085
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#400",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     73017814,
+     15934799
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 215348
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#401",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     71168000,
+     24083839
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 215611
+   },
+   "type": "text",
+   "quote": "Symbol",
+   "content": "Symbol",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#402",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     75939220,
+     14223500
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 215879
+   },
+   "type": "text",
+   "quote": " = Routed Path Length + Tool Size = Slot length as defined in the PCB layout",
+   "content": " = Routed Path Length + Tool Size = Slot length as defined in the PCB layout",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#403",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     73849542,
+     14223500
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 216217
+   },
+   "type": "text",
+   "quote": "Hole Length",
+   "content": "Hole Length",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#404",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     77172907,
+     14549462
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 216490
+   },
+   "type": "text",
+   "quote": "= Calculated from tool start centre position to tool end centre position.",
+   "content": "= Calculated from tool start centre position to tool end centre position.",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#405",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     73849542,
+     14549462
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 216825
+   },
+   "type": "text",
+   "quote": "Routed Path Length",
+   "content": "Routed Path Length",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#406",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "Drill Drawing",
+    "layer_id": 73,
+    "xy": [
+     71168000,
+     14549462
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 217105
+   },
+   "type": "text",
+   "quote": "Slot definitions :",
+   "content": "Slot definitions :",
+   "status": "confirmed"
+  },
+  {
+   "id": "BW2098POE.PcbDoc#407",
+   "source": {
+    "file": "BW2098POE.PcbDoc",
+    "layer": "DimBot",
+    "layer_id": 68,
+    "xy": [
+     59873752,
+     35786450
+    ],
+    "unit": "0.0001 mil",
+    "stream": "Texts6/Data",
+    "offset": 217952
+   },
+   "type": "text",
+   "quote": "ALL UNITS IN MM",
+   "content": "ALL UNITS IN MM",
+   "status": "confirmed"
+  }
+ ]
+}

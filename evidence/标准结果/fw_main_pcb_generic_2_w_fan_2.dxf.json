@@ -1,0 +1,2789 @@
+{
+ "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+ "items": [
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#1",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     53.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "59C",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#2",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     20.9215246637,
+     59.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "59D",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "7",
+   "content": "7",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#3",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     20.9215246637,
+     112.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "59E",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "6",
+   "content": "6",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#4",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     20.9215246637,
+     165.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "59F",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "5",
+   "content": "5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#5",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     161.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5A0",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#6",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     107.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5A1",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#7",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     215.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5A2",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#8",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     20.9215246637,
+     377.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5A3",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#9",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     20.9215246637,
+     218.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5A4",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#10",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     20.9215246637,
+     271.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5A5",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#11",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     20.9215246637,
+     324.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5A6",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#12",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     53.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5A7",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "A",
+   "content": "A",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#13",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     161.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5A8",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "C",
+   "content": "C",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#14",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     107.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5A9",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "B",
+   "content": "B",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#15",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     215.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5AA",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "D",
+   "content": "D",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#16",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     269.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5AB",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#17",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     323.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5AC",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "F",
+   "content": "F",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#18",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     377.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5AD",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "G",
+   "content": "G",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#19",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     431.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5AE",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "H",
+   "content": "H",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#20",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     485.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5AF",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "I",
+   "content": "I",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#21",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     269.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5B0",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "E",
+   "content": "E",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#22",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     323.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5B1",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "F",
+   "content": "F",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#23",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     377.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5B2",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "G",
+   "content": "G",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#24",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     431.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5B3",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "H",
+   "content": "H",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#25",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     485.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5B4",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "I",
+   "content": "I",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#26",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     539.4215246637,
+     26.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5B5",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "J",
+   "content": "J",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#27",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     566.9215246637,
+     59.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5B6",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "7",
+   "content": "7",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#28",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     566.9215246637,
+     112.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5B7",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "6",
+   "content": "6",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#29",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     566.9215246637,
+     165.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5B8",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "5",
+   "content": "5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#30",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     566.9215246637,
+     377.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5B9",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#31",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     566.9215246637,
+     218.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5BA",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "4",
+   "content": "4",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#32",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     566.9215246637,
+     271.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5BB",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "3",
+   "content": "3",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#33",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     566.9215246637,
+     324.8094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5BC",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#34",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     539.4215246637,
+     404.3094170404,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "5BD",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "J",
+   "content": "J",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#35",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     298.1088530716,
+     293.5137108532,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "34",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "1",
+   "content": "1",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#36",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     424.6999745363,
+     278.0870727406,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "35",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "R5",
+   "content": "R5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#37",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     320.6206015767,
+     273.942560767,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "36",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "⌀4.4",
+   "content": "⌀4.4",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#38",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     37.0557822689,
+     192.4742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "37",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#39",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.7062344649,
+     194.4742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "38",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "0",
+   "content": "0",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#40",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.490756612,
+     180.4742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "39",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "14",
+   "content": "14",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#41",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.490756612,
+     177.0742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "40",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "17.4",
+   "content": "17.4",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#42",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.490756612,
+     205.7492753166,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "41",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "11.28",
+   "content": "11.28",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#43",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.490756612,
+     215.1492753166,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "42",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "20.68",
+   "content": "20.68",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#44",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.490756612,
+     219.2242753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "43",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "24.75",
+   "content": "24.75",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#45",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.490756612,
+     242.3242753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "44",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "47.85",
+   "content": "47.85",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#46",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.490756612,
+     255.7492753166,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "45",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "61.28",
+   "content": "61.28",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#47",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.7091672802,
+     246.3492753166,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "46",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "51.88",
+   "content": "51.88",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#48",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.7091672802,
+     194.4742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "47",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "0",
+   "content": "0",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#49",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.7091672802,
+     272.3042753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "48",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "77.83",
+   "content": "77.83",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#50",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     284.907166189,
+     272.3042753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "49",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "77.83",
+   "content": "77.83",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#51",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     286.8286303909,
+     194.4742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "50",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "0",
+   "content": "0",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#52",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     284.907166189,
+     269.5742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "51",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "75.1",
+   "content": "75.1",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#53",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     284.907166189,
+     242.2242753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "52",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "47.75",
+   "content": "47.75",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#54",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     284.907166189,
+     229.4217690349,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "53",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "34.95",
+   "content": "34.95",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#55",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     284.907166189,
+     222.9242753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "54",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "28.45",
+   "content": "28.45",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#56",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     284.907166189,
+     219.1242753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "55",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "24.65",
+   "content": "24.65",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#57",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     287.4152283282,
+     167.4742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "56",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "27",
+   "content": "27",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#58",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     272.8716168203,
+     286.8116116189,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "57",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "108.4",
+   "content": "108.4",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#59",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     164.4716168203,
+     275.0594076647,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "58",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "0",
+   "content": "0",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#60",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     271.9716168203,
+     275.0247954686,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "59",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "107.5",
+   "content": "107.5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#61",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     56.9716168203,
+     275.0247954686,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "60",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "107.5",
+   "content": "107.5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#62",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     46.5716168203,
+     275.0663301039,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "61",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "117.9",
+   "content": "117.9",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#63",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     56.0716168203,
+     119.4534098256,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "62",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "108.4",
+   "content": "108.4",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#64",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     164.4716168203,
+     156.6827172954,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "63",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "0",
+   "content": "0",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#65",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     51.0216168203,
+     150.8803957699,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "64",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "113.45",
+   "content": "113.45",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#66",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     49.0716168203,
+     163.9356192023,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "65",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "115.4",
+   "content": "115.4",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#67",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     190.6716168203,
+     156.6827172954,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "66",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "26.2",
+   "content": "26.2",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#68",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     195.2716168203,
+     133.0126211135,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "67",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "30.8",
+   "content": "30.8",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#69",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     279.8716168203,
+     110.79068082,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "68",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "115.4",
+   "content": "115.4",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#70",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     278.3716168203,
+     124.5099848945,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "69",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "113.9",
+   "content": "113.9",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#71",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     277.9216168203,
+     139.2726460317,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "70",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "113.45",
+   "content": "113.45",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#72",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     311.2598544831,
+     265.8256156696,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "71",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "⌀2.6",
+   "content": "⌀2.6",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#73",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     391.0826516387,
+     157.3657540916,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "72",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "4.6",
+   "content": "4.6",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#74",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     322.9284421004,
+     194.4270285576,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "73",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "⌀4.4",
+   "content": "⌀4.4",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#75",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     538.5923302814,
+     279.0082501909,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "74",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "2.9",
+   "content": "2.9",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#76",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     548.5952937469,
+     271.9989379159,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "75",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "2.6",
+   "content": "2.6",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#77",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     528.9619325126,
+     275.4638599883,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "76",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "R1.3",
+   "content": "R1.3",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#78",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     531.0023116938,
+     262.6636276645,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "77",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "⌀4.4",
+   "content": "⌀4.4",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#79",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     528.0168179833,
+     194.4563065396,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "78",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "⌀4.4",
+   "content": "⌀4.4",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#80",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     38.6904175395,
+     269.9742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "79",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "75.5",
+   "content": "75.5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#81",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.7014345706,
+     194.4742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "80",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "0",
+   "content": "0",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#82",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.2666200774,
+     261.5242753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "81",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "67.05",
+   "content": "67.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#83",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     35.7010678987,
+     197.5242753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "82",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "3.05",
+   "content": "3.05",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#84",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     49.6716168203,
+     274.9331151627,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "83",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "114.8",
+   "content": "114.8",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#85",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     164.4716168203,
+     275.0652235688,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "84",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "0",
+   "content": "0",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#86",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     53.3216168203,
+     290.159826063,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "85",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "111.15",
+   "content": "111.15",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#87",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     52.1716168203,
+     274.9331151627,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "86",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "112.3",
+   "content": "112.3",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#88",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     164.4716168203,
+     156.6815324126,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "87",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "0",
+   "content": "0",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#89",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     86.7216168203,
+     152.9386482119,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "88",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "77.75",
+   "content": "77.75",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#90",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     53.3216168203,
+     135.4374601367,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "89",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "111.15",
+   "content": "111.15",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#91",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     169.4716168203,
+     148.3926208522,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "90",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "5",
+   "content": "5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#92",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     243.2216168203,
+     152.9386482119,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "91",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "78.75",
+   "content": "78.75",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#93",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     269.8716168203,
+     152.9386482119,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "92",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "105.4",
+   "content": "105.4",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#94",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     243.2216168203,
+     152.9386482119,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "93",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "78.75",
+   "content": "78.75",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#95",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     275.4716168203,
+     152.9386482119,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "94",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "111",
+   "content": "111",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#96",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     278.3716168203,
+     310.5787806319,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "95",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "113.9",
+   "content": "113.9",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#97",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     164.4716168203,
+     275.061020608,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "96",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "0",
+   "content": "0",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#98",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     274.9716168203,
+     299.1143530004,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "97",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "110.5",
+   "content": "110.5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#99",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     275.4716168203,
+     310.6511364812,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "98",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "111",
+   "content": "111",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#100",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     458.2405633184,
+     216.073249891,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "99",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "⌀3.3",
+   "content": "⌀3.3",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#101",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     508.8421619462,
+     252.063419585,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "100",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "⌀3.3",
+   "content": "⌀3.3",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#102",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     486.8281217,
+     218.4328382129,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "101",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "R33",
+   "content": "R33",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#103",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     501.7396746444,
+     201.4117893243,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "102",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "R1.95",
+   "content": "R1.95",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#104",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     460.9899059527,
+     208.6564847726,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "103",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "R2.25",
+   "content": "R2.25",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#105",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     452.6331828166,
+     221.8446902279,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "104",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "R1",
+   "content": "R1",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#106",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     74.9716168203,
+     276.5847872501,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "105",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "89.5",
+   "content": "89.5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#107",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     164.4716168203,
+     275.0773870979,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "106",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "0",
+   "content": "0",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#108",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     81.5716168203,
+     276.5847872501,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "107",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "82.9",
+   "content": "82.9",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#109",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     78.4716168203,
+     276.5847872501,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "108",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "86",
+   "content": "86",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#110",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     140.9716168203,
+     309.8493529521,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "109",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "23.5",
+   "content": "23.5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#111",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     138.9716168203,
+     277.6719781644,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "110",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "25.5",
+   "content": "25.5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#112",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     88.0641871464,
+     276.5847872501,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "111",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "76.41",
+   "content": "76.41",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#113",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     132.8330898656,
+     276.5847872501,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "112",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "31.64",
+   "content": "31.64",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#114",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     89.987943302,
+     291.0938300475,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "113",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "74.48",
+   "content": "74.48",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#115",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     140.0119800321,
+     294.3180842491,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "114",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "24.46",
+   "content": "24.46",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#116",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     46.5716168203,
+     275.0649988989,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "115",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "117.9",
+   "content": "117.9",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#117",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     164.4716168203,
+     275.0649988989,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "116",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "0",
+   "content": "0",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#118",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     107.9716168203,
+     275.0649988989,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "117",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "56.5",
+   "content": "56.5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#119",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.4988007491,
+     205.7492753166,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "118",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "11.28",
+   "content": "11.28",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#120",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.7064739257,
+     194.4742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "119",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "0",
+   "content": "0",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#121",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     40.4988007491,
+     227.8042753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "120",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "33.33",
+   "content": "33.33",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#122",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     290.252927912,
+     192.4742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "121",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "2",
+   "content": "2",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#123",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     286.7973230924,
+     194.4742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "122",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "0",
+   "content": "0",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#124",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     286.7973230924,
+     198.6242753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "123",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "4.15",
+   "content": "4.15",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#125",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     286.7973230924,
+     266.3242753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "124",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "71.85",
+   "content": "71.85",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#126",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     286.7973230924,
+     261.4742753163,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "125",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "67",
+   "content": "67",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#127",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     279.8716168203,
+     110.7840811022,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "126",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "115.4",
+   "content": "115.4",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#128",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     164.4716168203,
+     156.6805130455,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "127",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "0",
+   "content": "0",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#129",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     192.9716168203,
+     143.6263787692,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "128",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "28.5",
+   "content": "28.5",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#130",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "909",
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     450.9215246637,
+     397.3094170404,
+     0.0
+    ]
+   },
+   "type": "table",
+   "quote": "REV\tDESCRIPTION OF CHANGE\tREV BY\tDATE\n\t\t\t",
+   "content": [
+    [
+     "REV",
+     "DESCRIPTION OF CHANGE",
+     "REV BY",
+     "DATE"
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#131",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "90A",
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     456.9215246637,
+     97.3094170404,
+     0.0
+    ]
+   },
+   "type": "table",
+   "quote": "\t\t\t\t\t\t\t\t\nPART NUMBER\t\t\tDESCRIPTION\t\t\tSPECIFICATION\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\tDESIGNED BY\t\t\tDRAWN BY\t\t\n\t\t\t\t\t\t\t\t\n\t\t\tCHECKED BY\t\t\tAPPROVED BY\t\t\nMODEL\t\t\t\t\t\t\t\t\nTHIRD ANGLE PROJECTION\t\t\tISSUED DATE\t\t\t\tSCALE\tUNIT\n\t\t\tFeb-20-23\t\t\t\t1.000\tmm\n\t\t\tDRAWING FILE NAME\t\t\t\t\t\n\t\t\tFW_MAIN_PCB_GENERIC_2\t\t\t\t\t\n\t\t\tSIZE\tSHEET\t\t\tREVISION\tVERSION\n\t\t\tA2\t2\tOF\t4\t0\t2",
+   "content": [
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "PART NUMBER",
+     "",
+     "",
+     "DESCRIPTION",
+     "",
+     "",
+     "SPECIFICATION",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "DESIGNED BY",
+     "",
+     "",
+     "DRAWN BY",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "CHECKED BY",
+     "",
+     "",
+     "APPROVED BY",
+     "",
+     ""
+    ],
+    [
+     "MODEL",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "THIRD ANGLE PROJECTION",
+     "",
+     "",
+     "ISSUED DATE",
+     "",
+     "",
+     "",
+     "SCALE",
+     "UNIT"
+    ],
+    [
+     "",
+     "",
+     "",
+     "Feb-20-23",
+     "",
+     "",
+     "",
+     "1.000",
+     "mm"
+    ],
+    [
+     "",
+     "",
+     "",
+     "DRAWING FILE NAME",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "FW_MAIN_PCB_GENERIC_2",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "SIZE",
+     "SHEET",
+     "",
+     "",
+     "REVISION",
+     "VERSION"
+    ],
+    [
+     "",
+     "",
+     "",
+     "A2",
+     "2",
+     "OF",
+     "4",
+     "0",
+     "2"
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#132",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "layer": "0",
+    "layout": "Model",
+    "handle": "922",
+    "entity": "ACAD_TABLE",
+    "xyz": [
+     422.9215247051,
+     71.8094170404,
+     0.0
+    ]
+   },
+   "type": "table",
+   "quote": "UNLESS SPECIFIED\nTOLERANCE ARE:\t\t\n\t\t\n300 ABOVE :\t\t±0.20\n300   X   150 :\t\t±0.15\n150    X    50 :\t\t±0.10\n50    X    20 :\t\t±0.075\n20mm BELOW :\t\t±0.05\nANGLES :\t\t±1°\nFLATNESS :\t\t⏥0.20\nCONCENTRICITY :\t\t±0.05",
+   "content": [
+    [
+     "UNLESS SPECIFIED\nTOLERANCE ARE:",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "300 ABOVE :",
+     "",
+     "±0.20"
+    ],
+    [
+     "300   X   150 :",
+     "",
+     "±0.15"
+    ],
+    [
+     "150    X    50 :",
+     "",
+     "±0.10"
+    ],
+    [
+     "50    X    20 :",
+     "",
+     "±0.075"
+    ],
+    [
+     "20mm BELOW :",
+     "",
+     "±0.05"
+    ],
+    [
+     "ANGLES :",
+     "",
+     "±1°"
+    ],
+    [
+     "FLATNESS :",
+     "",
+     "⏥0.20"
+    ],
+    [
+     "CONCENTRICITY :",
+     "",
+     "±0.05"
+    ]
+   ],
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#133",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     69.5822300404,
+     346.7932502609,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "923",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "OUTLINE",
+   "content": "OUTLINE",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#134",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     153.305554094,
+     134.1381549579,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "924",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "TOP VIEW",
+   "content": "TOP VIEW",
+   "status": "confirmed"
+  },
+  {
+   "id": "fw_main_pcb_generic_2_w_fan_2.dxf#135",
+   "source": {
+    "file": "fw_main_pcb_generic_2_w_fan_2.dxf",
+    "xyz": [
+     429.4070681755,
+     140.344788208,
+     0.0
+    ],
+    "layer": "0",
+    "layout": "Model",
+    "handle": "925",
+    "entity": "MTEXT"
+   },
+   "type": "text",
+   "quote": "BOTTOM VIEW",
+   "content": "BOTTOM VIEW",
+   "status": "confirmed"
+  }
+ ]
+}

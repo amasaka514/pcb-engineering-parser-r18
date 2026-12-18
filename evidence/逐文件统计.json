@@ -1,0 +1,282 @@
+{
+ "fw_main_pcb_generic_2_w_fan_1.dxf": {
+  "group": "DXF",
+  "old": 53,
+  "before": 0,
+  "total": 53,
+  "review": 0,
+  "alerts": 0,
+  "raw": "原始结果/fw_main_pcb_generic_2_w_fan_1.dxf.json",
+  "standard": "标准结果/fw_main_pcb_generic_2_w_fan_1.dxf.json",
+  "new": [
+   53,
+   0
+  ]
+ },
+ "fw_main_pcb_generic_2_w_fan_2.dxf": {
+  "group": "DXF",
+  "old": 135,
+  "before": 0,
+  "total": 135,
+  "review": 0,
+  "alerts": 0,
+  "raw": "原始结果/fw_main_pcb_generic_2_w_fan_2.dxf.json",
+  "standard": "标准结果/fw_main_pcb_generic_2_w_fan_2.dxf.json",
+  "new": [
+   135,
+   0
+  ]
+ },
+ "fw_main_pcb_generic_2_w_fan_3.dxf": {
+  "group": "DXF",
+  "old": 40,
+  "before": 0,
+  "total": 40,
+  "review": 0,
+  "alerts": 0,
+  "raw": "原始结果/fw_main_pcb_generic_2_w_fan_3.dxf.json",
+  "standard": "标准结果/fw_main_pcb_generic_2_w_fan_3.dxf.json",
+  "new": [
+   40,
+   0
+  ]
+ },
+ "fw_main_pcb_generic_2_w_fan_4.dxf": {
+  "group": "DXF",
+  "old": 74,
+  "before": 0,
+  "total": 74,
+  "review": 0,
+  "alerts": 0,
+  "raw": "原始结果/fw_main_pcb_generic_2_w_fan_4.dxf.json",
+  "standard": "标准结果/fw_main_pcb_generic_2_w_fan_4.dxf.json",
+  "new": [
+   74,
+   0
+  ]
+ },
+ "13_5_hinge_l_assy_1.dxf": {
+  "group": "DXF",
+  "old": 39,
+  "before": 0,
+  "total": 39,
+  "review": 0,
+  "alerts": 0,
+  "raw": "原始结果/13_5_hinge_l_assy_1.dxf.json",
+  "standard": "标准结果/13_5_hinge_l_assy_1.dxf.json",
+  "new": [
+   39,
+   0
+  ]
+ },
+ "13_5_hinge_l_assy_2.dxf": {
+  "group": "DXF",
+  "old": 108,
+  "before": 0,
+  "total": 108,
+  "review": 0,
+  "alerts": 0,
+  "raw": "原始结果/13_5_hinge_l_assy_2.dxf.json",
+  "standard": "标准结果/13_5_hinge_l_assy_2.dxf.json",
+  "new": [
+   108,
+   0
+  ]
+ },
+ "13_5_hinge_r_assy_1.dxf": {
+  "group": "DXF",
+  "old": 40,
+  "before": 0,
+  "total": 40,
+  "review": 0,
+  "alerts": 0,
+  "raw": "原始结果/13_5_hinge_r_assy_1.dxf.json",
+  "standard": "标准结果/13_5_hinge_r_assy_1.dxf.json",
+  "new": [
+   40,
+   0
+  ]
+ },
+ "13_5_hinge_r_assy_2.dxf": {
+  "group": "DXF",
+  "old": 110,
+  "before": 0,
+  "total": 110,
+  "review": 0,
+  "alerts": 0,
+  "raw": "原始结果/13_5_hinge_r_assy_2.dxf.json",
+  "standard": "标准结果/13_5_hinge_r_assy_2.dxf.json",
+  "new": [
+   110,
+   0
+  ]
+ },
+ "BW2098POE.PDF": {
+  "group": "制造 PDF",
+  "old": 470,
+  "before": 37,
+  "total": 466,
+  "review": 39,
+  "alerts": 75,
+  "raw": "原始结果/BW2098POE.PDF.json",
+  "standard": "标准结果/BW2098POE.PDF.json",
+  "new": [
+   466,
+   39
+  ]
+ },
+ "BW2098POE.PcbDoc": {
+  "group": "AD 工程",
+  "old": 407,
+  "before": 0,
+  "total": 407,
+  "review": 0,
+  "alerts": 270,
+  "raw": "原始结果/BW2098POE.PcbDoc.json",
+  "standard": "标准结果/BW2098POE.PcbDoc.json",
+  "new": [
+   407,
+   0
+  ]
+ },
+ "DM3370.PDF": {
+  "group": "制造 PDF",
+  "old": 374,
+  "before": 11,
+  "total": 373,
+  "review": 15,
+  "alerts": 11,
+  "raw": "原始结果/DM3370.PDF.json",
+  "standard": "标准结果/DM3370.PDF.json",
+  "new": [
+   373,
+   15
+  ]
+ },
+ "NG6013-模拟扫描.pdf": {
+  "group": "模拟扫描",
+  "old": 176,
+  "before": 11,
+  "total": 175,
+  "review": 12,
+  "alerts": 8,
+  "raw": "原始结果/NG6013-模拟扫描.pdf.json",
+  "standard": "标准结果/NG6013-模拟扫描.pdf.json",
+  "new": [
+   175,
+   12
+  ]
+ },
+ "NG6013.PDF": {
+  "group": "制造 PDF",
+  "old": 215,
+  "before": 12,
+  "total": 214,
+  "review": 12,
+  "alerts": 8,
+  "raw": "原始结果/NG6013.PDF.json",
+  "standard": "标准结果/NG6013.PDF.json",
+  "new": [
+   214,
+   12
+  ]
+ },
+ "NG6013.PcbDoc": {
+  "group": "AD 工程",
+  "old": 93,
+  "before": 0,
+  "total": 93,
+  "review": 0,
+  "alerts": 16,
+  "raw": "原始结果/NG6013.PcbDoc.json",
+  "standard": "标准结果/NG6013.PcbDoc.json",
+  "new": [
+   93,
+   0
+  ]
+ },
+ "fw_13_5_inch_display_1.dxf": {
+  "group": "DXF",
+  "old": 120,
+  "before": 0,
+  "total": 120,
+  "review": 0,
+  "alerts": 1,
+  "raw": "原始结果/fw_13_5_inch_display_1.dxf.json",
+  "standard": "标准结果/fw_13_5_inch_display_1.dxf.json",
+  "new": [
+   120,
+   0
+  ]
+ },
+ "fw_13_5_inch_display_2.dxf": {
+  "group": "DXF",
+  "old": 89,
+  "before": 0,
+  "total": 89,
+  "review": 0,
+  "alerts": 0,
+  "raw": "原始结果/fw_13_5_inch_display_2.dxf.json",
+  "standard": "标准结果/fw_13_5_inch_display_2.dxf.json",
+  "new": [
+   89,
+   0
+  ]
+ },
+ "fw_13_5_inch_display_3.dxf": {
+  "group": "DXF",
+  "old": 55,
+  "before": 0,
+  "total": 55,
+  "review": 0,
+  "alerts": 0,
+  "raw": "原始结果/fw_13_5_inch_display_3.dxf.json",
+  "standard": "标准结果/fw_13_5_inch_display_3.dxf.json",
+  "new": [
+   55,
+   0
+  ]
+ },
+ "fw_13_5inch_battery.dxf": {
+  "group": "DXF",
+  "old": 155,
+  "before": 0,
+  "total": 155,
+  "review": 0,
+  "alerts": 4,
+  "raw": "原始结果/fw_13_5inch_battery.dxf.json",
+  "standard": "标准结果/fw_13_5inch_battery.dxf.json",
+  "new": [
+   155,
+   0
+  ]
+ },
+ "BW2098POE_scan.pdf": {
+  "group": "模拟扫描",
+  "old": 381,
+  "before": 28,
+  "total": 379,
+  "review": 32,
+  "alerts": 69,
+  "raw": "原始结果/BW2098POE_scan.pdf.json",
+  "standard": "标准结果/BW2098POE_scan.pdf.json",
+  "new": [
+   379,
+   32
+  ]
+ },
+ "DM3370_scan.pdf": {
+  "group": "模拟扫描",
+  "old": 309,
+  "before": 26,
+  "total": 309,
+  "review": 31,
+  "alerts": 15,
+  "raw": "原始结果/DM3370_scan.pdf.json",
+  "standard": "标准结果/DM3370_scan.pdf.json",
+  "new": [
+   309,
+   31
+  ]
+ }
+}
